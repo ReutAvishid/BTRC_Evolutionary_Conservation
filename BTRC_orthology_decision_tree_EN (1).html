@@ -1,0 +1,261 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>β-TrCP orthology classification decision tree</title><style>
+*{box-sizing:border-box}body{font:16px/1.55 system-ui,sans-serif;color:#193747;margin:0;background:#f2f5f8}main{max-width:1600px;margin:auto;padding:24px}h1{font-size:32px;margin:0}h2{font-size:21px;margin:0 0 10px}p{margin:8px 0 12px}.panel{background:#fff;border:1px solid #d4dfe7;border-radius:8px;padding:18px;margin:16px 0}.scroll{overflow:auto}.scroll svg{display:block;width:100%;min-width:1150px;height:auto}.rule{border-left:5px solid #198878;background:#e8f5f0;padding:12px 14px}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}.card{border:1px solid #d7e2e9;padding:12px;border-radius:7px}.card strong{display:block;font-size:24px}table{border-collapse:collapse;width:100%;font-size:14px}th,td{padding:9px;text-align:left;border-bottom:1px solid #dbe5eb;vertical-align:top}th{background:#eaf2f8}td:nth-child(n+2){text-align:center}.small{font-size:13px;color:#576c7c}@media print{body{background:white}main{padding:0}.panel{break-inside:avoid;border:none;padding:5px}.scroll svg{min-width:0}}
+</style></head><body><main>
+<h1>β-TrCP orthology and paralogy classification</h1><p>Decision tree and evidence-stratified study population · Final reporting version</p>
+<div class="rule"><b>Core principle:</b> classify gene relationships independently of binding-pocket identity, ConSurf grades, RMSD, geometric and physicochemical metrics. A missing or conflicting result is a review status, not proof of non-orthology.</div>
+<section class="panel"><h2>1. Decision tree used to guide evolutionary classification</h2><p>The original protocol was an approval-stage decision tree. This English version retains its logic and updates the outcome labels to the actual final study groups. It does not imply that every proposed test was completed.</p><div class="scroll"><svg role="img" aria-label="Orthology decision tree" width="1504pt" height="722pt"
+ viewBox="0.00 0.00 1504.06 721.56" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(17.28 704.28)">
+<title>G</title>
+<polygon fill="white" stroke="transparent" points="-17.28,17.28 -17.28,-704.28 1486.78,-704.28 1486.78,17.28 -17.28,17.28"/>
+<!-- start -->
+<g id="node1" class="node">
+<title>start</title>
+<path fill="#193f59" stroke="#193f59" stroke-width="1.1" d="M766,-687C766,-687 587,-687 587,-687 581,-687 575,-681 575,-675 575,-675 575,-657 575,-657 575,-651 581,-645 587,-645 587,-645 766,-645 766,-645 772,-645 778,-651 778,-657 778,-657 778,-675 778,-675 778,-681 772,-687 766,-687"/>
+<text text-anchor="middle" x="676.5" y="-669.4" font-family="Arial" font-size="12.00" fill="white">9,677 candidate protein records</text>
+<text text-anchor="middle" x="676.5" y="-656.4" font-family="Arial" font-size="12.00" fill="white">Sequence and genomic evidence</text>
+</g>
+<!-- id -->
+<g id="node2" class="node">
+<title>id</title>
+<path fill="#edf5fa" stroke="#7794aa" stroke-width="1.1" d="M829.5,-598C829.5,-598 523.5,-598 523.5,-598 517.5,-598 511.5,-592 511.5,-586 511.5,-586 511.5,-568 511.5,-568 511.5,-562 517.5,-556 523.5,-556 523.5,-556 829.5,-556 829.5,-556 835.5,-556 841.5,-562 841.5,-568 841.5,-568 841.5,-586 841.5,-586 841.5,-592 835.5,-598 829.5,-598"/>
+<text text-anchor="middle" x="676.5" y="-580.4" font-family="Arial" font-size="12.00">1. Verify protein identity and genetic locus</text>
+<text text-anchor="middle" x="676.5" y="-567.4" font-family="Arial" font-size="12.00">Sequence, accession, TaxID, isoforms and gene mapping</text>
+</g>
+<!-- start&#45;&gt;id -->
+<g id="edge1" class="edge">
+<title>start&#45;&gt;id</title>
+<path fill="none" stroke="#60778a" d="M676.5,-644.82C676.5,-632.85 676.5,-617.54 676.5,-604.59"/>
+<polygon fill="#60778a" stroke="#60778a" points="678.78,-604.57 676.5,-598.07 674.23,-604.57 678.78,-604.57"/>
+</g>
+<!-- ref -->
+<g id="node3" class="node">
+<title>ref</title>
+<path fill="#e9edf1" stroke="#9aa8b3" stroke-width="1.1" d="M1354.5,-598C1354.5,-598 1148.5,-598 1148.5,-598 1142.5,-598 1136.5,-592 1136.5,-586 1136.5,-586 1136.5,-568 1136.5,-568 1136.5,-562 1142.5,-556 1148.5,-556 1148.5,-556 1354.5,-556 1354.5,-556 1360.5,-556 1366.5,-562 1366.5,-568 1366.5,-568 1366.5,-586 1366.5,-586 1366.5,-592 1360.5,-598 1354.5,-598"/>
+<text text-anchor="middle" x="1251.5" y="-580.4" font-family="Arial" font-size="12.00">Reference / isoform</text>
+<text text-anchor="middle" x="1251.5" y="-567.4" font-family="Arial" font-size="12.00">Same human gene; not a new ortholog</text>
+</g>
+<!-- id&#45;&gt;ref -->
+<g id="edge2" class="edge">
+<title>id&#45;&gt;ref</title>
+<path fill="none" stroke="#60778a" d="M817.06,-598.06C889.77,-608.95 963.5,-620 963.5,-620 963.5,-620 1013.5,-620 1013.5,-620 1013.5,-620 1071.3,-609.56 1129.92,-598.97"/>
+<polygon fill="#60778a" stroke="#60778a" points="1130.34,-601.2 1136.33,-597.81 1129.53,-596.72 1130.34,-601.2"/>
+<text text-anchor="middle" x="988.5" y="-619" font-family="Arial" font-size="10.00">Same gene</text>
+</g>
+<!-- ambiguous -->
+<g id="node4" class="node">
+<title>ambiguous</title>
+<path fill="#fff3db" stroke="#c99b4b" stroke-width="1.1" d="M1084.5,-598C1084.5,-598 936.5,-598 936.5,-598 930.5,-598 924.5,-592 924.5,-586 924.5,-586 924.5,-568 924.5,-568 924.5,-562 930.5,-556 936.5,-556 936.5,-556 1084.5,-556 1084.5,-556 1090.5,-556 1096.5,-562 1096.5,-568 1096.5,-568 1096.5,-586 1096.5,-586 1096.5,-592 1090.5,-598 1084.5,-598"/>
+<text text-anchor="middle" x="1010.5" y="-580.4" font-family="Arial" font-size="12.00">Review</text>
+<text text-anchor="middle" x="1010.5" y="-567.4" font-family="Arial" font-size="12.00">Unresolved identity or locus</text>
+</g>
+<!-- id&#45;&gt;ambiguous -->
+<g id="edge3" class="edge">
+<title>id&#45;&gt;ambiguous</title>
+<path fill="none" stroke="#60778a" d="M841.54,-577C867.68,-577 893.89,-577 917.59,-577"/>
+<polygon fill="#60778a" stroke="#60778a" points="917.71,-579.28 924.21,-577 917.71,-574.73 917.71,-579.28"/>
+<text text-anchor="middle" x="883" y="-583" font-family="Arial" font-size="10.00">Uncertain</text>
+</g>
+<!-- domain -->
+<g id="node5" class="node">
+<title>domain</title>
+<path fill="#edf5fa" stroke="#7794aa" stroke-width="1.1" d="M824,-509C824,-509 529,-509 529,-509 523,-509 517,-503 517,-497 517,-497 517,-479 517,-479 517,-473 523,-467 529,-467 529,-467 824,-467 824,-467 830,-467 836,-473 836,-479 836,-479 836,-497 836,-497 836,-503 830,-509 824,-509"/>
+<text text-anchor="middle" x="676.5" y="-491.4" font-family="Arial" font-size="12.00">2. Assess β&#45;TrCP family compatibility</text>
+<text text-anchor="middle" x="676.5" y="-478.4" font-family="Arial" font-size="12.00">F&#45;box + WD40 architecture, domain order and coverage</text>
+</g>
+<!-- id&#45;&gt;domain -->
+<g id="edge4" class="edge">
+<title>id&#45;&gt;domain</title>
+<path fill="none" stroke="#60778a" d="M676.5,-555.82C676.5,-543.85 676.5,-528.54 676.5,-515.59"/>
+<polygon fill="#60778a" stroke="#60778a" points="678.78,-515.57 676.5,-509.07 674.23,-515.57 678.78,-515.57"/>
+<text text-anchor="middle" x="699" y="-530" font-family="Arial" font-size="10.00">Supported</text>
+</g>
+<!-- neg -->
+<g id="node6" class="node">
+<title>neg</title>
+<path fill="#fae9e7" stroke="#ba817e" stroke-width="1.1" d="M1457.5,-509C1457.5,-509 1211.5,-509 1211.5,-509 1205.5,-509 1199.5,-503 1199.5,-497 1199.5,-497 1199.5,-479 1199.5,-479 1199.5,-473 1205.5,-467 1211.5,-467 1211.5,-467 1457.5,-467 1457.5,-467 1463.5,-467 1469.5,-473 1469.5,-479 1469.5,-479 1469.5,-497 1469.5,-497 1469.5,-503 1463.5,-509 1457.5,-509"/>
+<text text-anchor="middle" x="1334.5" y="-491.4" font-family="Arial" font-size="12.00">Neither, only if supported</text>
+<text text-anchor="middle" x="1334.5" y="-478.4" font-family="Arial" font-size="12.00">Evidence for a different non&#45;homologous gene</text>
+</g>
+<!-- domain&#45;&gt;neg -->
+<g id="edge5" class="edge">
+<title>domain&#45;&gt;neg</title>
+<path fill="none" stroke="#60778a" d="M822.69,-509.06C898.32,-519.95 975,-531 975,-531 975,-531 1060,-531 1060,-531 1060,-531 1126.18,-520.63 1193.54,-510.08"/>
+<polygon fill="#60778a" stroke="#60778a" points="1193.99,-512.31 1200.06,-509.06 1193.29,-507.82 1193.99,-512.31"/>
+<text text-anchor="middle" x="1017.5" y="-530" font-family="Arial" font-size="10.00">Supported negative</text>
+</g>
+<!-- insuff -->
+<g id="node7" class="node">
+<title>insuff</title>
+<path fill="#fff3db" stroke="#c99b4b" stroke-width="1.1" d="M1147.5,-509C1147.5,-509 935.5,-509 935.5,-509 929.5,-509 923.5,-503 923.5,-497 923.5,-497 923.5,-479 923.5,-479 923.5,-473 929.5,-467 935.5,-467 935.5,-467 1147.5,-467 1147.5,-467 1153.5,-467 1159.5,-473 1159.5,-479 1159.5,-479 1159.5,-497 1159.5,-497 1159.5,-503 1153.5,-509 1147.5,-509"/>
+<text text-anchor="middle" x="1041.5" y="-491.4" font-family="Arial" font-size="12.00">Review</text>
+<text text-anchor="middle" x="1041.5" y="-478.4" font-family="Arial" font-size="12.00">Partial sequence or uncertain homology</text>
+</g>
+<!-- domain&#45;&gt;insuff -->
+<g id="edge6" class="edge">
+<title>domain&#45;&gt;insuff</title>
+<path fill="none" stroke="#60778a" d="M836.06,-488C863.12,-488 890.86,-488 916.85,-488"/>
+<polygon fill="#60778a" stroke="#60778a" points="916.92,-490.28 923.42,-488 916.92,-485.73 916.92,-490.28"/>
+<text text-anchor="middle" x="879.75" y="-494" font-family="Arial" font-size="10.00">Insufficient</text>
+</g>
+<!-- tree -->
+<g id="node8" class="node">
+<title>tree</title>
+<path fill="#edf5fa" stroke="#7794aa" stroke-width="1.1" d="M824,-420C824,-420 529,-420 529,-420 523,-420 517,-414 517,-408 517,-408 517,-377 517,-377 517,-371 523,-365 529,-365 529,-365 824,-365 824,-365 830,-365 836,-371 836,-377 836,-377 836,-408 836,-408 836,-414 830,-420 824,-420"/>
+<text text-anchor="middle" x="676.5" y="-402.4" font-family="Arial" font-size="12.00">3. Align WD40 and reconstruct gene trees</text>
+<text text-anchor="middle" x="676.5" y="-389.4" font-family="Arial" font-size="12.00">MAFFT; FastTree; IQ&#45;TREE sensitivity and SH&#45;aLRT</text>
+<text text-anchor="middle" x="676.5" y="-376.4" font-family="Arial" font-size="12.00">Human BTRC and FBXW11 anchors; FBXW7 outgroup</text>
+</g>
+<!-- domain&#45;&gt;tree -->
+<g id="edge7" class="edge">
+<title>domain&#45;&gt;tree</title>
+<path fill="none" stroke="#60778a" d="M676.5,-466.71C676.5,-455.09 676.5,-440.23 676.5,-426.93"/>
+<polygon fill="#60778a" stroke="#60778a" points="678.78,-426.64 676.5,-420.14 674.23,-426.64 678.78,-426.64"/>
+<text text-anchor="middle" x="701.5" y="-441" font-family="Arial" font-size="10.00">Compatible</text>
+</g>
+<!-- recon -->
+<g id="node9" class="node">
+<title>recon</title>
+<path fill="#edf5fa" stroke="#7794aa" stroke-width="1.1" d="M834.5,-328C834.5,-328 518.5,-328 518.5,-328 512.5,-328 506.5,-322 506.5,-316 506.5,-316 506.5,-285 506.5,-285 506.5,-279 512.5,-273 518.5,-273 518.5,-273 834.5,-273 834.5,-273 840.5,-273 846.5,-279 846.5,-285 846.5,-285 846.5,-316 846.5,-316 846.5,-322 840.5,-328 834.5,-328"/>
+<text text-anchor="middle" x="676.5" y="-310.4" font-family="Arial" font-size="12.00">4. Evaluate stable placement and evidence</text>
+<text text-anchor="middle" x="676.5" y="-297.4" font-family="Arial" font-size="12.00">Compare gene / species trees (NCBI, Open Tree of Life)</text>
+<text text-anchor="middle" x="676.5" y="-284.4" font-family="Arial" font-size="12.00">Check duplication, OMA / Ensembl, locus&#45;specific evidence</text>
+</g>
+<!-- tree&#45;&gt;recon -->
+<g id="edge8" class="edge">
+<title>tree&#45;&gt;recon</title>
+<path fill="none" stroke="#60778a" d="M676.5,-364.98C676.5,-355.55 676.5,-344.8 676.5,-334.86"/>
+<polygon fill="#60778a" stroke="#60778a" points="678.78,-334.64 676.5,-328.14 674.23,-334.64 678.78,-334.64"/>
+</g>
+<!-- conflict -->
+<g id="node10" class="node">
+<title>conflict</title>
+<path fill="#fff3db" stroke="#c99b4b" stroke-width="1.1" d="M1241,-321.5C1241,-321.5 948,-321.5 948,-321.5 942,-321.5 936,-315.5 936,-309.5 936,-309.5 936,-291.5 936,-291.5 936,-285.5 942,-279.5 948,-279.5 948,-279.5 1241,-279.5 1241,-279.5 1247,-279.5 1253,-285.5 1253,-291.5 1253,-291.5 1253,-309.5 1253,-309.5 1253,-315.5 1247,-321.5 1241,-321.5"/>
+<text text-anchor="middle" x="1094.5" y="-303.9" font-family="Arial" font-size="12.00">Review</text>
+<text text-anchor="middle" x="1094.5" y="-290.9" font-family="Arial" font-size="12.00">Conflicting topology, annotation or insufficient evidence</text>
+</g>
+<!-- recon&#45;&gt;conflict -->
+<g id="edge9" class="edge">
+<title>recon&#45;&gt;conflict</title>
+<path fill="none" stroke="#60778a" d="M846.52,-300.5C873.82,-300.5 902.05,-300.5 929.25,-300.5"/>
+<polygon fill="#60778a" stroke="#60778a" points="929.26,-302.78 935.76,-300.5 929.26,-298.23 929.26,-302.78"/>
+<text text-anchor="middle" x="891.25" y="-306.5" font-family="Arial" font-size="10.00">Unresolved</text>
+</g>
+<!-- event -->
+<g id="node11" class="node">
+<title>event</title>
+<path fill="#edf5fa" stroke="#7794aa" stroke-width="1.1" d="M829,-226C829,-226 524,-226 524,-226 518,-226 512,-220 512,-214 512,-214 512,-196 512,-196 512,-190 518,-184 524,-184 524,-184 829,-184 829,-184 835,-184 841,-190 841,-196 841,-196 841,-214 841,-214 841,-220 835,-226 829,-226"/>
+<text text-anchor="middle" x="676.5" y="-208.4" font-family="Arial" font-size="12.00">5. Evidence&#45;supported evolutionary assignment</text>
+<text text-anchor="middle" x="676.5" y="-195.4" font-family="Arial" font-size="12.00">Speciation vs duplication, assessed against both anchors</text>
+</g>
+<!-- recon&#45;&gt;event -->
+<g id="edge10" class="edge">
+<title>recon&#45;&gt;event</title>
+<path fill="none" stroke="#60778a" d="M676.5,-272.96C676.5,-260.38 676.5,-245.4 676.5,-232.79"/>
+<polygon fill="#60778a" stroke="#60778a" points="678.78,-232.57 676.5,-226.07 674.23,-232.57 678.78,-232.57"/>
+<text text-anchor="middle" x="723" y="-247" font-family="Arial" font-size="10.00">Supported placement</text>
+</g>
+<!-- core -->
+<g id="node12" class="node">
+<title>core</title>
+<path fill="#dcebf8" stroke="#24588c" stroke-width="1.1" d="M211,-147C211,-147 12,-147 12,-147 6,-147 0,-141 0,-135 0,-135 0,-91 0,-91 0,-85 6,-79 12,-79 12,-79 211,-79 211,-79 217,-79 223,-85 223,-91 223,-91 223,-135 223,-135 223,-141 217,-147 211,-147"/>
+<text text-anchor="middle" x="111.5" y="-129.4" font-family="Arial" font-size="12.00">Core BTRC</text>
+<text text-anchor="middle" x="111.5" y="-116.4" font-family="Arial" font-size="12.00">Strong external and genomic support;</text>
+<text text-anchor="middle" x="111.5" y="-103.4" font-family="Arial" font-size="12.00">stable BTRC placement</text>
+<text text-anchor="middle" x="111.5" y="-90.4" font-family="Arial" font-size="12.00">67 loci | 39 strict models</text>
+</g>
+<!-- event&#45;&gt;core -->
+<g id="edge11" class="edge">
+<title>event&#45;&gt;core</title>
+<path fill="none" stroke="#60778a" d="M524.1,-183.98C399.05,-167.56 242.5,-147 242.5,-147 242.5,-147 237.62,-145.77 229.75,-143.79"/>
+<polygon fill="#60778a" stroke="#60778a" points="230.03,-141.51 223.17,-142.13 228.92,-145.92 230.03,-141.51"/>
+</g>
+<!-- ext -->
+<g id="node13" class="node">
+<title>ext</title>
+<path fill="#e1eff7" stroke="#65a0c9" stroke-width="1.1" d="M516,-147C516,-147 275,-147 275,-147 269,-147 263,-141 263,-135 263,-135 263,-91 263,-91 263,-85 269,-79 275,-79 275,-79 516,-79 516,-79 522,-79 528,-85 528,-91 528,-91 528,-135 528,-135 528,-141 522,-147 516,-147"/>
+<text text-anchor="middle" x="395.5" y="-129.4" font-family="Arial" font-size="12.00">Extended BTRC only</text>
+<text text-anchor="middle" x="395.5" y="-116.4" font-family="Arial" font-size="12.00">Stable BTRC placement + external evidence;</text>
+<text text-anchor="middle" x="395.5" y="-103.4" font-family="Arial" font-size="12.00">residual source / duplication uncertainty</text>
+<text text-anchor="middle" x="395.5" y="-90.4" font-family="Arial" font-size="12.00">39 loci | 32 strict models</text>
+</g>
+<!-- event&#45;&gt;ext -->
+<g id="edge12" class="edge">
+<title>event&#45;&gt;ext</title>
+<path fill="none" stroke="#60778a" d="M613.79,-183.91C581.75,-173.65 541.84,-160.87 504.94,-149.05"/>
+<polygon fill="#60778a" stroke="#60778a" points="505.45,-146.83 498.57,-147.01 504.06,-151.16 505.45,-146.83"/>
+</g>
+<!-- fam -->
+<g id="node14" class="node">
+<title>fam</title>
+<path fill="#e4f2ed" stroke="#198878" stroke-width="1.1" d="M773,-140.5C773,-140.5 580,-140.5 580,-140.5 574,-140.5 568,-134.5 568,-128.5 568,-128.5 568,-97.5 568,-97.5 568,-91.5 574,-85.5 580,-85.5 580,-85.5 773,-85.5 773,-85.5 779,-85.5 785,-91.5 785,-97.5 785,-97.5 785,-128.5 785,-128.5 785,-134.5 779,-140.5 773,-140.5"/>
+<text text-anchor="middle" x="676.5" y="-122.9" font-family="Arial" font-size="12.00">β&#45;TrCP family candidates</text>
+<text text-anchor="middle" x="676.5" y="-109.9" font-family="Arial" font-size="12.00">Outside the BTRC/FBXW11 split;</text>
+<text text-anchor="middle" x="676.5" y="-96.9" font-family="Arial" font-size="12.00">BTRC&#45;specific orthology unresolved</text>
+</g>
+<!-- event&#45;&gt;fam -->
+<g id="edge13" class="edge">
+<title>event&#45;&gt;fam</title>
+<path fill="none" stroke="#60778a" d="M676.5,-183.58C676.5,-172.9 676.5,-159.56 676.5,-147.42"/>
+<polygon fill="#60778a" stroke="#60778a" points="678.78,-147.33 676.5,-140.83 674.23,-147.33 678.78,-147.33"/>
+</g>
+<!-- par -->
+<g id="node15" class="node">
+<title>par</title>
+<path fill="#eee4f4" stroke="#9661a9" stroke-width="1.1" d="M1067.5,-140.5C1067.5,-140.5 837.5,-140.5 837.5,-140.5 831.5,-140.5 825.5,-134.5 825.5,-128.5 825.5,-128.5 825.5,-97.5 825.5,-97.5 825.5,-91.5 831.5,-85.5 837.5,-85.5 837.5,-85.5 1067.5,-85.5 1067.5,-85.5 1073.5,-85.5 1079.5,-91.5 1079.5,-97.5 1079.5,-97.5 1079.5,-128.5 1079.5,-128.5 1079.5,-134.5 1073.5,-140.5 1067.5,-140.5"/>
+<text text-anchor="middle" x="952.5" y="-122.9" font-family="Arial" font-size="12.00">FBXW11 paralogous comparison</text>
+<text text-anchor="middle" x="952.5" y="-109.9" font-family="Arial" font-size="12.00">Supported placement in the FBXW11 clade</text>
+<text text-anchor="middle" x="952.5" y="-96.9" font-family="Arial" font-size="12.00">83 strict models</text>
+</g>
+<!-- event&#45;&gt;par -->
+<g id="edge14" class="edge">
+<title>event&#45;&gt;par</title>
+<path fill="none" stroke="#60778a" d="M738.1,-183.91C775.42,-171.74 823.64,-156.02 864.89,-142.57"/>
+<polygon fill="#60778a" stroke="#60778a" points="865.71,-144.69 871.18,-140.52 864.3,-140.37 865.71,-144.69"/>
+</g>
+<!-- other -->
+<g id="node16" class="node">
+<title>other</title>
+<path fill="#e9edf1" stroke="#9aa8b3" stroke-width="1.1" d="M1377,-140.5C1377,-140.5 1132,-140.5 1132,-140.5 1126,-140.5 1120,-134.5 1120,-128.5 1120,-128.5 1120,-97.5 1120,-97.5 1120,-91.5 1126,-85.5 1132,-85.5 1132,-85.5 1377,-85.5 1377,-85.5 1383,-85.5 1389,-91.5 1389,-97.5 1389,-97.5 1389,-128.5 1389,-128.5 1389,-134.5 1383,-140.5 1377,-140.5"/>
+<text text-anchor="middle" x="1254.5" y="-122.9" font-family="Arial" font-size="12.00">Other supported paralogs / unresolved</text>
+<text text-anchor="middle" x="1254.5" y="-109.9" font-family="Arial" font-size="12.00">Retain classification and supporting evidence;</text>
+<text text-anchor="middle" x="1254.5" y="-96.9" font-family="Arial" font-size="12.00">not automatically assigned to BTRC</text>
+</g>
+<!-- event&#45;&gt;other -->
+<g id="edge15" class="edge">
+<title>event&#45;&gt;other</title>
+<path fill="none" stroke="#60778a" d="M825.04,-183.98C946.92,-167.56 1099.5,-147 1099.5,-147 1099.5,-147 1109.02,-144.97 1123.34,-141.93"/>
+<polygon fill="#60778a" stroke="#60778a" points="1123.87,-144.14 1129.75,-140.56 1122.92,-139.69 1123.87,-144.14"/>
+</g>
+<!-- fam1 -->
+<g id="node17" class="node">
+<title>fam1</title>
+<path fill="#dcefe8" stroke="#198878" stroke-width="1.1" d="M635,-42C635,-42 498,-42 498,-42 492,-42 486,-36 486,-30 486,-30 486,-12 486,-12 486,-6 492,0 498,0 498,0 635,0 635,0 641,0 647,-6 647,-12 647,-12 647,-30 647,-30 647,-36 641,-42 635,-42"/>
+<text text-anchor="middle" x="566.5" y="-24.4" font-family="Arial" font-size="12.00">Family: external evidence</text>
+<text text-anchor="middle" x="566.5" y="-11.4" font-family="Arial" font-size="12.00">17 loci | 4 strict models</text>
+</g>
+<!-- fam&#45;&gt;fam1 -->
+<g id="edge16" class="edge">
+<title>fam&#45;&gt;fam1</title>
+<path fill="none" stroke="#60778a" d="M644.09,-85.48C628.96,-73.11 611.08,-58.47 596.29,-46.38"/>
+<polygon fill="#60778a" stroke="#60778a" points="597.47,-44.4 591,-42.04 594.59,-47.92 597.47,-44.4"/>
+</g>
+<!-- fam2 -->
+<g id="node18" class="node">
+<title>fam2</title>
+<path fill="#fff0db" stroke="#c58a38" stroke-width="1.1" d="M871.5,-42C871.5,-42 699.5,-42 699.5,-42 693.5,-42 687.5,-36 687.5,-30 687.5,-30 687.5,-12 687.5,-12 687.5,-6 693.5,0 699.5,0 699.5,0 871.5,0 871.5,0 877.5,0 883.5,-6 883.5,-12 883.5,-12 883.5,-30 883.5,-30 883.5,-36 877.5,-42 871.5,-42"/>
+<text text-anchor="middle" x="785.5" y="-24.4" font-family="Arial" font-size="12.00">Family: phylogeny / domain only</text>
+<text text-anchor="middle" x="785.5" y="-11.4" font-family="Arial" font-size="12.00">67 loci | 48 strict models</text>
+</g>
+<!-- fam&#45;&gt;fam2 -->
+<g id="edge17" class="edge">
+<title>fam&#45;&gt;fam2</title>
+<path fill="none" stroke="#60778a" d="M708.61,-85.48C723.6,-73.11 741.33,-58.47 755.98,-46.38"/>
+<polygon fill="#60778a" stroke="#60778a" points="757.66,-47.94 761.22,-42.04 754.76,-44.43 757.66,-47.94"/>
+</g>
+</g>
+</svg>
+</div><p class="small">A candidate outside the BTRC–FBXW11 split may be a pre-duplication homolog / co-ortholog; this was not established conclusively for these candidates. They were retained at the family level. A gene duplication signal alone is not sufficient to resolve all relationships. Unresolved candidates remain available for audit.</p></section>
+<section class="panel"><h2>2. Applying the independent structural selection</h2><div class="cards"><div class="card"><strong>897</strong>Protein-record to model associations</div><div class="card"><strong>455</strong>Unique full-length sequence models</div><div class="card"><strong>123</strong>Main study population<br>Strict agreement across 30 mapped residues</div><div class="card"><strong>122</strong>Main-study models with pLDDT ≥70 at every pocket position</div><div class="card"><strong>83</strong>FBXW11 models, separate comparison</div><div class="card"><strong>249</strong>Outside the final main/comparator sets; retained for review</div></div><p>Identical full-length sequences were represented by one model while retaining record-to-locus associations. Strict pocket mapping requires agreement of sequence-based and structure-based mapping at all 30 positions, not identity of their amino acids. Local structural confidence governs metric eligibility separately; pLDDT ≥90 was used in sensitivity analyses.</p>
+<table><thead><tr><th>Study group</th><th>Classified loci</th><th>Unique models with strict mapping</th></tr></thead><tbody><tr><td>Core BTRC</td><td>67</td><td>39</td></tr><tr><td>Extended BTRC only</td><td>39</td><td>32</td></tr><tr><td>β-TrCP family — external evidence</td><td>17</td><td>4</td></tr><tr><td>β-TrCP family — phylogenetic and domain evidence</td><td>67</td><td>48</td></tr><tr><th>Total main study population</th><td>190</td><td>123</td></tr><tr><td>FBXW11 — separate paralogous comparison</td><td>Not reported here</td><td>83</td></tr></tbody></table><p class="small">Loci and unique structural models are different units of analysis; a model may represent multiple loci. The numbers are not a single successive filtering funnel.</p></section>
+<section class="panel"><h2>3. Evidence rules and limitations</h2><ul><li><b>Identity:</b> verify protein records, species and genetic loci through UniProt, Ensembl and NCBI Gene. Preserve isoform and source relationships.</li><li><b>Family membership:</b> use HMMER / Pfam F-box and WD40 profiles, expected order and initial WD40 coverage of ≥80%; incomplete records are flagged rather than automatically excluded.</li><li><b>Gene trees:</b> collapse identical aligned WD40 sequences; use the six completed initial topologies and subsequent augmented analyses to assess stable placement. IQ-TREE SH-aLRT was completed on selected fixed topologies; the full maximum-likelihood search with ultrafast bootstrap was not completed.</li><li><b>Genomic and external evidence:</b> evaluate OMA/Ensembl orthology evidence at the locus level; evidence from another record may be used only when the same locus has been verified. Mixed or conflicting locus assignments remain distinct.</li><li><b>Final groups:</b> distinguish BTRC-specific supported loci, extended candidates with residual source conflicts, family-level candidates, and separate FBXW11 paralogs. Anatomical characteristics do not establish orthology.</li><li><b>Independent conservation analysis:</b> only after evolutionary classification and residue mapping validation, calculate pocket sequence, structural, geometric and physicochemical metrics.</li></ul><p class="small">Source records: original orthology protocol (BTRC_orthology_decision_tree_HE.html); final locus adjudication (orthology_final/finalize_population.py); final cohort ledger (final_research/locus_654_audit.csv, distant_84_family_loci.csv and master_455_models.csv). This is a reporting diagram, not executable classification software or a new analysis.</p></section></main></body></html>
