@@ -1,0 +1,12 @@
+contact counts [(4, 21), (4.5, 23), (5, 24)]
+chosen [{'region': 'TARGET', 'n_residues': 30, 'residues': 'Y271;R285;G308;S309;L311;S325;A349;L351;H352;K365;R367;R390;A391;A392;N394;S407;G408;D409;R410;R431;G432;I433;A434;S448;D449;L472;R474;Y488;R521;F523', 'SASA_A2': np.float64(1535.7677552394339), 'Rg_A': np.float64(10.388776947370765), 'ROI_volume_A3': 11447, 'reference_free_A3': np.int64(1566), 'min_peptide_distance_A': 2.3786075758729095}, {'region': 'C1', 'n_residues': 30, 'residues': 'D242;I243;E244;T245;I246;E247;S248;W250;R251;R254;D276;D277;R477;F478;D479;N480;K481;R482;I483;V484;Q526;F527;D528;E529;F530;Q531;I532;V533;W544;D545', 'SASA_A2': np.float64(1521.0428159477474), 'Rg_A': np.float64(9.433616664414085), 'ROI_volume_A3': 11311, 'reference_free_A3': np.int64(1518), 'min_peptide_distance_A': 14.307534169101254}, {'region': 'C2', 'n_residues': 30, 'residues': 'E244;T245;I246;E247;S248;N249;W250;R251;C252;G253;R254;H255;S256;I492;K493;V494;W495;D496;T509;L510;C511;L512;R513;T514;L515;V516;F530;Q531;W544;D545', 'SASA_A2': np.float64(1472.7924982804786), 'Rg_A': np.float64(8.864561318280536), 'ROI_volume_A3': 10371, 'reference_free_A3': np.int64(1478), 'min_peptide_distance_A': 13.255414667221846}, {'region': 'C3', 'n_residues': 30, 'residues': 'L273;Q274;Y275;D276;D277;Q278;K279;I280;V281;S282;K290;I291;W292;D293;K294;N295;T296;L297;E298;C299;K300;R301;Y315;D316;E317;V334;N335;Q531;V533;I543', 'SASA_A2': np.float64(1496.269551458416), 'Rg_A': np.float64(8.652557520563885), 'ROI_volume_A3': 10339, 'reference_free_A3': np.int64(1545), 'min_peptide_distance_A': 11.737631149427044}]
+50 /455, errors 0
+100 /455, errors 0
+150 /455, errors 0
+200 /455, errors 0
+250 /455, errors 0
+300 /455, errors 0
+350 /455, errors 0
+400 /455, errors 0
+450 /455, errors 0
+finished 3640 2526 errors 0

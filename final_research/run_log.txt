@@ -1,0 +1,19 @@
+{
+  "models": 455,
+  "memberships": 897,
+  "selected": 123,
+  "selected_identity_100": 122,
+  "selected_structure_QC70": 122,
+  "group_counts": {
+    "TOPOLOGY_ONLY_FAMILY": 48,
+    "CORE_BTRC": 39,
+    "EXTENDED_BTRC": 32,
+    "EXTERNAL_FAMILY": 4
+  },
+  "block_coverage": {
+    "CORE_BTRC": 38,
+    "EXTENDED_BTRC": 32,
+    "EXTERNAL_FAMILY": 4,
+    "TOPOLOGY_ONLY_FAMILY": 48
+  }
+}

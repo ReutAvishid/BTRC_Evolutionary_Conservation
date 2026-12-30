@@ -1,0 +1,4 @@
+ref_pocket,ABC_target_grade,ABC_control_mean_grade,DB_target_grade,DB_control_mean_grade,paired_fixed_geometry_delta,primary_target_detection_rate,primary_control_detection_rate,experimental_detection_n,experimental_nonreference_n,experimental_fixed_Jaccard_median,NRX_contact_recall_median,NRX_atom_coverage_median,NRX_contact_recall_min,NRX_contact_recall_max,priority
+1,8.0,5.833333333333333,9.0,5.166666666666667,-0.0560768579447102,0.978622327790974,0.4695170229612035,5,5,0.7655677655677655,0.7272727272727273,0.3675,0.7,0.875,Known synthetic glue interface; best-supported follow-up
+5,7.5,6.5,8.5,6.333333333333333,0.0388745053559599,0.4441805225653206,0.8036421219319082,1,5,0.7807848443843031,0.36931818181818177,0.0,0.3636363636363636,0.4,Peripheral neighboring region
+11,8.0,6.0,9.0,6.0,0.0315819996161552,0.0475059382422802,0.060965954077593,0,5,0.8547770700636943,0.04545454545454545,0.0,0.0,0.0909090909090909,"Conserved region, not overlapping measured glue atoms"

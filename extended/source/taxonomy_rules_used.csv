@@ -1,0 +1,18 @@
+taxid,group,decision,reason
+33208,Metazoa,REVIEW,Animal group not yet classified
+33213,Bilateria,REVIEW,Bilateral symmetry does not establish head and complete gut
+7711,Chordata,REVIEW,Confirm head criterion and exceptions
+7742,Vertebrata,INCLUDE,Provisional inclusion; confirm with researcher
+6656,Arthropoda,REVIEW,Confirm exceptions and head criterion
+6231,Nematoda,REVIEW,Confirm exceptions
+6340,Annelida,REVIEW,Confirm exceptions
+6447,Mollusca,REVIEW,Head and gut vary across lineages
+6157,Platyhelminthes,EXCLUDE,Generally incomplete or absent gut; provisional
+6073,Cnidaria,EXCLUDE,Generally no separate anus; provisional
+6040,Porifera,EXCLUDE,No true digestive tract; provisional
+7586,Echinodermata,REVIEW,Head criterion unclear and gut varies
+2,Bacteria,EXCLUDE,No animal digestive tract
+2157,Archaea,EXCLUDE,No animal digestive tract
+4751,Fungi,EXCLUDE,No animal digestive tract
+33090,Viridiplantae,EXCLUDE,No animal digestive tract
+10239,Viruses,EXCLUDE,No animal digestive tract

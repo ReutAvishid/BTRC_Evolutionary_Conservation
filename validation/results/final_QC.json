@@ -1,0 +1,14 @@
+{
+  "n_pdb": 10,
+  "n_chains": 14,
+  "n_external_ligands": 8,
+  "n_BTRC_interface_ligands": 4,
+  "n_BTRC_other_ligands": 1,
+  "fpocket_sha256": "29ba698ecccc9987ea5f2f0d78e466a241a03a15a1e8421444c1478d91d98c25",
+  "tmalign_sha256": "b938865af697b43f347477f993cb2864bda88dc930d510ee54d6ddd2664a5bd2",
+  "external_positive_detected": 8,
+  "BTRC_interface_detected": 4,
+  "peptide_context_detected": 4,
+  "reference_map_verified": true,
+  "n_nonreference_BTRC": 5
+}

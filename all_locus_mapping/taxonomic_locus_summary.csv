@@ -1,0 +1,13 @@
+﻿group,records,identity_verified,confirmed_records,provisional_records,confirmed_loci,provisional_loci,held_records
+UNASSIGNED,1041,0,0,0,0,0,1041
+Annelida,666,666,0,666,0,642,0
+Arthropoda,705,705,55,636,32,636,14
+Cephalochordata,645,645,424,221,260,128,0
+Chordata;Tunicata,2,2,2,0,2,0,0
+Echinodermata,816,816,565,230,395,230,21
+Hemichordata,130,130,92,0,91,0,38
+Mollusca,991,991,253,735,224,732,3
+Nematoda,381,381,6,267,2,251,108
+Rotifera,1448,1448,0,1389,0,1350,59
+Tunicata,375,375,247,125,158,112,3
+Vertebrata,2477,2439,1760,624,342,556,93

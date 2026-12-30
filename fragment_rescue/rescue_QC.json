@@ -1,0 +1,221 @@
+{
+  "core_unchanged_all": 652,
+  "core_reassigned_or_conflict": 2,
+  "core_branch_by_method": {
+    "base_FastTree": {
+      "BTRC_SIDE": 243,
+      "FBXW11_SIDE": 167,
+      "OUTSIDE": 244
+    },
+    "augmented_all": {
+      "BTRC_SIDE": 243,
+      "FBXW11_SIDE": 167,
+      "OUTSIDE": 244
+    },
+    "augmented_strict": {
+      "BTRC_SIDE": 243,
+      "FBXW11_SIDE": 167,
+      "OUTSIDE": 244
+    },
+    "augmented_strict_trim95": {
+      "BTRC_SIDE": 241,
+      "FBXW11_SIDE": 169,
+      "OUTSIDE": 244
+    },
+    "strict_SH": {
+      "BTRC_SIDE": 243,
+      "FBXW11_SIDE": 167,
+      "OUTSIDE": 244
+    }
+  },
+  "memberships": 497,
+  "memberships_by_tier": {
+    "STABLE_SEQUENCE_BRANCH_NO_CONFIRMED_LOCUS": 10,
+    "STABLE_SEQUENCE_BRANCH_CONFIRMED_LOCUS": 459,
+    "REVIEW_DOMAIN_QC": 27,
+    "REVIEW_COMPOSITION_QC": 1
+  },
+  "models": 153,
+  "model_status": {
+    "SENSITIVITY_BRANCH_LOCUS_PARTIAL_OR_UNKNOWN": 8,
+    "SENSITIVITY_BRANCH_ALL_LOCI_CONFIRMED": 111,
+    "REVIEW_POCKET_MAPPING": 6,
+    "REVIEW_DOMAIN_QC": 27,
+    "REVIEW_COMPOSITION_QC": 1
+  },
+  "strict_models": 126,
+  "strict_stable_models": 126,
+  "strict_stable_model_branches": {
+    "OUTSIDE": 14,
+    "FBXW11_SIDE": 34,
+    "BTRC_SIDE": 78
+  },
+  "strict_stable_all_loci_confirmed": 115,
+  "eligible_sensitivity_models": 119,
+  "sensitivity_model_branches": {
+    "OUTSIDE": 9,
+    "FBXW11_SIDE": 33,
+    "BTRC_SIDE": 77
+  },
+  "mapping_full_30": 141,
+  "all_models_stable": 127,
+  "methods": [
+    "base_FastTree",
+    "augmented_all",
+    "augmented_strict",
+    "augmented_strict_trim95",
+    "strict_SH"
+  ],
+  "branch_support": [
+    {
+      "method": "base_FastTree",
+      "branch": "BTRC_SIDE",
+      "branch_tips": 83,
+      "core_memberships": 243,
+      "fragment_memberships": 132,
+      "fragment_models": 40,
+      "local_support": 0.735,
+      "SH_aLRT": ""
+    },
+    {
+      "method": "base_FastTree",
+      "branch": "FBXW11_SIDE",
+      "branch_tips": 35,
+      "core_memberships": 167,
+      "fragment_memberships": 223,
+      "fragment_models": 23,
+      "local_support": 0.991,
+      "SH_aLRT": ""
+    },
+    {
+      "method": "base_FastTree",
+      "branch": "ANCHOR_MRCA",
+      "branch_tips": 118,
+      "core_memberships": 410,
+      "fragment_memberships": 355,
+      "fragment_models": 63,
+      "local_support": 0.855,
+      "SH_aLRT": ""
+    },
+    {
+      "method": "augmented_all",
+      "branch": "BTRC_SIDE",
+      "branch_tips": 107,
+      "core_memberships": 243,
+      "fragment_memberships": 218,
+      "fragment_models": 80,
+      "local_support": 0.784,
+      "SH_aLRT": ""
+    },
+    {
+      "method": "augmented_all",
+      "branch": "FBXW11_SIDE",
+      "branch_tips": 48,
+      "core_memberships": 167,
+      "fragment_memberships": 245,
+      "fragment_models": 39,
+      "local_support": 0.993,
+      "SH_aLRT": ""
+    },
+    {
+      "method": "augmented_all",
+      "branch": "ANCHOR_MRCA",
+      "branch_tips": 155,
+      "core_memberships": 410,
+      "fragment_memberships": 463,
+      "fragment_models": 119,
+      "local_support": 0.942,
+      "SH_aLRT": ""
+    },
+    {
+      "method": "augmented_strict",
+      "branch": "BTRC_SIDE",
+      "branch_tips": 105,
+      "core_memberships": 243,
+      "fragment_memberships": 216,
+      "fragment_models": 78,
+      "local_support": 0.794,
+      "SH_aLRT": ""
+    },
+    {
+      "method": "augmented_strict",
+      "branch": "FBXW11_SIDE",
+      "branch_tips": 45,
+      "core_memberships": 167,
+      "fragment_memberships": 241,
+      "fragment_models": 35,
+      "local_support": 0.991,
+      "SH_aLRT": ""
+    },
+    {
+      "method": "augmented_strict",
+      "branch": "ANCHOR_MRCA",
+      "branch_tips": 150,
+      "core_memberships": 410,
+      "fragment_memberships": 457,
+      "fragment_models": 113,
+      "local_support": 0.936,
+      "SH_aLRT": ""
+    },
+    {
+      "method": "augmented_strict_trim95",
+      "branch": "BTRC_SIDE",
+      "branch_tips": 103,
+      "core_memberships": 241,
+      "fragment_memberships": 216,
+      "fragment_models": 78,
+      "local_support": 0.767,
+      "SH_aLRT": ""
+    },
+    {
+      "method": "augmented_strict_trim95",
+      "branch": "FBXW11_SIDE",
+      "branch_tips": 47,
+      "core_memberships": 169,
+      "fragment_memberships": 241,
+      "fragment_models": 35,
+      "local_support": 0.825,
+      "SH_aLRT": ""
+    },
+    {
+      "method": "augmented_strict_trim95",
+      "branch": "ANCHOR_MRCA",
+      "branch_tips": 150,
+      "core_memberships": 410,
+      "fragment_memberships": 457,
+      "fragment_models": 113,
+      "local_support": 0.596,
+      "SH_aLRT": ""
+    },
+    {
+      "method": "strict_SH",
+      "branch": "BTRC_SIDE",
+      "branch_tips": 105,
+      "core_memberships": 243,
+      "fragment_memberships": 216,
+      "fragment_models": 78,
+      "local_support": "",
+      "SH_aLRT": 80.0
+    },
+    {
+      "method": "strict_SH",
+      "branch": "FBXW11_SIDE",
+      "branch_tips": 45,
+      "core_memberships": 167,
+      "fragment_memberships": 241,
+      "fragment_models": 35,
+      "local_support": "",
+      "SH_aLRT": 99.1
+    },
+    {
+      "method": "strict_SH",
+      "branch": "ANCHOR_MRCA",
+      "branch_tips": 150,
+      "core_memberships": 410,
+      "fragment_memberships": 457,
+      "fragment_models": 113,
+      "local_support": "",
+      "SH_aLRT": 93.7
+    }
+  ]
+}

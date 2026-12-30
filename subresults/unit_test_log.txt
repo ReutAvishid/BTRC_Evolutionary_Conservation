@@ -1,0 +1,1 @@
+PASS: signed grid encoding, same/disjoint/shifted masks, one-to-one assignment and missing-mapping exclusion

@@ -1,0 +1,8 @@
+dataset,study_group,taxon_members,n_unique_alignment_ids,forced_query_in_subgroup
+A,A,105,50,True
+AB,A,105,50,True
+AB,B,314,68,True
+ABC,A,105,50,True
+ABC,B,314,68,True
+ABC,C,120,114,False
+D,D,408,59,True

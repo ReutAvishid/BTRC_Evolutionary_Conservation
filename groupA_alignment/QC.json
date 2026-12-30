@@ -1,0 +1,40 @@
+{
+  "records": 130,
+  "unique_full_length_sequences": 105,
+  "taxids": 105,
+  "complete_contact_match_records": 122,
+  "complete_contact_match_unique": 97,
+  "contact_identity_total": 2972,
+  "contact_substitutions_total": 8,
+  "contact_gaps_total": 10,
+  "contact_cells": 2990,
+  "exact_observed_pct": 99.73154362416108,
+  "fully_invariant_no_gaps_sites": 12,
+  "sites_with_substitutions": [
+    508,
+    510,
+    524,
+    559
+  ],
+  "sites_with_gaps": [
+    307,
+    347,
+    467,
+    468,
+    470,
+    484,
+    557
+  ],
+  "reference_range": [
+    258,
+    605
+  ],
+  "original_msa_columns": 1461,
+  "retained_msa_columns": 393,
+  "reference_gap_columns": 45,
+  "ConSurf_membership_verified": 105,
+  "ConSurf_unique_alignment_rows": 50,
+  "structure_mapping_rows_compared": 107,
+  "structure_MSA_all23_letter_agree": 103,
+  "all_records_ungapped_MSA_matched_input_sequences": true
+}

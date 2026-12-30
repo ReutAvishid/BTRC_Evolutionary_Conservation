@@ -1,0 +1,44 @@
+dataset  n_sequences  n_sites  grade9  grade8_9  mean_grade  low_confidence  reliable_n  reliable_grade8_9  mean_reliable_grade  mean_identity  mean_occupancy  background_reliable_n  background_mean_grade  background_grade8_9_fraction
+      A           50       23      17        19    8.043478               3          20                 19             8.600000       0.994783        0.993043                    263               7.866920                      0.825095
+     AB          107       23      18        19    8.173913               2          21                 19             8.476190       0.997140        0.995124                    269               7.364312                      0.698885
+    ABC          221       23       2        16    7.739130               0          23                 16             7.739130       0.905910        0.995475                    325               6.273846                      0.387692
+      D           59       23      23        23    9.000000               0          23                 23             9.000000       1.000000        0.996315                    299               8.237458                      0.876254
+     DB          300       23      15        21    8.434783               0          23                 21             8.434783       0.830686        0.985942                    408               5.946078                      0.333333
+dataset  threshold  n_total  n_pass  mean_pocket_plddt   n     mean   median      q25      q75      min       max  pairwise_rmse_median
+      A         70       81      80          97.417366  80 0.282025 0.249629 0.246371 0.252223 0.235575  2.864409              0.207008
+      B         70      152     152          97.404041 152 0.251941 0.250613 0.247946 0.252682 0.236418  0.317765              0.207331
+      C         70      104     104          96.656147 104 0.755943 0.256793 0.249395 0.274959 0.231865 10.172508              0.213620
+      D         70      126     126          97.394234 126 0.252869 0.250310 0.248007 0.255529 0.239675  0.300801              0.206861
+     AB         70      225     224          97.397937 224 0.262826 0.250141 0.247074 0.252503 0.235575  2.864409              0.207164
+    ABC         70      329     328          97.162735 328 0.419180 0.250920 0.247928 0.255320 0.231865 10.172508              0.207717
+    ALL         70      455     454          97.226984 454 0.373023 0.250865 0.247945 0.255423 0.231865 10.172508              0.207525
+dataset              query  n_sequences  alignment_columns  query_length exact_input_alignment  tree_leaf_ids_match  grades_query_sequence_match  pocket_residues_mapped  atom_number_or_aa_mismatch_expected  msa_count_difference_rows  server_total_match
+      A            S000002           50                393           348                  True                 True                         True                      23                                  5.0                          0                True
+     AB            S000002          107                455           348                  True                 True                         True                      23                                  5.0                          0                True
+    ABC            S000002          221                812           348                  True                 True                         True                      23                                  5.0                          0                True
+      D            S000004           59                433           350                  True                 True                         True                      23                                  0.0                          0                True
+     DB Input_seq_SEQRES_A          300                782           435                  None                 True                         True                      23                                  NaN                          0                True
+ pdb_position  BTRC_position BTRC_aa  FBXW11_position FBXW11_aa  shared_alignment_column  same_aa  contact_distance_A
+          271            307       Y              244         Y                      177     True            2.598941
+          285            321       R              258         R                      520     True            2.810679
+          309            345       S              282         S                      672     True            2.378608
+          311            347       L              284         L                      678     True            3.353735
+          325            361       S              298         S                      698     True            2.637569
+          349            385       A              322         A                      777     True            4.159506
+          351            387       L              324         L                      779     True            3.167534
+          365            401       K              338         K                      798     True            3.342180
+          367            403       R              340         R                      800     True            2.620613
+          390            426       R              363         R                      838     True            3.769859
+          391            427       A              364         A                      848     True            3.836638
+          392            428       A              365         A                      849     True            3.536380
+          394            430       N              367         N                      851     True            2.862369
+          408            444       G              381         G                      892     True            3.151890
+          431            467       R              404         R                      972     True            2.402285
+          432            468       G              405         G                      973     True            2.591588
+          434            470       A              407         A                      975     True            3.953715
+          448            484       S              421         S                      992     True            2.859877
+          472            508       L              445         L                     1101     True            4.134668
+          474            510       R              447         R                     1103     True            2.546072
+          488            524       Y              461         Y                     1133     True            2.851193
+          521            557       R              494         R                     1231     True            2.979967
+          523            559       F              496         F                     1233     True            3.206375

@@ -1,0 +1,24 @@
+reconciliation_status
+REVIEW_EVENT_UNRESOLVED                         338
+SUPPORTED_PARALOG_TO_BTRC                       162
+LOCUS_EXTERNALLY_CORROBORATED_BTRC_CANDIDATE     45
+REVIEW_TOPOLOGY_OR_QC                            42
+REVIEW_BTRC_LOCUS_DUPLICATION_CONFLICT           39
+EXTERNAL_CORROBORATED_BTRC_CANDIDATE             22
+FBXW11_PARALOG_CANDIDATE                          4
+REFERENCE_FBXW11_PARALOG                          1
+REFERENCE_BTRC                                    1
+OLD A:                                               records  loci
+reconciliation_status_revised                              
+EXTERNAL_CORROBORATED_BTRC_CANDIDATE               33    21
+LOCUS_EXTERNALLY_CORROBORATED_BTRC_CANDIDATE       53    45
+REVIEW_BTRC_LOCUS_DUPLICATION_CONFLICT             44    39
+MODELS:                       models  strict  full30p70
+exclusive_evidence                             
+FRAGMENT_SENSITIVITY     119     119        118
+PRIMARY_BTRC              42      39         39
+PRIMARY_FBXW11            83      83         83
+REFERENCE_ANCHOR           2       2          2
+REVIEW_OR_UNSTABLE        37      23         23
+STABLE_LINKED_OTHER      172     153        152
+SUPPORTED LOCI: 67 taxa

@@ -1,0 +1,2 @@
+taxonomic_group,records,unique_sequences,taxids,unique_accessions,exact23,exact23_pct,identical,substitutions,same_class_substitutions,different_class_substitutions,gaps,unknown,identity_observed_pct,identity_all23_pct,region_identity_observed_pct,region_gaps,region_unknown,patterns,contact_same_class_pct,fully_invariant_n,FBXW11_region_identity_observed_pct
+Vertebrata,976,394,409,976,950,97.3360655737705,22394,2,0,2,52,0,99.9910698338989,99.75944404846757,92.06136271493644,4200,0,8,99.9910698338989,9,99.21415808529648

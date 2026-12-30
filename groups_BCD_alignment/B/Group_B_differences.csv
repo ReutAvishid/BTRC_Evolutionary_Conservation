@@ -1,0 +1,133 @@
+candidate_id,accession,species,taxid,taxonomic_group,scan_id,BTRC_position,ref_aa,aligned_aa,difference_type
+BTRC_00819,A0A8B9N6B1,Accipiter nisus,211598.0,Vertebrata,S000646,307,Y,-,gap
+BTRC_02626,,Petromyzon marinus,7757.0,Vertebrata,S001554,307,Y,-,gap
+BTRC_00819,A0A8B9N6B1,Accipiter nisus,211598.0,Vertebrata,S000646,321,R,-,gap
+BTRC_02626,,Petromyzon marinus,7757.0,Vertebrata,S001554,345,S,H,different_class
+BTRC_02626,,Petromyzon marinus,7757.0,Vertebrata,S001554,347,L,M,same_class
+BTRC_02596,,Echinops telfairi,9371.0,Vertebrata,S001537,347,L,X,unknown
+BTRC_02610,,Tupaia belangeri,37347.0,Vertebrata,S001545,385,A,P,different_class
+BTRC_02596,,Echinops telfairi,9371.0,Vertebrata,S001537,385,A,T,different_class
+BTRC_02596,,Echinops telfairi,9371.0,Vertebrata,S001537,401,K,F,different_class
+BTRC_02596,,Echinops telfairi,9371.0,Vertebrata,S001537,403,R,G,different_class
+BTRC_02596,,Echinops telfairi,9371.0,Vertebrata,S001537,426,R,X,unknown
+BTRC_02596,,Echinops telfairi,9371.0,Vertebrata,S001537,428,A,D,different_class
+BTRC_02595,,Erinaceus europaeus,9365.0,Vertebrata,S001536,467,R,X,unknown
+BTRC_02596,,Echinops telfairi,9371.0,Vertebrata,S001537,467,R,-,gap
+BTRC_02595,,Erinaceus europaeus,9365.0,Vertebrata,S001536,468,G,X,unknown
+BTRC_02595,,Erinaceus europaeus,9365.0,Vertebrata,S001536,470,A,X,unknown
+BTRC_02596,,Echinops telfairi,9371.0,Vertebrata,S001537,470,A,V,same_class
+BTRC_02595,,Erinaceus europaeus,9365.0,Vertebrata,S001536,484,S,X,unknown
+BTRC_02596,,Echinops telfairi,9371.0,Vertebrata,S001537,484,S,-,gap
+BTRC_01739,A0AC58MYU4,Castor canadensis,51338.0,Vertebrata,S001107,508,L,-,gap
+BTRC_00335,A0A8C5R471,Leptobrachium leishanense,445787.0,Vertebrata,S000271,508,L,-,gap
+BTRC_00496,A0A673UT95,Suricata suricatta,37032.0,Vertebrata,S000397,508,L,-,gap
+BTRC_00584,A0A4X1U1W1,Sus scrofa,9823.0,Vertebrata,S000459,508,L,-,gap
+BTRC_02610,,Tupaia belangeri,37347.0,Vertebrata,S001545,508,L,X,unknown
+BTRC_01739,A0AC58MYU4,Castor canadensis,51338.0,Vertebrata,S001107,510,R,-,gap
+BTRC_00335,A0A8C5R471,Leptobrachium leishanense,445787.0,Vertebrata,S000271,510,R,-,gap
+BTRC_00496,A0A673UT95,Suricata suricatta,37032.0,Vertebrata,S000397,510,R,-,gap
+BTRC_00584,A0A4X1U1W1,Sus scrofa,9823.0,Vertebrata,S000459,510,R,-,gap
+BTRC_02610,,Tupaia belangeri,37347.0,Vertebrata,S001545,510,R,X,unknown
+BTRC_00897,A0A8C9G5P2,Pavo cristatus,9049.0,Vertebrata,S000697,524,Y,E,different_class
+BTRC_01739,A0AC58MYU4,Castor canadensis,51338.0,Vertebrata,S001107,524,Y,-,gap
+BTRC_00335,A0A8C5R471,Leptobrachium leishanense,445787.0,Vertebrata,S000271,524,Y,-,gap
+BTRC_00496,A0A673UT95,Suricata suricatta,37032.0,Vertebrata,S000397,524,Y,-,gap
+BTRC_00584,A0A4X1U1W1,Sus scrofa,9823.0,Vertebrata,S000459,524,Y,-,gap
+BTRC_02610,,Tupaia belangeri,37347.0,Vertebrata,S001545,524,Y,X,unknown
+BTRC_02607,,Procavia capensis,9813.0,Vertebrata,S001543,557,R,I,different_class
+BTRC_00304,A0A4W2E2R6,Bos indicus x Bos taurus,30522.0,Vertebrata,S000247,557,R,-,gap
+BTRC_02617,,Bos indicus x Bos taurus,30522.0,Vertebrata,S001549,557,R,-,gap
+BTRC_02618,,Pteropus vampyrus,132908.0,Vertebrata,S001550,557,R,X,unknown
+BTRC_00537,A0A9L0IMJ0,Equus asinus,9793.0,Vertebrata,S000286,557,R,-,gap
+BTRC_00356,F6TKR5,Equus caballus,9796.0,Vertebrata,S000286,557,R,-,gap
+BTRC_01588,A0ABI7X093,Felis catus,9685.0,Vertebrata,S000091,557,R,-,gap
+BTRC_00358,U3K1X3,Ficedula albicollis,59894.0,Vertebrata,S000287,557,R,A,different_class
+BTRC_00128,A0ACP2IPX9,Homo sapiens,9606.0,Vertebrata,S000102,557,R,-,gap
+BTRC_00884,A0A7J7TSH7,Myotis myotis,51298.0,Vertebrata,S000689,557,R,-,gap
+BTRC_00309,A0A5F9D6M2,Oryctolagus cuniculus,9986.0,Vertebrata,S000252,557,R,-,gap
+BTRC_00579,A0A2K6P655,Rhinopithecus roxellana,61622.0,Vertebrata,S000456,557,R,-,gap
+BTRC_00319,A0A673UTV8,Suricata suricatta,37032.0,Vertebrata,S000091,557,R,-,gap
+BTRC_00360,A0A286ZU41,Sus scrofa,9823.0,Vertebrata,S000289,557,R,-,gap
+BTRC_00585,A0A4X1U282,Sus scrofa,9823.0,Vertebrata,S000460,557,R,-,gap
+BTRC_00587,A0A4X2K2I4,Vombatus ursinus,29139.0,Vertebrata,S000462,557,R,-,gap
+BTRC_01556,A0A6J2CYK5,Zalophus californianus,9704.0,Vertebrata,S000986,557,R,-,gap
+BTRC_01761,A0A6I9ZE79,Acinonyx jubatus,32536.0,Vertebrata,S000957,557,R,-,gap
+BTRC_01687,A0A6J1ZR98,Acinonyx jubatus,32536.0,Vertebrata,S001010,557,R,-,gap
+BTRC_00669,A0AAD8G2T9,Acipenser oxyrinchus oxyrinchus,40147.0,Vertebrata,S000518,557,R,-,gap
+BTRC_00484,A0A493ST86,Anas platyrhynchos platyrhynchos,8840.0,Vertebrata,S000387,557,R,-,gap
+BTRC_00303,A0A4W2C0K9,Bos indicus x Bos taurus,30522.0,Vertebrata,S000246,557,R,-,gap
+BTRC_00485,A0A4W2C3X5,Bos indicus x Bos taurus,30522.0,Vertebrata,S000388,557,R,-,gap
+BTRC_00372,A0A4W2HNJ2,Bos indicus x Bos taurus,30522.0,Vertebrata,S000300,557,R,-,gap
+BTRC_01579,A0A8B8TXC0,Camelus ferus,419612.0,Vertebrata,S001004,557,R,-,gap
+BTRC_00606,A0A8C0K7Y7,Canis lupus dingo,286419.0,Vertebrata,S000475,557,R,-,gap
+BTRC_01520,A0ABI7X016,Felis catus,9685.0,Vertebrata,S000957,557,R,-,gap
+BTRC_01782,A0A6P8QSZ5,Geotrypetes seraphini,260995.0,Vertebrata,S001126,557,R,-,gap
+BTRC_01807,A0AAX6RXZ4,Heterocephalus glaber,10181.0,Vertebrata,S001147,557,R,-,gap
+BTRC_00590,A0A667HD40,Lynx canadensis,61383.0,Vertebrata,S000276,557,R,-,gap
+BTRC_00140,A0ACP0GK81,Mus musculus,10090.0,Vertebrata,S000112,557,R,-,gap
+BTRC_00174,A0ACP0GKB9,Mus musculus,10090.0,Vertebrata,S000140,557,R,-,gap
+BTRC_00163,A0ACP0GKF0,Mus musculus,10090.0,Vertebrata,S000133,557,R,-,gap
+BTRC_00145,A0ACP0LZN9,Mus musculus,10090.0,Vertebrata,S000117,557,R,-,gap
+BTRC_00885,A0A7J7TSI8,Myotis myotis,51298.0,Vertebrata,S000690,557,R,-,gap
+BTRC_01778,A0A6P6EHA7,Octodon degus,10160.0,Vertebrata,S001122,557,R,-,gap
+BTRC_00283,A0A8C8WPW3,Panthera leo,9689.0,Vertebrata,S000229,557,R,-,gap
+BTRC_00339,A0A8C8WQ34,Panthera leo,9689.0,Vertebrata,S000275,557,R,-,gap
+BTRC_00624,A0A8C8WQ60,Panthera leo,9689.0,Vertebrata,S000488,557,R,-,gap
+BTRC_00340,A0A8C8WQM9,Panthera leo,9689.0,Vertebrata,S000276,557,R,-,gap
+BTRC_00417,A0A8C8WS51,Panthera leo,9689.0,Vertebrata,S000338,557,R,-,gap
+BTRC_01514,A0A9V1G473,Panthera pardus,9691.0,Vertebrata,S000957,557,R,-,gap
+BTRC_01586,A0A9V1G4G8,Panthera pardus,9691.0,Vertebrata,S001010,557,R,-,gap
+BTRC_01488,A0A6J3I3S1,Sapajus apella,9515.0,Vertebrata,S000935,557,R,-,gap
+BTRC_01622,A0A6J3I3S5,Sapajus apella,9515.0,Vertebrata,S001037,557,R,-,gap
+BTRC_01561,A0A6J3I3Y7,Sapajus apella,9515.0,Vertebrata,S000988,557,R,-,gap
+BTRC_01491,A0A6J3I4N8,Sapajus apella,9515.0,Vertebrata,S000936,557,R,-,gap
+BTRC_01624,A0A6J3I5Q1,Sapajus apella,9515.0,Vertebrata,S001038,557,R,-,gap
+BTRC_02344,A0A7L1J8A8,Smutsornis africanus,240209.0,Vertebrata,S001337,557,R,-,gap
+BTRC_00498,A0A674I7S6,Terrapene triunguis,2587831.0,Vertebrata,S000399,557,R,-,gap
+BTRC_02618,,Pteropus vampyrus,132908.0,Vertebrata,S001550,559,F,X,unknown
+BTRC_00537,A0A9L0IMJ0,Equus asinus,9793.0,Vertebrata,S000286,559,F,L,different_class
+BTRC_00356,F6TKR5,Equus caballus,9796.0,Vertebrata,S000286,559,F,L,different_class
+BTRC_01588,A0ABI7X093,Felis catus,9685.0,Vertebrata,S000091,559,F,L,different_class
+BTRC_00358,U3K1X3,Ficedula albicollis,59894.0,Vertebrata,S000287,559,F,-,gap
+BTRC_00128,A0ACP2IPX9,Homo sapiens,9606.0,Vertebrata,S000102,559,F,L,different_class
+BTRC_00884,A0A7J7TSH7,Myotis myotis,51298.0,Vertebrata,S000689,559,F,L,different_class
+BTRC_00309,A0A5F9D6M2,Oryctolagus cuniculus,9986.0,Vertebrata,S000252,559,F,L,different_class
+BTRC_00579,A0A2K6P655,Rhinopithecus roxellana,61622.0,Vertebrata,S000456,559,F,L,different_class
+BTRC_00319,A0A673UTV8,Suricata suricatta,37032.0,Vertebrata,S000091,559,F,L,different_class
+BTRC_00360,A0A286ZU41,Sus scrofa,9823.0,Vertebrata,S000289,559,F,V,different_class
+BTRC_00585,A0A4X1U282,Sus scrofa,9823.0,Vertebrata,S000460,559,F,L,different_class
+BTRC_00587,A0A4X2K2I4,Vombatus ursinus,29139.0,Vertebrata,S000462,559,F,L,different_class
+BTRC_01556,A0A6J2CYK5,Zalophus californianus,9704.0,Vertebrata,S000986,559,F,L,different_class
+BTRC_01761,A0A6I9ZE79,Acinonyx jubatus,32536.0,Vertebrata,S000957,559,F,-,gap
+BTRC_01687,A0A6J1ZR98,Acinonyx jubatus,32536.0,Vertebrata,S001010,559,F,-,gap
+BTRC_00669,A0AAD8G2T9,Acipenser oxyrinchus oxyrinchus,40147.0,Vertebrata,S000518,559,F,-,gap
+BTRC_00484,A0A493ST86,Anas platyrhynchos platyrhynchos,8840.0,Vertebrata,S000387,559,F,-,gap
+BTRC_00303,A0A4W2C0K9,Bos indicus x Bos taurus,30522.0,Vertebrata,S000246,559,F,-,gap
+BTRC_00485,A0A4W2C3X5,Bos indicus x Bos taurus,30522.0,Vertebrata,S000388,559,F,-,gap
+BTRC_00372,A0A4W2HNJ2,Bos indicus x Bos taurus,30522.0,Vertebrata,S000300,559,F,-,gap
+BTRC_01579,A0A8B8TXC0,Camelus ferus,419612.0,Vertebrata,S001004,559,F,-,gap
+BTRC_00606,A0A8C0K7Y7,Canis lupus dingo,286419.0,Vertebrata,S000475,559,F,-,gap
+BTRC_01520,A0ABI7X016,Felis catus,9685.0,Vertebrata,S000957,559,F,-,gap
+BTRC_01782,A0A6P8QSZ5,Geotrypetes seraphini,260995.0,Vertebrata,S001126,559,F,-,gap
+BTRC_01807,A0AAX6RXZ4,Heterocephalus glaber,10181.0,Vertebrata,S001147,559,F,-,gap
+BTRC_00590,A0A667HD40,Lynx canadensis,61383.0,Vertebrata,S000276,559,F,-,gap
+BTRC_00140,A0ACP0GK81,Mus musculus,10090.0,Vertebrata,S000112,559,F,-,gap
+BTRC_00174,A0ACP0GKB9,Mus musculus,10090.0,Vertebrata,S000140,559,F,-,gap
+BTRC_00163,A0ACP0GKF0,Mus musculus,10090.0,Vertebrata,S000133,559,F,-,gap
+BTRC_00145,A0ACP0LZN9,Mus musculus,10090.0,Vertebrata,S000117,559,F,-,gap
+BTRC_00885,A0A7J7TSI8,Myotis myotis,51298.0,Vertebrata,S000690,559,F,-,gap
+BTRC_01778,A0A6P6EHA7,Octodon degus,10160.0,Vertebrata,S001122,559,F,-,gap
+BTRC_00283,A0A8C8WPW3,Panthera leo,9689.0,Vertebrata,S000229,559,F,-,gap
+BTRC_00339,A0A8C8WQ34,Panthera leo,9689.0,Vertebrata,S000275,559,F,-,gap
+BTRC_00624,A0A8C8WQ60,Panthera leo,9689.0,Vertebrata,S000488,559,F,-,gap
+BTRC_00340,A0A8C8WQM9,Panthera leo,9689.0,Vertebrata,S000276,559,F,-,gap
+BTRC_00417,A0A8C8WS51,Panthera leo,9689.0,Vertebrata,S000338,559,F,-,gap
+BTRC_01514,A0A9V1G473,Panthera pardus,9691.0,Vertebrata,S000957,559,F,-,gap
+BTRC_01586,A0A9V1G4G8,Panthera pardus,9691.0,Vertebrata,S001010,559,F,-,gap
+BTRC_01488,A0A6J3I3S1,Sapajus apella,9515.0,Vertebrata,S000935,559,F,-,gap
+BTRC_01622,A0A6J3I3S5,Sapajus apella,9515.0,Vertebrata,S001037,559,F,-,gap
+BTRC_01561,A0A6J3I3Y7,Sapajus apella,9515.0,Vertebrata,S000988,559,F,-,gap
+BTRC_01491,A0A6J3I4N8,Sapajus apella,9515.0,Vertebrata,S000936,559,F,-,gap
+BTRC_01624,A0A6J3I5Q1,Sapajus apella,9515.0,Vertebrata,S001038,559,F,-,gap
+BTRC_02344,A0A7L1J8A8,Smutsornis africanus,240209.0,Vertebrata,S001337,559,F,-,gap
+BTRC_00498,A0A674I7S6,Terrapene triunguis,2587831.0,Vertebrata,S000399,559,F,-,gap

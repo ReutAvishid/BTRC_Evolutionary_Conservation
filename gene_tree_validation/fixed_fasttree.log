@@ -1,0 +1,405 @@
+IQ-TREE multicore version 2.3.6 for Linux x86 64-bit built Aug  1 2024
+Developed by Bui Quang Minh, Nguyen Lam Tung, Olga Chernomor, Heiko Schmidt,
+Dominik Schrempf, Michael Woodhams, Ly Trong Nhan, Thomas Wong
+
+Host:    3ed0ee8b6707 (AVX512, FMA3, 9 GB RAM)
+Command: ./bin/iqtree-2.3.6-Linux-intel/bin/iqtree2 -s WD40_gene_tree_alignment.fasta -t WD40_exploratory_FastTree.nwk --tree-fix -m LG+F+G4 --alrt 1000 -T 8 --seed 20261225 --prefix ../gene_tree_validation/fixed_fasttree
+Seed:    20261225 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Fri Dec 25 22:10:41 2026
+Kernel:  AVX+FMA - 8 threads (9 CPU cores detected)
+
+Reading alignment file WD40_gene_tree_alignment.fasta ... Fasta format detected
+Reading fasta file: done in 0.00182305 secs using 48.76% CPU
+Alignment most likely contains protein sequences
+Alignment has 349 sequences with 345 columns, 345 distinct patterns
+336 parsimony-informative, 8 singleton sites, 1 constant sites
+              Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 0.000141564 secs using 4546% CPU
+   1  WD0001          0.00%    passed     99.79%
+   2  HUMAN_FBXW11    0.00%    passed     99.81%
+   3  MOUSE_BTRC      0.00%    passed     99.00%
+   4  WD0004          0.00%    passed     99.85%
+   5  WD0005         10.43%    passed     39.06%
+   6  WD0006          0.87%    passed     98.62%
+   7  WD0007         17.39%    passed     55.58%
+   8  WD0008          0.00%    passed     99.85%
+   9  MOUSE_FBXW11    0.00%    passed     99.75%
+  10  WD0010          0.00%    passed     98.08%
+  11  WD0011          0.00%    passed     99.36%
+  12  WD0012         13.33%    passed     99.72%
+  13  WD0013          0.00%    passed     99.55%
+  14  WD0014          0.00%    passed     99.95%
+  15  WD0015         16.23%    passed     90.78%
+  16  WD0016         24.06%    failed      0.00%
+  17  WD0017          0.58%    passed     99.79%
+  18  WD0018         11.01%    passed     12.36%
+  19  WD0019         15.65%    passed     59.85%
+  20  WD0020         16.23%    passed     83.07%
+  21  WD0021         15.94%    passed     42.04%
+  22  WD0022         24.64%    passed     37.47%
+  23  WD0023          0.00%    passed     99.36%
+  24  WD0024          0.00%    passed     99.78%
+  25  WD0025          0.00%    passed     99.96%
+  26  WD0026          0.00%    passed     99.55%
+  27  WD0027          1.74%    passed     99.81%
+  28  WD0028         16.81%    failed      0.03%
+  29  WD0029         22.90%    failed      0.00%
+  30  WD0030         39.13%    failed      0.00%
+  31  WD0031         12.75%    passed     52.20%
+  32  WD0032          1.16%    passed     63.34%
+  33  WD0033          0.00%    passed     99.74%
+  34  WD0034          0.00%    passed     99.92%
+  35  WD0035          0.00%    passed     99.56%
+  36  WD0036          0.00%    passed     99.36%
+  37  WD0037          0.87%    passed     99.96%
+  38  WD0038          0.00%    passed     99.61%
+  39  WD0039          0.00%    passed     99.84%
+  40  WD0040          0.00%    passed     99.66%
+  41  WD0041          0.00%    passed     99.73%
+  42  WD0042          0.00%    passed     99.69%
+  43  WD0043          0.00%    passed     99.38%
+  44  WD0044         11.59%    passed     34.99%
+  45  WD0045          1.16%    passed     86.42%
+  46  WD0046         11.59%    passed     50.40%
+  47  WD0047          1.16%    passed     99.12%
+  48  WD0048          0.00%    passed     99.55%
+  49  WD0049          0.58%    passed     99.27%
+  50  WD0050         24.64%    passed     58.04%
+  51  WD0051         17.10%    passed     24.98%
+  52  WD0052         37.39%    passed      5.63%
+  53  WD0053         37.68%    passed     21.16%
+  54  WD0054         11.01%    passed     68.26%
+  55  WD0055         15.07%    passed     99.96%
+  56  WD0056         16.23%    failed      0.51%
+  57  WD0057         11.30%    passed     26.87%
+  58  WD0058         15.94%    passed     30.89%
+  59  WD0059         16.81%    passed     28.99%
+  60  WD0060         24.64%    passed     74.30%
+  61  WD0061         16.52%    passed     33.36%
+  62  WD0062          0.00%    passed     99.91%
+  63  WD0063         36.81%    passed     58.60%
+  64  WD0064          0.00%    passed     98.90%
+  65  WD0065          2.90%    passed     99.34%
+  66  WD0066          0.00%    passed     99.97%
+  67  WD0067          2.03%    passed     96.22%
+  68  WD0068          1.74%    passed     99.85%
+  69  WD0069          0.00%    passed     99.84%
+  70  WD0070          0.00%    passed     99.99%
+  71  WD0071          0.00%    passed     99.94%
+  72  WD0072          0.00%    passed     99.99%
+  73  WD0073          1.74%    passed     99.79%
+  74  WD0074          1.16%    passed     98.32%
+  75  WD0075         15.94%    passed      9.38%
+  76  WD0076         11.88%    passed     37.57%
+  77  WD0077         16.81%    passed     41.08%
+  78  WD0078          2.03%    passed     99.45%
+  79  WD0079         11.01%    passed     66.36%
+  80  WD0080          2.61%    passed     82.65%
+  81  WD0081          0.00%    passed     99.73%
+  82  WD0082          0.00%    passed     99.84%
+  83  WD0083          0.00%    passed     99.98%
+  84  WD0084          0.00%    passed     99.88%
+  85  WD0085          0.00%    passed     99.98%
+  86  WD0086          0.00%    passed     99.80%
+  87  WD0087          0.00%    passed     99.63%
+  88  WD0088          0.00%    passed     99.54%
+  89  WD0089         10.72%    passed     62.44%
+  90  WD0090         10.43%    passed     23.54%
+  91  WD0091         11.59%    passed     96.03%
+  92  WD0092         17.97%    failed      0.17%
+  93  WD0093         17.39%    passed     57.41%
+  94  WD0094         11.30%    passed     50.82%
+  95  WD0095         21.74%    passed     23.07%
+  96  WD0096         16.52%    passed     11.40%
+  97  WD0097         11.88%    passed     41.15%
+  98  WD0098         25.22%    passed     47.51%
+  99  WD0099         15.36%    passed     31.08%
+ 100  WD0100         11.01%    passed     26.07%
+ 101  WD0101          1.16%    passed     97.30%
+ 102  WD0102          0.29%    passed     98.58%
+ 103  WD0103          0.00%    passed     98.51%
+ 104  WD0104         15.07%    passed     99.81%
+ 105  WD0105         11.01%    passed     36.82%
+ 106  WD0106         24.93%    passed     58.66%
+ 107  WD0107         15.94%    passed     62.18%
+ 108  WD0108         11.30%    passed     46.36%
+ 109  WD0109          0.87%    passed     99.75%
+ 110  WD0110         15.65%    passed      7.49%
+ 111  WD0111          0.87%    passed     99.93%
+ 112  WD0112         11.30%    passed     22.23%
+ 113  WD0113         12.17%    passed     76.22%
+ 114  WD0114         15.36%    passed     45.58%
+ 115  WD0115         16.52%    passed     51.56%
+ 116  WD0116          0.00%    passed     99.85%
+ 117  WD0117          0.58%    passed     99.97%
+ 118  WD0118          0.00%    passed     99.82%
+ 119  WD0119          0.00%    passed     99.93%
+ 120  WD0120         22.32%    failed      2.29%
+ 121  WD0121         18.26%    passed     29.55%
+ 122  WD0122         15.36%    failed      4.57%
+ 123  WD0123         16.81%    failed      0.00%
+ 124  WD0124         11.30%    passed     64.59%
+ 125  HUMAN_BTRC      0.00%    passed     99.69%
+ 126  WD0126          0.00%    passed    100.00%
+ 127  WD0127          0.00%    passed     99.49%
+ 128  WD0128          0.29%    passed     98.97%
+ 129  WD0129          0.00%    passed     99.99%
+ 130  WD0130          0.00%    passed     99.81%
+ 131  WD0131          0.00%    passed     99.97%
+ 132  WD0132          0.00%    passed     98.97%
+ 133  WD0133          0.29%    passed    100.00%
+ 134  WD0134         36.52%    passed     38.64%
+ 135  WD0135         10.72%    failed      3.09%
+ 136  WD0136         17.39%    failed      4.99%
+ 137  WD0137         14.78%    failed      2.14%
+ 138  WD0138         24.64%    passed      6.72%
+ 139  WD0139          0.00%    passed     99.62%
+ 140  WD0140          0.00%    passed     99.99%
+ 141  WD0141         17.39%    passed     24.45%
+ 142  WD0142          0.58%    passed     99.98%
+ 143  WD0143         11.30%    passed     21.39%
+ 144  WD0144         10.43%    passed     60.94%
+ 145  WD0145          2.03%    passed     99.36%
+ 146  WD0146         11.01%    passed     33.00%
+ 147  WD0147          2.03%    passed    100.00%
+ 148  WD0148          0.00%    passed     99.34%
+ 149  WD0149          0.00%    passed     99.17%
+ 150  WD0150          2.03%    passed     99.18%
+ 151  WD0151          1.74%    passed     97.31%
+ 152  WD0152          1.16%    passed     99.14%
+ 153  WD0153          0.00%    passed     99.85%
+ 154  WD0154         12.46%    passed     99.91%
+ 155  WD0155          9.28%    passed     99.98%
+ 156  WD0156          3.19%    passed     99.90%
+ 157  WD0157          2.03%    passed     99.69%
+ 158  WD0158         16.52%    passed     49.64%
+ 159  WD0159         16.23%    passed     12.44%
+ 160  WD0160         37.10%    failed      5.00%
+ 161  WD0161         14.20%    passed     13.50%
+ 162  WD0162         11.01%    passed     59.21%
+ 163  WD0163         27.25%    passed     35.75%
+ 164  WD0164         21.74%    passed     52.19%
+ 165  WD0165          1.74%    passed     98.35%
+ 166  WD0166          7.83%    passed     99.34%
+ 167  WD0167          0.87%    passed     97.73%
+ 168  WD0168          0.00%    passed     99.33%
+ 169  WD0169          0.00%    passed     99.52%
+ 170  WD0170          0.00%    passed     99.95%
+ 171  WD0171          0.00%    passed     99.94%
+ 172  WD0172          9.86%    passed     96.45%
+ 173  WD0173         11.59%    passed     38.97%
+ 174  WD0174          0.00%    passed     99.82%
+ 175  WD0175          7.83%    passed     99.94%
+ 176  WD0176          3.77%    passed     99.97%
+ 177  WD0177         12.17%    passed     87.11%
+ 178  WD0178         11.59%    passed     24.53%
+ 179  WD0179         16.52%    passed      7.55%
+ 180  WD0180         11.88%    passed     59.23%
+ 181  WD0181         11.88%    passed     48.54%
+ 182  WD0182          3.48%    passed     92.86%
+ 183  WD0183          0.00%    passed     94.05%
+ 184  WD0184         11.88%    passed     53.53%
+ 185  WD0185         11.88%    passed     53.89%
+ 186  WD0186         11.88%    passed     66.19%
+ 187  WD0187          0.00%    passed     99.85%
+ 188  WD0188         10.43%    passed     28.36%
+ 189  WD0189         15.07%    passed     95.47%
+ 190  WD0190         14.49%    passed     32.39%
+ 191  WD0191         17.39%    passed     46.46%
+ 192  WD0192         26.67%    passed     31.15%
+ 193  WD0193         15.36%    passed     99.88%
+ 194  WD0194          0.00%    passed     99.36%
+ 195  WD0195         13.33%    passed     22.80%
+ 196  WD0196         11.59%    passed     21.70%
+ 197  WD0197         20.87%    passed     99.94%
+ 198  WD0198          0.00%    passed     99.61%
+ 199  WD0199          0.00%    passed     99.81%
+ 200  WD0200         11.88%    passed     41.62%
+ 201  WD0201         16.52%    passed     10.34%
+ 202  WD0202          0.00%    passed     99.82%
+ 203  WD0203          1.74%    passed     99.98%
+ 204  WD0204          0.00%    passed     99.99%
+ 205  WD0205          0.00%    passed     99.13%
+ 206  WD0206         15.94%    passed     54.94%
+ 207  WD0207         15.36%    passed     32.09%
+ 208  WD0208         11.01%    passed     18.44%
+ 209  WD0209         16.52%    passed     26.22%
+ 210  WD0210         24.64%    passed     42.35%
+ 211  WD0211         16.81%    passed     42.90%
+ 212  WD0212         16.23%    failed      4.66%
+ 213  WD0213         16.23%    failed      3.12%
+ 214  WD0214          1.74%    passed     98.12%
+ 215  WD0215          0.00%    passed     99.57%
+ 216  WD0216          0.00%    passed     99.71%
+ 217  WD0217          0.00%    passed     99.85%
+ 218  WD0218         10.72%    passed     50.43%
+ 219  WD0219          0.29%    passed     98.94%
+ 220  WD0220          0.87%    passed     98.64%
+ 221  WD0221          2.90%    passed     98.95%
+ 222  WD0222         10.14%    passed     24.69%
+ 223  WD0223          2.03%    passed     72.37%
+ 224  WD0224         14.49%    passed     62.03%
+ 225  WD0225         17.39%    passed     13.57%
+ 226  WD0226         17.10%    passed     91.80%
+ 227  WD0227         11.30%    passed     98.41%
+ 228  WD0228         15.36%    passed     61.67%
+ 229  WD0229          0.29%    passed     99.98%
+ 230  WD0230          0.00%    passed     99.32%
+ 231  WD0231          1.74%    passed     99.19%
+ 232  WD0232          0.00%    passed     99.93%
+ 233  WD0233          2.61%    passed     86.82%
+ 234  WD0234         16.81%    passed      6.74%
+ 235  WD0235         11.59%    passed     28.57%
+ 236  WD0236          0.58%    passed     99.90%
+ 237  WD0237         17.39%    passed     14.01%
+ 238  WD0238         16.23%    passed     20.47%
+ 239  WD0239         10.72%    passed     68.67%
+ 240  WD0240         24.93%    passed     16.91%
+ 241  WD0241         15.65%    failed      0.05%
+ 242  WD0242         11.88%    passed     38.49%
+ 243  WD0243          2.03%    passed     96.46%
+ 244  WD0244         12.75%    passed     45.65%
+ 245  WD0245         16.52%    passed     29.26%
+ 246  WD0246          0.00%    passed     99.95%
+ 247  WD0247          0.00%    passed     99.80%
+ 248  WD0248          1.74%    passed     99.93%
+ 249  WD0249         24.64%    passed     31.45%
+ 250  WD0250         11.30%    passed     14.17%
+ 251  WD0251         13.33%    passed     93.86%
+ 252  WD0252         17.39%    passed     45.11%
+ 253  WD0253         16.23%    passed     22.48%
+ 254  WD0254         10.43%    passed     38.20%
+ 255  WD0255          0.87%    passed     99.82%
+ 256  WD0256         10.43%    passed     35.47%
+ 257  WD0257         16.81%    passed     53.15%
+ 258  WD0258         17.39%    passed     57.85%
+ 259  WD0259         15.07%    passed     58.34%
+ 260  WD0260         17.10%    passed     32.57%
+ 261  WD0261         17.39%    passed     38.20%
+ 262  WD0262         12.17%    passed     27.12%
+ 263  WD0263         11.30%    passed     92.08%
+ 264  WD0264         16.23%    passed     31.18%
+ 265  WD0265         10.43%    passed     47.14%
+ 266  WD0266          0.29%    passed     99.29%
+ 267  WD0267          3.19%    passed     99.99%
+ 268  WD0268          0.58%    passed     99.19%
+ 269  WD0269          2.90%    passed     99.90%
+ 270  WD0270          1.74%    passed     99.16%
+ 271  WD0271          2.03%    passed     99.59%
+ 272  WD0272          2.03%    passed     98.35%
+ 273  WD0273          2.03%    passed     98.18%
+ 274  WD0274          2.03%    passed     98.16%
+ 275  WD0275          1.74%    passed     99.69%
+ 276  WD0276          1.74%    passed     99.92%
+ 277  WD0277          0.00%    passed     99.59%
+ 278  WD0278         16.52%    passed     34.25%
+ 279  WD0279         11.30%    passed     14.65%
+ 280  WD0280          0.58%    passed     99.98%
+ 281  WD0281         48.12%    passed     21.24%
+ 282  WD0282         16.23%    passed     51.87%
+ 283  WD0283         16.52%    passed     69.90%
+ 284  WD0284         27.54%    passed      5.21%
+ 285  WD0285          0.87%    passed     97.47%
+ 286  WD0286         14.78%    passed     13.12%
+ 287  WD0287         16.52%    passed     18.77%
+ 288  WD0288         14.49%    failed      0.04%
+ 289  WD0289         46.96%    passed     57.72%
+ 290  WD0290          0.58%    passed     95.14%
+ 291  WD0291         17.39%    passed     33.78%
+ 292  WD0292         11.59%    passed     95.41%
+ 293  WD0293         11.30%    passed     57.93%
+ 294  WD0294         16.52%    passed      6.52%
+ 295  WD0295         14.49%    failed      0.06%
+ 296  WD0296         14.49%    passed     28.87%
+ 297  WD0297         11.59%    passed     93.32%
+ 298  WD0298         17.39%    passed     39.11%
+ 299  WD0299         11.30%    passed     56.66%
+ 300  WD0300         16.52%    passed     14.97%
+ 301  WD0301         14.49%    failed      0.03%
+ 302  WD0302         11.30%    passed     54.41%
+ 303  WD0303         11.59%    passed     89.42%
+ 304  WD0304         16.52%    passed      9.32%
+ 305  WD0305         14.49%    passed     10.60%
+ 306  WD0306         16.52%    passed     10.83%
+ 307  WD0307          0.58%    passed     97.26%
+ 308  WD0308         17.39%    passed     46.39%
+ 309  WD0309         15.65%    passed     95.46%
+ 310  WD0310          0.00%    passed     99.80%
+ 311  WD0311         19.42%    passed     80.18%
+ 312  WD0312          0.00%    passed     99.99%
+ 313  WD0313          0.00%    passed     99.97%
+ 314  WD0314          0.00%    passed     98.89%
+ 315  WD0315          0.00%    passed     99.45%
+ 316  WD0316          0.00%    passed     99.55%
+ 317  WD0317          0.00%    passed     99.60%
+ 318  WD0318          4.35%    passed    100.00%
+ 319  WD0319          0.00%    passed     99.96%
+ 320  WD0320          7.83%    passed     99.92%
+ 321  WD0321          0.00%    passed     99.92%
+ 322  WD0322          0.00%    passed     99.53%
+ 323  WD0323          0.00%    passed     99.98%
+ 324  WD0324          0.00%    passed     99.98%
+ 325  WD0325          0.00%    passed     99.97%
+ 326  WD0326          8.70%    passed     99.47%
+ 327  WD0327          0.00%    passed     99.33%
+ 328  WD0328          0.00%    passed     99.32%
+ 329  WD0329         11.59%    passed     99.61%
+ 330  WD0330          0.00%    passed     99.95%
+ 331  WD0331         31.59%    passed     99.98%
+ 332  WD0332          4.06%    passed     99.99%
+ 333  WD0333          0.00%    passed     99.88%
+ 334  WD0334          9.86%    passed     95.14%
+ 335  WD0335          0.00%    passed     99.95%
+ 336  WD0336          0.00%    passed     99.12%
+ 337  WD0337          0.00%    passed     99.69%
+ 338  WD0338          0.00%    passed     99.92%
+ 339  WD0339          0.00%    passed     99.95%
+ 340  WD0340         10.72%    passed     98.97%
+ 341  WD0341          3.19%    passed     99.99%
+ 342  WD0342          0.00%    passed     99.61%
+ 343  WD0343         13.91%    passed     99.99%
+ 344  WD0344          0.00%    passed     99.58%
+ 345  WD0345          0.00%    passed     99.72%
+ 346  WD0346          0.00%    passed     99.85%
+ 347  WD0347          6.09%    passed     99.98%
+ 348  WD0348          0.00%    passed     99.68%
+ 349  OUT_FBXW7      10.14%    passed     73.44%
+****  TOTAL           8.62%  19 sequences failed composition chi2 test (p-value<5%; df=19)
+Reading input tree file WD40_exploratory_FastTree.nwk ...
+
+NOTE: 79 MB RAM (0 GB) is required!
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -57207.401
+2. Current log-likelihood: -57151.680
+3. Current log-likelihood: -57149.860
+4. Current log-likelihood: -57149.826
+Optimal log-likelihood: -57149.820
+Gamma shape alpha: 1.299
+Parameters optimization took 4 rounds (9.902 sec)
+Wrote distance file to... 
+BEST SCORE FOUND : -57149.820
+
+Testing tree branches by SH-like aLRT with 1000 replicates...
+Alternative NNI shows better log-likelihood -57149.454 > -57149.820
+Alternative NNI shows better log-likelihood -57149.806 > -57149.820
+Alternative NNI shows better log-likelihood -57148.518 > -57149.820
+Alternative NNI shows better log-likelihood -57148.133 > -57149.820
+Alternative NNI shows better log-likelihood -57149.520 > -57149.820
+Alternative NNI shows better log-likelihood -57148.679 > -57149.820
+Alternative NNI shows better log-likelihood -57149.456 > -57149.820
+Alternative NNI shows better log-likelihood -57149.420 > -57149.820
+6.237 sec.
+Total tree length: 80.260
+
+Total number of iterations: 0
+CPU time used for tree search: 0.000 sec (0h:0m:0s)
+Wall-clock time used for tree search: 0.000 sec (0h:0m:0s)
+Total CPU time used: 124.476 sec (0h:2m:4s)
+Total wall-clock time used: 16.194 sec (0h:0m:16s)
+
+Analysis results written to: 
+  IQ-TREE report:                ../gene_tree_validation/fixed_fasttree.iqtree
+  Maximum-likelihood tree:       ../gene_tree_validation/fixed_fasttree.treefile
+  Screen log file:               ../gene_tree_validation/fixed_fasttree.log
+
+Date and Time: Fri Dec 25 22:10:58 2026

@@ -1,0 +1,12 @@
+﻿taxonomic_group,total,stable_across_tests,REFERENCE_BTRC,STABLE_BTRC_BRANCH_WITH_EXTERNAL_EVIDENCE,STABLE_BTRC_BRANCH_PENDING_RECONCILIATION,STABLE_FBXW11_BRANCH_PENDING_RECONCILIATION,REVIEW
+Annelida,31,16,0,0,0,0,31
+Arthropoda,54,4,0,0,0,0,54
+Cephalochordata,24,17,0,0,0,0,24
+Chordata;Tunicata,2,2,0,0,0,0,2
+Echinodermata,36,21,0,0,0,0,36
+Hemichordata,6,4,0,0,0,0,6
+Mollusca,47,31,0,0,0,0,47
+Nematoda,10,9,0,0,0,0,10
+Rotifera,28,24,0,0,0,0,28
+Tunicata,6,5,0,0,0,0,6
+Vertebrata,410,407,1,8,34,21,346

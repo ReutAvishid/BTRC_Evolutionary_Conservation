@@ -1,0 +1,34 @@
+external 2OVR_B_primary 347
+external 2OVR_B_crop_sensitivity 337
+external 1NEX_D_primary 343
+external 1NEX_D_crop_sensitivity 333
+external 3SMR_A_primary 302
+external 5GSA_A_primary 359
+{
+  "unique_models": 455,
+  "groups": {
+    "AB_BTRC_supported": 225,
+    "D_FBXW11_supported": 126,
+    "C_unverified": 104
+  },
+  "core_models": 421,
+  "all_membership_rows": 897,
+  "taxid_counts": {
+    "AB_BTRC_supported": 404,
+    "C_unverified": 105,
+    "D_FBXW11_supported": 388
+  },
+  "paired_taxids": 327,
+  "taxonomy_review_models": 104,
+  "external_primary": 4,
+  "external_crop_sensitivity": 2,
+  "excluded_original_models": 0,
+  "missing_prior_model_joins": 0,
+  "all_residue_rows": 10465,
+  "notes": "No new orthology claims; original groups and provisional taxonomy retained. External controls are individual experimental PDB structures, not an evolutionary sample. No inferential p-values."
+}
+protein  TM_reference  aligned_seq_identity  mapped_sites  pocket_mapping_agree_n  pocket_identity  pocket_chemistry  free_Jaccard
+  FBXW7       0.76209              0.323024            23                      21         0.130435          0.260870      0.589234
+   Cdc4       0.74162              0.264085            21                      18         0.095238          0.238095      0.582410
+   WDR5       0.82626              0.260714            23                       0         0.000000          0.000000      0.619949
+    EED       0.81999              0.178947            23                      15         0.173913          0.217391      0.546457

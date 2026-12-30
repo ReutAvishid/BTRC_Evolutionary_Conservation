@@ -1,0 +1,14 @@
+{
+  "n_expected": 455,
+  "n_control_pass": 455,
+  "n_control_failed": 0,
+  "n_reference_controls": 8,
+  "n_reference_targets": 3,
+  "n_model_pocket_rows": 5005,
+  "n_shared_candidate_rows": 0,
+  "input_sha256": {
+    "BTRC_TM_align_structural_validation_results.zip": "34fdd2e32327ab8ec40fdced147567342a9a8f9690d2464f4f513b7bb1dc6642",
+    "BTRC_orthology_results.zip": "7efcb0983f85fac1d7ed2c4af7831cbc0dea84b467bd72e9cc3df56a35226a38",
+    "BTRC_integrated_ConSurf_RMSD_results.zip": "e1db78ddf560bd53f1542aa88c9dfd89981292025db27632d1b84784b878c6f4"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "target_records": 818,
+  "source_status": {
+    "NCBI_PROTEIN_GENEID_TAXID": 7,
+    "ENSEMBL_XREF_TAXID": 37,
+    "GENOMIC_CDS_LOCUS_SUPPORTED": 715,
+    "UNRESOLVED": 21,
+    "ENSEMBL_PROTEIN_TRANSCRIPT_GENE": 37,
+    "REVIEW_MULTIPLE_OR_CONFLICTING_LOCI": 1
+  },
+  "new_supported": 796,
+  "protein_source_records": 748,
+  "uniprot_records": 781,
+  "all_records": 9677,
+  "updated_record_tiers": {
+    "CONFIRMED": 4200,
+    "HOLD": 1308,
+    "PROVISIONAL": 4169
+  },
+  "updated_group_tiers": {
+    "CONFIRMED": 2207,
+    "PROVISIONAL": 3985
+  },
+  "updated_reps": {
+    "CONFIRMED": 654
+  },
+  "domain_PASS_tiers": {
+    "CONFIRMED": 2588,
+    "HOLD": 21,
+    "PROVISIONAL": 1
+  },
+  "target_ensembl_rescue": 37
+}

@@ -1,0 +1,9 @@
+group,subset,n,exact_23,identity_observed_pct
+A,all_unique,105,97,99.66735966735966
+A,structural_subset_unique,83,77,99.68437664387164
+B,all_unique,780,726,99.88229359340843
+B,structural_subset_unique,160,156,99.94557823129252
+C,all_unique,346,181,60.72644721906924
+C,structural_subset_unique,104,77,80.31892572387747
+D,all_unique,394,374,99.97783196630459
+D,structural_subset_unique,126,124,100.0

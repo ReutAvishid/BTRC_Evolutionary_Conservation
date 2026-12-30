@@ -1,0 +1,98 @@
+{
+  "method": "FASTTREE",
+  "tree_tips": 349,
+  "represented_records": 654,
+  "species_taxa": 327,
+  "rooted_at": "OUT_FBXW7",
+  "split": {
+    "node_id": "N0672",
+    "tips": 118,
+    "taxa": 235,
+    "taxonomic_lca": "7742",
+    "taxonomic_lca_name": "Vertebrata",
+    "child_lca": "117571;7742",
+    "overlap_taxa": 140,
+    "overlap_taxids": "10020;10029;10036;10089;10090;10116;10141;10181;1026970;103695;106734;109678;118797;1196302;1230840;127582;132585;1328070;132908;13616;146911;156563;1706337;176946;185453;1868482;186990;187382;194338;219594;223781;230844;2489341;260995;2696672;27687;283338;28377;286419;29073;29088;29139;30464;30521;30522;30538;30608;321398;32536;34839;34884;35019;35670;37032;372326;38626;40147;40151;40157;419612;42100;43179;43346;44394;481883;482537;48277;48883;51154;51337;51338;55149;591936;59463;59479;59729;59894;61853;64176;649802;68415;79684;8478;8502;8630;8663;8673;8790;8840;8845;8932;89673;9031;9054;9103;9135;91951;9240;9258;9305;9365;9371;93934;9483;94885;9515;9544;9565;9595;9598;9601;9606;9615;9627;9643;9646;9669;9685;9689;9691;9696;9704;9708;9739;9749;9767;9771;9793;9796;9798;9823;9837;9874;9913;9915;9925;9940;9986;9994;9999",
+    "event": "SPECIES_OVERLAP_DUPLICATION_CANDIDATE",
+    "SH_aLRT": "",
+    "UFBoot": "",
+    "fasttree_local_support": 0.855,
+    "supported": false
+  },
+  "btrc_side_node": {
+    "node_id": "N0671",
+    "tips": 83,
+    "taxa": 213,
+    "taxonomic_lca": "7742",
+    "taxonomic_lca_name": "Vertebrata",
+    "child_lca": "7757;7742",
+    "overlap_taxa": 0,
+    "overlap_taxids": "",
+    "event": "DISJOINT_TAXA_LCA_AMBIGUOUS",
+    "SH_aLRT": "",
+    "UFBoot": "",
+    "fasttree_local_support": 0.735,
+    "supported": false
+  },
+  "fbxw11_side_node": {
+    "node_id": "N0506",
+    "tips": 35,
+    "taxa": 162,
+    "taxonomic_lca": "117571",
+    "taxonomic_lca_name": "Euteleostomi",
+    "child_lca": "7898;32523",
+    "overlap_taxa": 0,
+    "overlap_taxids": "",
+    "event": "DISJOINT_TAXA_SPECIATION_COMPATIBLE",
+    "SH_aLRT": "",
+    "UFBoot": "",
+    "fasttree_local_support": 0.991,
+    "supported": false
+  },
+  "anchor_side_counts": {
+    "BTRC_SIDE": 243,
+    "FBXW11_SIDE": 167,
+    "OUTSIDE_HUMAN_ANCHOR_SPLIT": 244
+  },
+  "events": {
+    "DISJOINT_TAXA_SPECIATION_COMPATIBLE": 162,
+    "DISJOINT_TAXA_LCA_AMBIGUOUS": 150,
+    "SPECIES_OVERLAP_DUPLICATION_CANDIDATE": 35,
+    "OUTGROUP_ROOT_NOT_RECONCILED": 1
+  },
+  "strong_nodes": 0,
+  "mouse_BTRC": {
+    "node_id": "N0665",
+    "tips": 45,
+    "taxa": 130,
+    "taxonomic_lca": "7742",
+    "taxonomic_lca_name": "Vertebrata",
+    "child_lca": "314293;7742",
+    "overlap_taxa": 0,
+    "overlap_taxids": "",
+    "event": "DISJOINT_TAXA_LCA_AMBIGUOUS",
+    "SH_aLRT": "",
+    "UFBoot": "",
+    "fasttree_local_support": 0.795,
+    "supported": false
+  },
+  "mouse_FBXW11": {
+    "node_id": "N0501",
+    "tips": 7,
+    "taxa": 87,
+    "taxonomic_lca": "9347",
+    "taxonomic_lca_name": "Eutheria",
+    "child_lca": "9989;9347",
+    "overlap_taxa": 0,
+    "overlap_taxids": "",
+    "event": "DISJOINT_TAXA_LCA_AMBIGUOUS",
+    "SH_aLRT": "",
+    "UFBoot": "",
+    "fasttree_local_support": 0.835,
+    "supported": false
+  },
+  "strict_status": {
+    "REVIEW_PENDING_ROOT_AND_RECONCILIATION": 653,
+    "REFERENCE_BTRC": 1
+  }
+}

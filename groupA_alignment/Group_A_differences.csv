@@ -1,0 +1,19 @@
+species,accession,scan_id,BTRC_position,reference_aa,aligned_aa,difference_type
+Ophiophagus hannah,V8NPT9,S001381,307,Y,-,gap
+Cavia porcellus,H0V5K9,S000054,347,L,-,gap
+Eptatretus burgeri,A0A8C4QN38,S000678,467,R,-,gap
+Eptatretus burgeri,A0A8C4QN38,S000678,468,G,-,gap
+Eptatretus burgeri,A0A8C4QN38,S000678,470,A,-,gap
+Eptatretus burgeri,A0A8C4QN38,S000678,484,S,-,gap
+Eptatretus burgeri,A0A8C4QN38,S000678,508,L,I,same_chemical_class
+Latimeria chalumnae,H3A8H2,S001555,510,R,H,different_chemical_class
+Latimeria chalumnae,H3A8H2,S001555,524,Y,W,same_chemical_class
+Eptatretus burgeri,A0A8C4QN38,S000678,524,Y,S,different_chemical_class
+Macaca mulatta,A0A1D5QQM3,S000036,557,R,-,gap
+Mustela putorius furo,M3YZQ8,S000091,557,R,-,gap
+Oryctolagus cuniculus,A0A5F9DUZ1,S000050,557,R,-,gap
+Sus scrofa,A0A5G2QI74,S000306,557,R,-,gap
+Macaca mulatta,A0A1D5QQM3,S000036,559,F,L,different_chemical_class
+Mustela putorius furo,M3YZQ8,S000091,559,F,L,different_chemical_class
+Oryctolagus cuniculus,A0A5F9DUZ1,S000050,559,F,L,different_chemical_class
+Sus scrofa,A0A5G2QI74,S000306,559,F,L,different_chemical_class

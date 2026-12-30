@@ -1,0 +1,82 @@
+group,metric,n,median,q25,q75
+A,Volume,81,326.75,316.252,346.066
+A,Total SASA,81,92.364,89.536,96.668
+A,Polar SASA,81,39.932,37.767,42.03
+A,Apolar SASA,81,53.136,49.513,57.966
+A,Mean alpha sphere radius,81,3.864,3.849,3.896
+A,Mean alp. sph. solvent access,81,0.491,0.486,0.514
+A,Cent. of mass - Alpha Sphere max dist,81,8.333,8.306,8.717
+A,Number of Alpha Spheres,81,33.0,32.0,34.0
+A,Druggability Score,81,0.004,0.003,0.008
+B,Volume,152,321.435,313.90325,340.33225000000004
+B,Total SASA,152,91.6,89.264,97.18199999999999
+B,Polar SASA,152,39.887,38.7885,42.008
+B,Apolar SASA,152,51.928,49.513,56.759
+B,Mean alpha sphere radius,152,3.8555,3.84,3.877
+B,Mean alp. sph. solvent access,152,0.491,0.484,0.50225
+B,Cent. of mass - Alpha Sphere max dist,152,8.3445,8.30875,8.6725
+B,Number of Alpha Spheres,152,33.0,32.0,34.0
+B,Druggability Score,152,0.004,0.003,0.006
+C,Volume,102,320.5835,312.978,358.14925
+C,Total SASA,102,90.7645,87.099,98.45975
+C,Polar SASA,102,39.3845,37.7,42.1685
+C,Apolar SASA,102,51.928,48.305,55.551
+C,Mean alpha sphere radius,102,3.8495,3.832,3.87175
+C,Mean alp. sph. solvent access,102,0.491,0.48024999999999995,0.5025
+C,Cent. of mass - Alpha Sphere max dist,102,8.344,8.286,8.972249999999999
+C,Number of Alpha Spheres,102,32.0,30.0,34.0
+C,Druggability Score,102,0.004,0.00125,0.00775
+D,Volume,126,324.7695,312.18600000000004,355.679
+D,Total SASA,126,91.1435,87.36,96.06700000000001
+D,Polar SASA,126,38.816,37.7,40.937
+D,Apolar SASA,126,52.532,49.513,56.759
+D,Mean alpha sphere radius,126,3.8625,3.8442499999999997,3.882
+D,Mean alp. sph. solvent access,126,0.489,0.483,0.50075
+D,Cent. of mass - Alpha Sphere max dist,126,8.326,8.26625,8.45025
+D,Number of Alpha Spheres,126,33.0,32.0,34.0
+D,Druggability Score,126,0.009,0.006,0.013
+ALL,Volume,453,323.361,313.732,349.787
+ALL,Total SASA,453,91.657,88.148,97.011
+ALL,Polar SASA,453,39.865,37.722,42.03
+ALL,Apolar SASA,453,51.928,49.513,56.759
+ALL,Mean alpha sphere radius,453,3.859,3.841,3.88
+ALL,Mean alp. sph. solvent access,453,0.491,0.483,0.503
+ALL,Cent. of mass - Alpha Sphere max dist,453,8.34,8.289,8.679
+ALL,Number of Alpha Spheres,453,33.0,31.0,34.0
+ALL,Druggability Score,453,0.005,0.003,0.009
+CORE421,Volume,421,323.352,313.928,346.961
+CORE421,Total SASA,421,91.565,88.215,96.69
+CORE421,Polar SASA,421,39.865,37.722,41.986
+CORE421,Apolar SASA,421,51.928,49.513,56.759
+CORE421,Mean alpha sphere radius,421,3.859,3.842,3.877
+CORE421,Mean alp. sph. solvent access,421,0.491,0.484,0.502
+CORE421,Cent. of mass - Alpha Sphere max dist,421,8.34,8.291,8.673
+CORE421,Number of Alpha Spheres,421,33.0,32.0,34.0
+CORE421,Druggability Score,421,0.005,0.003,0.01
+REVIEW34,Volume,32,330.8105,301.34375,404.8785
+REVIEW34,Total SASA,32,92.429,83.67025,113.01175
+REVIEW34,Polar SASA,32,41.583,38.608999999999995,53.07175
+REVIEW34,Apolar SASA,32,51.324,44.078250000000004,63.098749999999995
+REVIEW34,Mean alpha sphere radius,32,3.8725,3.7625,3.96425
+REVIEW34,Mean alp. sph. solvent access,32,0.506,0.441,0.5355000000000001
+REVIEW34,Cent. of mass - Alpha Sphere max dist,32,8.3535,8.163250000000001,10.258
+REVIEW34,Number of Alpha Spheres,32,28.5,21.75,33.0
+REVIEW34,Druggability Score,32,0.001,0.0,0.0035
+C_outlier,Volume,18,355.259,316.82574999999997,408.63875
+C_outlier,Total SASA,18,93.2925,83.29275,122.45349999999999
+C_outlier,Polar SASA,18,42.2295,37.085,57.47925
+C_outlier,Apolar SASA,18,49.513,44.984,64.91
+C_outlier,Mean alpha sphere radius,18,3.7744999999999997,3.7315,3.96775
+C_outlier,Mean alp. sph. solvent access,18,0.4675,0.435,0.5645
+C_outlier,Cent. of mass - Alpha Sphere max dist,18,8.4495,7.015750000000001,10.041500000000001
+C_outlier,Number of Alpha Spheres,18,22.5,18.25,28.5
+C_outlier,Druggability Score,18,0.0,0.0,0.001
+C_other,Volume,84,318.7365,312.82025,336.6905
+C_other,Total SASA,84,90.59700000000001,87.1155,97.46175
+C_other,Polar SASA,84,38.816,37.7,42.03
+C_other,Apolar SASA,84,51.928,48.305,54.645
+C_other,Mean alpha sphere radius,84,3.851,3.838,3.87
+C_other,Mean alp. sph. solvent access,84,0.491,0.48275,0.5
+C_other,Cent. of mass - Alpha Sphere max dist,84,8.342500000000001,8.2875,8.751
+C_other,Number of Alpha Spheres,84,33.0,31.0,34.0
+C_other,Druggability Score,84,0.005,0.003,0.009

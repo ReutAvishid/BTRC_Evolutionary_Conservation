@@ -1,0 +1,46 @@
+{
+  "records": 9677,
+  "unique_ids": 9677,
+  "pilot_mouse_records": 93,
+  "other_records": 9584,
+  "uniprot_records_loaded": 9385,
+  "active_uniprot_entries": 9234,
+  "ncbi_gene_results": 1428,
+  "ensembl_gene_results": 435,
+  "identity_status": {
+    "EXACT_RECORD_TAXON": 8598,
+    "NO_ACCESSION": 38,
+    "TAXON_CONFLICT": 1,
+    "FRAGMENT_ACCESSION_CONSISTENT": 728,
+    "UNIPARC_FRAGMENT_NO_UNIPROTKB": 159,
+    "NO_ACTIVE_ENTRY": 151,
+    "SEQUENCE_MISMATCH": 2
+  },
+  "mapping_status": {
+    "MOUSE_PILOT_DIRECT": 91,
+    "CURRENT_GENE_SOURCE_CONFIRMED": 3311,
+    "NO_LOCUS_EVIDENCE": 279,
+    "MOUSE_MGI_GENE_CONFIRMED": 2,
+    "PREDICTED_ORF_PROTEOME_ONLY": 4617,
+    "SPECIALIST_XREF_ONLY": 2,
+    "NOT_IDENTITY_VERIFIED": 351,
+    "FRAGMENT_SOURCE_LINK_ONLY": 728,
+    "REVIEW_MULTIPLE_CURRENT_GENE_IDS": 22,
+    "GENE_XREF_ONLY": 274
+  },
+  "locus_record_counts": {
+    "CONFIRMED": 3404,
+    "HOLD": 1380,
+    "PROVISIONAL": 4893
+  },
+  "locus_groups": {
+    "CONFIRMED": 1505,
+    "PROVISIONAL": 4637
+  },
+  "proposed_reps": {
+    "CONFIRMED": 426,
+    "PROVISIONAL": 181
+  },
+  "cross_database_conflict_components": 0,
+  "records_with_coordinates": 3286
+}

@@ -1,0 +1,23 @@
+{
+  "unique_models": 455,
+  "groups": {
+    "AB_BTRC_supported": 225,
+    "D_FBXW11_supported": 126,
+    "C_unverified": 104
+  },
+  "core_models": 421,
+  "all_membership_rows": 897,
+  "taxid_counts": {
+    "AB_BTRC_supported": 404,
+    "C_unverified": 105,
+    "D_FBXW11_supported": 388
+  },
+  "paired_taxids": 327,
+  "taxonomy_review_models": 104,
+  "external_primary": 4,
+  "external_crop_sensitivity": 2,
+  "excluded_original_models": 0,
+  "missing_prior_model_joins": 0,
+  "all_residue_rows": 10465,
+  "notes": "No new orthology claims; original groups and provisional taxonomy retained. External controls are individual experimental PDB structures, not an evolutionary sample. No inferential p-values."
+}

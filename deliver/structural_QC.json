@@ -1,0 +1,31 @@
+{
+  "unique_structures": 455,
+  "reconstructed_fits": 1352,
+  "max_rmsd_reconstruction_error_A": 1.7763568394002505e-15,
+  "group_overlap": {
+    "A": {
+      "A": 81,
+      "B": 8,
+      "C": 0,
+      "D": 0
+    },
+    "B": {
+      "A": 8,
+      "B": 152,
+      "C": 0,
+      "D": 0
+    },
+    "C": {
+      "A": 0,
+      "B": 0,
+      "C": 104,
+      "D": 0
+    },
+    "D": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 126
+    }
+  }
+}

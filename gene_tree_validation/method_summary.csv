@@ -1,0 +1,7 @@
+﻿method,tree_tips,records,BTRC_side,FBXW11_side,outside,excluded
+FastTree,349,654,243,167,244,0
+IQ_initial,349,654,315,167,172,0
+IQ_fixed_SH,349,654,243,167,244,0
+QC_filtered,309,614,242,167,205,40
+trim95,349,654,241,169,244,0
+IQ_snapshot_SH,349,654,243,167,244,0

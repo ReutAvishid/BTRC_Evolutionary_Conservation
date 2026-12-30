@@ -1,0 +1,63 @@
+1P22_A 20 0
+6M94_A 7 0
+6M90_A 15 2
+6M91_A 11 1
+6M92_A 15 1
+6M93_A 10 1
+3SMR_A 13 1
+3SMR_B 11 1
+3SMR_C 13 1
+3SMR_D 13 1
+6DY7_A 13 1
+8G3C_A 12 1
+5GSA_A 20 1
+5GSA_B 21 1
+     ligand_key          category  n_receptor_contacts  n_peptide_contacts  detected  pocket_id  contact_recall  ligand_atom_fraction_in_alpha_union  druggability
+ 6M90_A_J91_601    BTRC_interface                   10                   5      True        2.0        0.300000                             0.193548         0.008
+ 6M91_A_J97_601    BTRC_interface                   11                   6      True        1.0        0.363636                             0.343750         0.011
+ 6M92_A_J8V_601    BTRC_interface                   11                   5      True       15.0        0.545455                             0.400000         0.000
+ 6M93_A_J8Y_601    BTRC_interface                    8                   4      True        1.0        0.375000                             0.240000         0.017
+ 6M90_A_J91_602        BTRC_other                    4                   0     False        NaN             NaN                                  NaN           NaN
+3SMR_A_NP7_1000 external_positive                   16                   0      True        8.0        0.562500                             0.384615         0.001
+3SMR_B_NP7_1000 external_positive                   16                   0      True        1.0        0.750000                             0.846154         0.228
+3SMR_C_NP7_1000 external_positive                   16                   0      True        7.0        0.500000                             0.384615         0.001
+3SMR_D_NP7_1000 external_positive                   16                   0      True        6.0        0.437500                             0.384615         0.001
+ 5GSA_A_73K_501 external_positive                   12                   0      True        1.0        0.750000                             0.846154         0.532
+ 5GSA_B_73K_501 external_positive                   12                   0      True        2.0        0.666667                             0.846154         0.625
+ 6DY7_A_HH7_401 external_positive                   15                   0      True        1.0        0.933333                             0.944444         0.529
+ 8G3C_A_YJN_401 external_positive                   11                   0      True        4.0        1.000000                             1.000000         0.258
+structure             condition  ref_pocket  fixed_free_Jaccard  fixed_volume_ratio  mapped_lining_fraction  matched  target_pocket  alpha_Jaccard  lining_recall  volume_A3  druggability
+   1P22_A   substrate_diphospho           1            1.000000            1.000000                     1.0     True            1.0       1.000000       1.000000    456.385         0.004
+   1P22_A   substrate_diphospho           5            1.000000            1.000000                     1.0     True            5.0       1.000000       1.000000    394.978         0.000
+   1P22_A   substrate_diphospho          11            1.000000            1.000000                     1.0     True           11.0       1.000000       1.000000    229.028         0.000
+   6M94_A substrate_monophospho           1            0.775970            1.018492                     1.0     True            1.0       0.566845       0.944444    758.099         0.020
+   6M94_A substrate_monophospho           5            0.813084            1.125196                     1.0    False            NaN            NaN            NaN        NaN           NaN
+   6M94_A substrate_monophospho          11            0.832071            0.955526                     1.0    False            NaN            NaN            NaN        NaN           NaN
+   6M90_A          glue_NRX2776           1            0.756724            1.044097                     1.0     True            2.0       0.722819       0.777778    490.362         0.008
+   6M90_A          glue_NRX2776           5            0.780785            1.059468                     1.0    False            NaN            NaN            NaN        NaN           NaN
+   6M90_A          glue_NRX2776          11            0.870440            1.004043                     1.0    False            NaN            NaN            NaN        NaN           NaN
+   6M91_A        glue_NRX103094           1            0.763838            1.039829                     1.0     True            1.0       0.717806       0.777778    472.474         0.011
+   6M91_A        glue_NRX103094           5            0.760487            1.035994                     1.0    False            NaN            NaN            NaN        NaN           NaN
+   6M91_A        glue_NRX103094          11            0.854777            0.962264                     1.0    False            NaN            NaN            NaN        NaN           NaN
+   6M92_A          glue_NRX2663           1            0.765568            1.056899                     1.0     True            2.0       0.705291       0.722222    472.726         0.008
+   6M92_A          glue_NRX2663           5            0.784107            0.985133                     1.0     True            8.0       0.808802       0.875000    325.258         0.000
+   6M92_A          glue_NRX2663          11            0.864691            0.950135                     1.0    False            NaN            NaN            NaN        NaN           NaN
+   6M93_A          glue_NRX1933           1            0.767241            1.041252                     1.0     True            1.0       0.707148       0.777778    493.124         0.017
+   6M93_A          glue_NRX1933           5            0.697165            1.061033                     1.0    False            NaN            NaN            NaN        NaN           NaN
+   6M93_A          glue_NRX1933          11            0.839241            0.958221                     1.0    False            NaN            NaN            NaN        NaN           NaN
+    ligand_key       category  ref_pocket  n_lining_contact_overlap  contact_recall  ligand_atom_fraction_in_reference_alpha_union
+6M90_A_J91_601 BTRC_interface           1                         7        0.700000                                       0.290323
+6M90_A_J91_601 BTRC_interface           5                         4        0.400000                                       0.000000
+6M90_A_J91_601 BTRC_interface          11                         0        0.000000                                       0.000000
+6M90_A_J91_602     BTRC_other           1                         0        0.000000                                       0.000000
+6M90_A_J91_602     BTRC_other           5                         0        0.000000                                       0.000000
+6M90_A_J91_602     BTRC_other          11                         0        0.000000                                       0.000000
+6M91_A_J97_601 BTRC_interface           1                         8        0.727273                                       0.375000
+6M91_A_J97_601 BTRC_interface           5                         4        0.363636                                       0.000000
+6M91_A_J97_601 BTRC_interface          11                         1        0.090909                                       0.000000
+6M92_A_J8V_601 BTRC_interface           1                         8        0.727273                                       0.466667
+6M92_A_J8V_601 BTRC_interface           5                         4        0.363636                                       0.000000
+6M92_A_J8V_601 BTRC_interface          11                         1        0.090909                                       0.000000
+6M93_A_J8Y_601 BTRC_interface           1                         7        0.875000                                       0.360000
+6M93_A_J8Y_601 BTRC_interface           5                         3        0.375000                                       0.000000
+6M93_A_J8Y_601 BTRC_interface          11                         0        0.000000                                       0.000000

@@ -1,0 +1,88 @@
+region  models  all30_MSA  all30_agree
+    C1     455        412          408
+    C2     455        411          409
+    C3     455        441          421
+TARGET     455        442          421
+         group  threshold                metric  n      mean    median        q1        q3
+  PRIMARY_BTRC         70     target_SASA_ratio 13  1.030981  1.032715  1.027245  1.035243
+  PRIMARY_BTRC         70    mean_control_ratio 13  0.970020  0.969456  0.965830  0.972597
+  PRIMARY_BTRC         70  target_abs_log_ratio 13  0.030490  0.032192  0.026880  0.034637
+  PRIMARY_BTRC         70 control_abs_log_ratio 13  0.053293  0.053152  0.052715  0.056572
+  PRIMARY_BTRC         70   delta_abs_log_ratio 13 -0.022803 -0.021961 -0.026223 -0.018514
+PRIMARY_FBXW11         70     target_SASA_ratio 82  1.023030  1.020667  1.014329  1.031496
+PRIMARY_FBXW11         70    mean_control_ratio 82  0.933889  0.929916  0.917538  0.951407
+PRIMARY_FBXW11         70  target_abs_log_ratio 82  0.022720  0.020456  0.014228  0.031010
+PRIMARY_FBXW11         70 control_abs_log_ratio 82  0.073680  0.078255  0.055225  0.088936
+PRIMARY_FBXW11         70   delta_abs_log_ratio 82 -0.050960 -0.054564 -0.070382 -0.035527
+exclusive_evidence    label  msa_aa
+FRAGMENT_SENSITIVITY  A349   T         1
+                      A434   T         1
+                      F523   T         1
+                      G408   C         1
+                      G432   A         1
+                      H352   C         1
+                      I433   V         1
+                      K365   Y         1
+                      L311   R         1
+                      L351   R         1
+                      L472   V         1
+                      N394   L         1
+                      R285   S         1
+                      R367   K         1
+                      R390   Q         1
+                      R410   K         1
+                      R431   D         1
+                      R521   G         1
+                      S309   T         1
+                      S325   T         1
+                      S448   L         1
+                      Y271   S         1
+                      Y488   D         1
+REVIEW_OR_UNSTABLE    A349   T         1
+                      A391   G         1
+                      A434   T         1
+                      F523   T         1
+                      G408   C         1
+                      G432   A         1
+                      H352   C         1
+                      I433   V         1
+                      K365   Y         1
+                      L311   R         1
+                      L351   R         1
+                      L472   V         1
+                      N394   L         1
+                      R285   S         1
+                      R390   S         1
+                      R431   D         1
+                      R521   G         1
+                      S309   T         1
+                      S448   L         1
+                      Y271   F         1
+                      Y488   D         1
+STABLE_LINKED_OTHER   A349   F         1
+                      A391   G         1
+                      A434   T         1
+                      F523   T         1
+                      G308   D         1
+                      G408   A         1
+                      G432   A         1
+                      H352   C         1
+                      I433   V         1
+                      K365   Y         1
+                      L311   R         1
+                      L351   R         1
+                      L472   V         1
+                      N394   I         1
+                      R285   S         1
+                      R367   H         1
+                      R390   N         1
+                      R410   L         1
+                      R431   N         1
+                      R474   H         1
+                      R521   G         1
+                      S309   T         1
+                      S325   N         1
+                      S448   V         1
+                      Y271   S         1
+                      Y488   D         1
+                             W         1

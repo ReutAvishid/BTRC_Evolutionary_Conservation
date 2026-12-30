@@ -1,0 +1,6 @@
+dataset,query,n_sequences,alignment_columns,query_length,exact_input_alignment,tree_leaf_ids_match,grades_query_sequence_match,pocket_residues_mapped,atom_number_or_aa_mismatch_expected,msa_count_difference_rows,server_total_match
+A,S000002,50,393,348,True,True,True,23,5.0,0,True
+AB,S000002,107,455,348,True,True,True,23,5.0,0,True
+ABC,S000002,221,812,348,True,True,True,23,5.0,0,True
+D,S000004,59,433,350,True,True,True,23,0.0,0,True
+DB,Input_seq_SEQRES_A,300,782,435,,True,True,23,,0,True

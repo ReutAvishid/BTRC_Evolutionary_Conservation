@@ -1,0 +1,16 @@
+﻿method,branch,branch_tips,core_memberships,fragment_memberships,fragment_models,local_support,SH_aLRT
+base_FastTree,BTRC_SIDE,83,243,132,40,0.735,
+base_FastTree,FBXW11_SIDE,35,167,223,23,0.991,
+base_FastTree,ANCHOR_MRCA,118,410,355,63,0.855,
+augmented_all,BTRC_SIDE,107,243,218,80,0.784,
+augmented_all,FBXW11_SIDE,48,167,245,39,0.993,
+augmented_all,ANCHOR_MRCA,155,410,463,119,0.942,
+augmented_strict,BTRC_SIDE,105,243,216,78,0.794,
+augmented_strict,FBXW11_SIDE,45,167,241,35,0.991,
+augmented_strict,ANCHOR_MRCA,150,410,457,113,0.936,
+augmented_strict_trim95,BTRC_SIDE,103,241,216,78,0.767,
+augmented_strict_trim95,FBXW11_SIDE,47,169,241,35,0.825,
+augmented_strict_trim95,ANCHOR_MRCA,150,410,457,113,0.596,
+strict_SH,BTRC_SIDE,105,243,216,78,,80.0
+strict_SH,FBXW11_SIDE,45,167,241,35,,99.1
+strict_SH,ANCHOR_MRCA,150,410,457,113,,93.7

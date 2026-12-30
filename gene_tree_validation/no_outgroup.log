@@ -1,0 +1,103 @@
+FastTree Version 2.2.1 Double precision, OpenMP (2 threads)
+Alignment: no_outgroup.fasta
+Amino acid distances: BLOSUM45 Joins: balanced Support: SH-like 1000
+Search: Normal +NNI +SPR (2 rounds range 10) +ML-NNI opt-each=1
+TopHits: 1.00*sqrtN close=default refresh=0.80
+ML Model: Le-Gascuel 2008, CAT approximation with 20 rate categories
+Ignored unknown character X (seen 234 times)
+      0.14 seconds: Joined    100 of    345
+      0.26 seconds: Joined    200 of    345
+Initial topology in 0.38 seconds
+Refining topology: 34 rounds ME-NNIs, 2 rounds ME-SPRs, 17 rounds ML-NNIs
+      0.38 seconds: ME NNI round 1 of 34, 1 of 346 splits
+      0.48 seconds: ME NNI round 3 of 34, 201 of 346 splits, 7 changes (max delta 0.019)
+      0.65 seconds: SPR round   1 of   2, 101 of 694 nodes
+      0.83 seconds: SPR round   1 of   2, 201 of 694 nodes
+      1.00 seconds: SPR round   1 of   2, 301 of 694 nodes
+      1.13 seconds: SPR round   1 of   2, 401 of 694 nodes
+      1.29 seconds: SPR round   1 of   2, 501 of 694 nodes
+      1.44 seconds: SPR round   1 of   2, 601 of 694 nodes
+      1.56 seconds: ME NNI round 12 of 34, 1 of 346 splits
+      1.82 seconds: SPR round   2 of   2, 101 of 694 nodes
+      1.98 seconds: SPR round   2 of   2, 201 of 694 nodes
+      2.18 seconds: SPR round   2 of   2, 301 of 694 nodes
+      2.35 seconds: SPR round   2 of   2, 401 of 694 nodes
+      2.50 seconds: SPR round   2 of   2, 501 of 694 nodes
+      2.66 seconds: SPR round   2 of   2, 601 of 694 nodes
+      2.77 seconds: ME NNI round 23 of 34, 1 of 346 splits
+Total branch-length 37.313 after 2.82 sec
+      3.01 seconds: ML Lengths 101 of 346 splits
+      3.21 seconds: ML Lengths 201 of 346 splits
+      3.39 seconds: ML Lengths 301 of 346 splits
+      4.11 seconds: ML NNI round 1 of 17, 101 of 346 splits, 18 changes (max delta 12.074)
+      4.79 seconds: ML NNI round 1 of 17, 201 of 346 splits, 37 changes (max delta 12.074)
+      5.40 seconds: ML NNI round 1 of 17, 301 of 346 splits, 64 changes (max delta 12.074)
+ML-NNI round 1: LogLk = -59123.374 NNIs 81 max delta 12.07 Time 5.66
+      5.77 seconds: Site likelihoods with rate category 1 of 20
+      5.88 seconds: Site likelihoods with rate category 2 of 20
+      5.99 seconds: Site likelihoods with rate category 3 of 20
+      6.11 seconds: Site likelihoods with rate category 4 of 20
+      6.23 seconds: Site likelihoods with rate category 5 of 20
+      6.36 seconds: Site likelihoods with rate category 7 of 20
+      6.51 seconds: Site likelihoods with rate category 9 of 20
+      6.67 seconds: Site likelihoods with rate category 11 of 20
+      6.82 seconds: Site likelihoods with rate category 13 of 20
+      6.97 seconds: Site likelihoods with rate category 15 of 20
+      7.12 seconds: Site likelihoods with rate category 17 of 20
+      7.25 seconds: Site likelihoods with rate category 19 of 20
+Switched to using 20 rate categories (CAT approximation)
+Rate categories were divided by 1.160 so that average rate = 1.0
+CAT-based log-likelihoods may not be comparable across runs
+      7.48 seconds: ML NNI round 2 of 17, 1 of 346 splits
+      8.13 seconds: ML NNI round 2 of 17, 101 of 346 splits, 21 changes (max delta 2.250)
+      8.78 seconds: ML NNI round 2 of 17, 201 of 346 splits, 32 changes (max delta 5.930)
+      9.43 seconds: ML NNI round 2 of 17, 301 of 346 splits, 41 changes (max delta 7.714)
+ML-NNI round 2: LogLk = -56305.364 NNIs 57 max delta 7.71 Time 9.76
+      9.76 seconds: ML NNI round 3 of 17, 1 of 346 splits
+     10.39 seconds: ML NNI round 3 of 17, 101 of 346 splits, 16 changes (max delta 6.814)
+     11.10 seconds: ML NNI round 3 of 17, 201 of 346 splits, 20 changes (max delta 6.814)
+ML-NNI round 3: LogLk = -56285.509 NNIs 34 max delta 6.81 Time 11.65
+     11.64 seconds: ML NNI round 4 of 17, 1 of 346 splits
+     12.48 seconds: ML NNI round 4 of 17, 101 of 346 splits, 13 changes (max delta 3.871)
+ML-NNI round 4: LogLk = -56276.087 NNIs 21 max delta 3.87 Time 13.19
+     13.18 seconds: ML NNI round 5 of 17, 1 of 346 splits
+     14.05 seconds: ML NNI round 5 of 17, 101 of 346 splits, 12 changes (max delta 0.368)
+ML-NNI round 5: LogLk = -56274.819 NNIs 18 max delta 0.37 Time 14.32
+     14.31 seconds: ML NNI round 6 of 17, 1 of 346 splits
+ML-NNI round 6: LogLk = -56274.746 NNIs 15 max delta 0.00 Time 15.10
+Turning off heuristics for final round of ML NNIs (converged)
+     15.09 seconds: ML NNI round 7 of 17, 1 of 346 splits
+     15.93 seconds: ML NNI round 7 of 17, 101 of 346 splits, 9 changes (max delta 0.000)
+     16.77 seconds: ML NNI round 7 of 17, 201 of 346 splits, 10 changes (max delta 0.000)
+     17.59 seconds: ML NNI round 7 of 17, 301 of 346 splits, 12 changes (max delta 0.000)
+ML-NNI round 7: LogLk = -56273.841 NNIs 22 max delta 0.00 Time 17.97 (final)
+     17.96 seconds: ML Lengths 1 of 346 splits
+     18.26 seconds: ML Lengths 101 of 346 splits
+     18.57 seconds: ML Lengths 201 of 346 splits
+     18.89 seconds: ML Lengths 301 of 346 splits
+Optimize all lengths: LogLk = -56273.805 Time 19.03
+     20.02 seconds: ML split tests for    100 of    345 internal splits
+     21.81 seconds: ML split tests for    300 of    345 internal splits
+     22.23 seconds: Site likelihoods with rate category 1 of 20
+     22.35 seconds: Site likelihoods with rate category 2 of 20
+     22.46 seconds: Site likelihoods with rate category 3 of 20
+     22.57 seconds: Site likelihoods with rate category 4 of 20
+     22.68 seconds: Site likelihoods with rate category 5 of 20
+     22.79 seconds: Site likelihoods with rate category 6 of 20
+     22.90 seconds: Site likelihoods with rate category 7 of 20
+     23.02 seconds: Site likelihoods with rate category 8 of 20
+     23.15 seconds: Site likelihoods with rate category 9 of 20
+     23.31 seconds: Site likelihoods with rate category 10 of 20
+     23.43 seconds: Site likelihoods with rate category 11 of 20
+     23.56 seconds: Site likelihoods with rate category 12 of 20
+     23.68 seconds: Site likelihoods with rate category 13 of 20
+     23.78 seconds: Site likelihoods with rate category 14 of 20
+     23.89 seconds: Site likelihoods with rate category 15 of 20
+     24.03 seconds: Site likelihoods with rate category 16 of 20
+     24.13 seconds: Site likelihoods with rate category 17 of 20
+     24.25 seconds: Site likelihoods with rate category 18 of 20
+     24.36 seconds: Site likelihoods with rate category 19 of 20
+     24.47 seconds: Site likelihoods with rate category 20 of 20
+     24.57 seconds: Optimizing alpha round 1
+Gamma(20) LogLk = -56838.753 alpha = 1.651 rescaling lengths by 1.072
+Total time: 24.57 seconds Unique: 348/348 Bad splits: 0/345

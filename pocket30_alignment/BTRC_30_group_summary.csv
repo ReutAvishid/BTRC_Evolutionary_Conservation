@@ -1,0 +1,7 @@
+group,models,complete_30_matches,identical,substitutions,gaps,unknown,identity_pct_all30,models_with_mapping_review,mapping_agree_sites,mapping_review_sites,both_unmapped_sites,unique_patterns
+ALL,455,417,13058,564,28,0,95.66300366300366,27,13378,247,25,24
+A,73,67,2174,6,10,0,99.26940639269407,4,2173,8,9,6
+A+B,8,8,240,0,0,0,100.0,0,240,0,0,1
+B,144,141,4315,1,4,0,99.88425925925925,3,4313,5,2,3
+C,104,77,2553,557,10,0,81.82692307692308,19,2877,233,10,18
+D,126,124,3776,0,4,0,99.8941798941799,1,3775,1,4,2

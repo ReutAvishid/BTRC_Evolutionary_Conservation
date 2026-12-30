@@ -1,0 +1,292 @@
+{
+  "methods": [
+    {
+      "method": "FastTree",
+      "tree_tips": 349,
+      "records": 654,
+      "BTRC_side": 243,
+      "FBXW11_side": 167,
+      "outside": 244,
+      "excluded": 0
+    },
+    {
+      "method": "IQ_initial",
+      "tree_tips": 349,
+      "records": 654,
+      "BTRC_side": 315,
+      "FBXW11_side": 167,
+      "outside": 172,
+      "excluded": 0
+    },
+    {
+      "method": "IQ_fixed_SH",
+      "tree_tips": 349,
+      "records": 654,
+      "BTRC_side": 243,
+      "FBXW11_side": 167,
+      "outside": 244,
+      "excluded": 0
+    },
+    {
+      "method": "QC_filtered",
+      "tree_tips": 309,
+      "records": 614,
+      "BTRC_side": 242,
+      "FBXW11_side": 167,
+      "outside": 205,
+      "excluded": 40
+    },
+    {
+      "method": "trim95",
+      "tree_tips": 349,
+      "records": 654,
+      "BTRC_side": 241,
+      "FBXW11_side": 169,
+      "outside": 244,
+      "excluded": 0
+    },
+    {
+      "method": "IQ_snapshot_SH",
+      "tree_tips": 349,
+      "records": 654,
+      "BTRC_side": 243,
+      "FBXW11_side": 167,
+      "outside": 244,
+      "excluded": 0
+    }
+  ],
+  "branches": [
+    {
+      "method": "FastTree",
+      "branch": "BTRC_SIDE",
+      "tips": 83,
+      "records": 243,
+      "taxa": 213,
+      "raw_label": 0.735,
+      "FastTree_local_support": 0.735,
+      "SH_aLRT": "",
+      "UFBoot": ""
+    },
+    {
+      "method": "FastTree",
+      "branch": "FBXW11_SIDE",
+      "tips": 35,
+      "records": 167,
+      "taxa": 162,
+      "raw_label": 0.991,
+      "FastTree_local_support": 0.991,
+      "SH_aLRT": "",
+      "UFBoot": ""
+    },
+    {
+      "method": "FastTree",
+      "branch": "ANCHOR_MRCA",
+      "tips": 118,
+      "records": 410,
+      "taxa": 235,
+      "raw_label": 0.855,
+      "FastTree_local_support": 0.855,
+      "SH_aLRT": "",
+      "UFBoot": ""
+    },
+    {
+      "method": "IQ_initial",
+      "branch": "BTRC_SIDE",
+      "tips": 145,
+      "records": 315,
+      "taxa": 280,
+      "raw_label": null,
+      "FastTree_local_support": "",
+      "SH_aLRT": "",
+      "UFBoot": ""
+    },
+    {
+      "method": "IQ_initial",
+      "branch": "FBXW11_SIDE",
+      "tips": 35,
+      "records": 167,
+      "taxa": 162,
+      "raw_label": null,
+      "FastTree_local_support": "",
+      "SH_aLRT": "",
+      "UFBoot": ""
+    },
+    {
+      "method": "IQ_initial",
+      "branch": "ANCHOR_MRCA",
+      "tips": 180,
+      "records": 482,
+      "taxa": 302,
+      "raw_label": null,
+      "FastTree_local_support": "",
+      "SH_aLRT": "",
+      "UFBoot": ""
+    },
+    {
+      "method": "IQ_fixed_SH",
+      "branch": "BTRC_SIDE",
+      "tips": 83,
+      "records": 243,
+      "taxa": 213,
+      "raw_label": "0.735/83.2",
+      "FastTree_local_support": "",
+      "SH_aLRT": 83.2,
+      "UFBoot": ""
+    },
+    {
+      "method": "IQ_fixed_SH",
+      "branch": "FBXW11_SIDE",
+      "tips": 35,
+      "records": 167,
+      "taxa": 162,
+      "raw_label": "0.991/99",
+      "FastTree_local_support": "",
+      "SH_aLRT": 99.0,
+      "UFBoot": ""
+    },
+    {
+      "method": "IQ_fixed_SH",
+      "branch": "ANCHOR_MRCA",
+      "tips": 118,
+      "records": 410,
+      "taxa": 235,
+      "raw_label": "0.855/89.6",
+      "FastTree_local_support": "",
+      "SH_aLRT": 89.6,
+      "UFBoot": ""
+    },
+    {
+      "method": "QC_filtered",
+      "branch": "BTRC_SIDE",
+      "tips": 82,
+      "records": 242,
+      "taxa": 212,
+      "raw_label": 0.748,
+      "FastTree_local_support": 0.748,
+      "SH_aLRT": "",
+      "UFBoot": ""
+    },
+    {
+      "method": "QC_filtered",
+      "branch": "FBXW11_SIDE",
+      "tips": 35,
+      "records": 167,
+      "taxa": 162,
+      "raw_label": 0.991,
+      "FastTree_local_support": 0.991,
+      "SH_aLRT": "",
+      "UFBoot": ""
+    },
+    {
+      "method": "QC_filtered",
+      "branch": "ANCHOR_MRCA",
+      "tips": 117,
+      "records": 409,
+      "taxa": 234,
+      "raw_label": 0.844,
+      "FastTree_local_support": 0.844,
+      "SH_aLRT": "",
+      "UFBoot": ""
+    },
+    {
+      "method": "trim95",
+      "branch": "BTRC_SIDE",
+      "tips": 81,
+      "records": 241,
+      "taxa": 212,
+      "raw_label": 0.793,
+      "FastTree_local_support": 0.793,
+      "SH_aLRT": "",
+      "UFBoot": ""
+    },
+    {
+      "method": "trim95",
+      "branch": "FBXW11_SIDE",
+      "tips": 37,
+      "records": 169,
+      "taxa": 163,
+      "raw_label": 0.904,
+      "FastTree_local_support": 0.904,
+      "SH_aLRT": "",
+      "UFBoot": ""
+    },
+    {
+      "method": "trim95",
+      "branch": "ANCHOR_MRCA",
+      "tips": 118,
+      "records": 410,
+      "taxa": 235,
+      "raw_label": 0.823,
+      "FastTree_local_support": 0.823,
+      "SH_aLRT": "",
+      "UFBoot": ""
+    },
+    {
+      "method": "IQ_snapshot_SH",
+      "branch": "BTRC_SIDE",
+      "tips": 83,
+      "records": 243,
+      "taxa": 213,
+      "raw_label": 83,
+      "FastTree_local_support": "",
+      "SH_aLRT": 83.0,
+      "UFBoot": ""
+    },
+    {
+      "method": "IQ_snapshot_SH",
+      "branch": "FBXW11_SIDE",
+      "tips": 35,
+      "records": 167,
+      "taxa": 162,
+      "raw_label": 99.2,
+      "FastTree_local_support": "",
+      "SH_aLRT": 99.2,
+      "UFBoot": ""
+    },
+    {
+      "method": "IQ_snapshot_SH",
+      "branch": "ANCHOR_MRCA",
+      "tips": 118,
+      "records": 410,
+      "taxa": 235,
+      "raw_label": 89,
+      "FastTree_local_support": "",
+      "SH_aLRT": 89.0,
+      "UFBoot": ""
+    }
+  ],
+  "no_outgroup": [
+    {
+      "branch": "BTRC_SIDE",
+      "base_tips": 83,
+      "exact_split_present": true,
+      "local_support": 0.735,
+      "minimum_tip_changes_to_any_split": 0
+    },
+    {
+      "branch": "FBXW11_SIDE",
+      "base_tips": 35,
+      "exact_split_present": true,
+      "local_support": 0.991,
+      "minimum_tip_changes_to_any_split": 0
+    },
+    {
+      "branch": "ANCHOR_MRCA",
+      "base_tips": 118,
+      "exact_split_present": true,
+      "local_support": 0.855,
+      "minimum_tip_changes_to_any_split": 0
+    }
+  ],
+  "stable": 540,
+  "triage": {
+    "REVIEW": 590,
+    "STABLE_BTRC_BRANCH_PENDING_RECONCILIATION": 34,
+    "STABLE_BTRC_BRANCH_WITH_EXTERNAL_EVIDENCE": 8,
+    "STABLE_FBXW11_BRANCH_PENDING_RECONCILIATION": 21,
+    "REFERENCE_BTRC": 1
+  },
+  "trim_identical_tips": 55,
+  "trim_unique_sequences": 311,
+  "records_with_trim_identity": 324
+}

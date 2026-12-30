@@ -1,0 +1,21 @@
+                    group  before_QC  strict_mapping  full30_p70  full30_p90
+             PRIMARY_BTRC         14              13          13          13
+           PRIMARY_FBXW11         83              83          83          83
+  PRIMARY_BTRC_EXACT_LINK         10               9           9           9
+PRIMARY_FBXW11_EXACT_LINK         33              33          33          33
+       STABLE_LINKED_BTRC        143             136         134         132
+       FRAGMENT_ONLY_BTRC         77              77          77          77
+    AUGMENTED_BRANCH_BTRC        220             213         211         209
+     STABLE_LINKED_FBXW11         86              86          86          86
+     FRAGMENT_ONLY_FBXW11         33              33          32          26
+  AUGMENTED_BRANCH_FBXW11        119             119         118         112
+    STABLE_LINKED_OUTSIDE         68              53          53          53
+    FRAGMENT_ONLY_OUTSIDE          9               9           9           8
+ AUGMENTED_BRANCH_OUTSIDE         77              62          62          61
+               ORIGINAL_A         73              68          67          67
+               ORIGINAL_B        144             140         139         136
+               ORIGINAL_C        104              80          79          78
+               ORIGINAL_D        125             122         121         115
+             ORIGINAL_A+B          7               7           7           7
+       REVIEW_OR_UNSTABLE         37              23          22          21
+Common taxa 5

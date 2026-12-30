@@ -1,0 +1,7 @@
+pocket,records,unique_sequences,taxids,example_species,example_accession,example_candidate_id,exact,substitutions,gaps,unknown
+YRSLSALKRRAANGRGASLRYRF,122,97,99,Ailuropoda melanoleuca,G1MGX1,BTRC_00051,23,0,0,0
+YRSLSALKRRAANGRGASLRY-L,4,4,4,Macaca mulatta,A0A1D5QQM3,BTRC_00039,21,1,1,0
+-RSLSALKRRAANGRGASLRYRF,1,1,1,Ophiophagus hannah,V8NPT9,BTRC_02434,22,0,1,0
+YRS-SALKRRAANGRGASLRYRF,1,1,1,Cavia porcellus,H0V5K9,BTRC_00062,22,0,1,0
+YRSLSALKRRAANGRGASLHWRF,1,1,1,Latimeria chalumnae,H3A8H2,BTRC_02627,21,2,0,0
+YRSLSALKRRAANG----IRSRF,1,1,1,Eptatretus burgeri,A0A8C4QN38,BTRC_00862,17,2,4,0

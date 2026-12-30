@@ -1,0 +1,26 @@
+{
+  "member_count": 897,
+  "model_count": 455,
+  "membership_links": {
+    "NO_VERIFIED_LOCUS": 15,
+    "MAPPED_TO_RECONCILED_LOCUS": 400,
+    "LOCUS_WITHOUT_TREE_REP": 482
+  },
+  "mapped_statuses": {
+    "REVIEW_EVENT_UNRESOLVED": 231,
+    "SUPPORTED_PARALOG_TO_BTRC": 139,
+    "EXTERNAL_CORROBORATED_BTRC_CANDIDATE": 22,
+    "REFERENCE_FBXW11_PARALOG": 1,
+    "REVIEW_TOPOLOGY_OR_QC": 3,
+    "FBXW11_PARALOG_CANDIDATE": 3,
+    "REFERENCE_BTRC": 1
+  },
+  "model_link_states": {
+    "NO_LOCUS_LINK": 153,
+    "ALL_MEMBERSHIPS_LINKED": 302
+  },
+  "models_any_link": 302,
+  "mapped_exact_rep_sequence": 163,
+  "linked_different_isoform": 237,
+  "models_all_same_branch_and_all_linked": 302
+}

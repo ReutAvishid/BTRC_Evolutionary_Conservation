@@ -1,0 +1,40 @@
+{
+  "models": 455,
+  "memberships": 897,
+  "selected": 123,
+  "selected_identity_100": 122,
+  "selected_structure_QC70": 122,
+  "group_counts": {
+    "TOPOLOGY_ONLY_FAMILY": 48,
+    "CORE_BTRC": 39,
+    "EXTENDED_BTRC": 32,
+    "EXTERNAL_FAMILY": 4
+  },
+  "block_coverage": {
+    "CORE_BTRC": 38,
+    "EXTENDED_BTRC": 32,
+    "EXTERNAL_FAMILY": 4,
+    "TOPOLOGY_ONLY_FAMILY": 48
+  },
+  "source_sha256": {
+    "digestive_overlay/123_models_with_digestive_overlay.csv": "32786c8f05e706f789d292a5a40af69b4706646d08313bd65292f99d03d4e76b",
+    "distant_species/455_models_distance_screen.csv": "9fce3dff21d4641ff0158a5d45042fcae03923927c7b37dfeddccf2f441ae19b",
+    "distant_species/84_family_loci_two_evidence_tiers.csv": "484c7fa7a195220bcc7edc700800c0b892f031266d84430c1f1bf6b815828cc9",
+    "distant_species/897_memberships_distant_audit.csv": "bb48cc2682af04c92200bb560c9334d517475416636060479455fbf5873e0051",
+    "gene_tree_v2/taxonomy_0.xml": "be7bca2a6706e1337e5120eaf25267435242dcdd252fa8bb5a137ae64e4f5fb7",
+    "gene_tree_v2/taxonomy_1.xml": "e021f912bde94a1d2caf132a11098512d51dcb3d134d5c81f7a340f8fb3ee812",
+    "gene_tree_v2/taxonomy_2.xml": "b46ee451f45b3eb53cccd16d001475140e0bbfe9f55fd0b0ecd0b50566645a6f",
+    "orthology_final/final_654_locus_ledger.csv": "81f527e2bf0c00de4c629a0f3b7976dd6e754b7124bc2dd42f467e230da858b6",
+    "orthology_final/final_BTRC_study_population.csv": "1a928e0eec4290674d86338db6ee105eed4bdbb2500734d7f03760f22d16d190",
+    "pocket30_main/contact_split_geometry_by_model.csv": "d3b04b916fc73a1773fb033ef275a6de2da3a035b5760b39628534aa56cebe8d",
+    "pocket30_main/contact_split_sequence_by_model.csv": "4890493d91de0c6e5bb95065e4392cfb67bd0afdf373b383eddbee5f56479440",
+    "pocket30_main/matched_geometry_by_model.csv": "36fcb17b37ed69442f002594f9f8a58921fc3e110d53e8704219c021e20c8755",
+    "pocket30_main/reference_30_contact_definition.csv": "6d1f43b1941eed0b1c9b4ce344928da483baa6222d3786dd2f14fca847d0f5f5",
+    "pocket30_main/reference_regions.csv": "9bb973b61174774084972f4dde463581e56c9cc05873dc5d251d3b52933480cb",
+    "pocket30_properties/FBXW11_reference_matched_by_model.csv": "a2eddaa0e1d4ff380bc49742c505d23d6a38a256b546156fa59da1f49d446c83",
+    "pocket30_properties/historical_ConSurf_region_summary.csv": "748e29b0669d4b92322eb4cdfbd8bd8aeff0b429ee318171b327051b0ec585d3",
+    "pocket30_properties/matched_SASA_by_model.csv": "4b519ca88259dd6eebe2fe22db851844a54c239649e799d5e0ddf8e213f22492",
+    "pocket30_properties/matched_properties_by_model.csv": "23c0fe6048312f36189a20c54eecf408acc9064c45183b906c5e8b90a42fbf56",
+    "pocket30_properties/target_models_455_complete.csv": "47962c96b93c8aea5e40370ba4334197b5a20986b9c02c20adb8ea0a9d9ea065"
+  }
+}

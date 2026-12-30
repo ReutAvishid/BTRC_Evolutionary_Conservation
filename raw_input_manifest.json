@@ -1,0 +1,3072 @@
+[
+  {
+    "path": "inputs/1797323930_ConSurf.tar.gz",
+    "bytes": 1103081,
+    "sha256": "01928b5a370adab76c66076a61431c6d959f4991ae83aa4d043e53362f4fe6c3",
+    "parts": []
+  },
+  {
+    "path": "inputs/1797366828_ConSurf.tar.gz",
+    "bytes": 1098819,
+    "sha256": "36acea7ccb8184fe6b4d5dcec54d8af13f73461c1e75673d7f9df42a0a5ddbbf",
+    "parts": []
+  },
+  {
+    "path": "inputs/1797367717_ConSurf.tar.gz",
+    "bytes": 1044290,
+    "sha256": "c080c7df2df112f22a9e115f1bb6091999d89845aeafdd0d96c1622c45edafdc",
+    "parts": []
+  },
+  {
+    "path": "inputs/1797368687_ConSurf.tar.gz",
+    "bytes": 1025079,
+    "sha256": "cb5ee8d5ab41572368e2c7610dd9279e7bdef02a7eed49a9ead383d02071847f",
+    "parts": []
+  },
+  {
+    "path": "inputs/1P22_A_ConSurfDB.tar.gz",
+    "bytes": 10183055,
+    "sha256": "439af7471b17a5ae0fb823512a59b910b33c299ceec92810bc37b640ef3073ca",
+    "parts": []
+  },
+  {
+    "path": "inputs/BTRC_ConSurf_inputs_results.zip",
+    "bytes": 80730,
+    "sha256": "030f59e48f10acd9e13eee1beed2a3331d4648de54f62ff76fc1e5db437e8b5a",
+    "parts": []
+  },
+  {
+    "path": "inputs/BTRC_OMA_V2_results(1).zip",
+    "bytes": 2814581,
+    "sha256": "18ee35636aaa9812fb50f3fcf5e73bab8d5cb3864db23851846237eaabd65fef",
+    "parts": []
+  },
+  {
+    "path": "inputs/BTRC_RMSD_results.zip",
+    "bytes": 374450,
+    "sha256": "f94baabc7530ac630079dc8101b1bc99d56b320d63c4e4f06037ffd55399b403",
+    "parts": []
+  },
+  {
+    "path": "inputs/BTRC_domain_analysis_results(1).zip",
+    "bytes": 12005421,
+    "sha256": "e55668c027300d9fa93c643f4197becbf7f0c42dbfbb28d53881ebe33936fb80",
+    "parts": []
+  },
+  {
+    "path": "inputs/BTRC_downloaded_structures_V2_results(1).zip",
+    "bytes": 53940614,
+    "sha256": "243349c6a7f7716ed9f02f5a5f260ffad4b72cd8b36d9c311987345b7831d535",
+    "parts": [
+      "inputs/archive_parts/BTRC_downloaded_structures_V2_results(1).zip.part01",
+      "inputs/archive_parts/BTRC_downloaded_structures_V2_results(1).zip.part02",
+      "inputs/archive_parts/BTRC_downloaded_structures_V2_results(1).zip.part03"
+    ]
+  },
+  {
+    "path": "inputs/BTRC_evolutionary_RMSD.zip",
+    "bytes": 101219,
+    "sha256": "6747f42b8e54ce36315dda0fbe41b25c00618e2afffff1048ef0f2d92ee10c13",
+    "parts": []
+  },
+  {
+    "path": "inputs/BTRC_external_orthology_results.zip",
+    "bytes": 900999,
+    "sha256": "d86b3b399632428f3e4770939b30b0a3170a6445906f4e8db65d674684b1961e",
+    "parts": []
+  },
+  {
+    "path": "inputs/BTRC_orthology_results.zip",
+    "bytes": 711780,
+    "sha256": "7efcb0983f85fac1d7ed2c4af7831cbc0dea84b467bd72e9cc3df56a35226a38",
+    "parts": []
+  },
+  {
+    "path": "inputs/BTRC_phylogeny_results.zip",
+    "bytes": 4167888,
+    "sha256": "46879f7717ab1d050fb7fa6056cfd5fc900af357466ebf402c3c888e07a9ed69",
+    "parts": []
+  },
+  {
+    "path": "inputs/BTRC_sequence_screen_results.zip",
+    "bytes": 285071,
+    "sha256": "9ca7ce999bcea05634c86bbadbbf90db207b2cb991cd346a656e0b2f55788664",
+    "parts": []
+  },
+  {
+    "path": "inputs/BTRC_structural_dataset_results.zip",
+    "bytes": 1249207,
+    "sha256": "dab490e485ff3a7528e492c0cfab16e265ee5c0662d3a0591e90d2f89c026f0a",
+    "parts": []
+  },
+  {
+    "path": "inputs/BTRC_structure_QC_results.zip",
+    "bytes": 258928,
+    "sha256": "163c6524e12153db11c003c7801fa9e2bca7b71b9285b61528a7e10313176ca3",
+    "parts": []
+  },
+  {
+    "path": "inputs/BTRC_taxonomic_candidates_results.zip",
+    "bytes": 179556,
+    "sha256": "36921222e20fc6e5adc61ef32190e0d8463d3c878e21a3c930d36372720f7841",
+    "parts": []
+  },
+  {
+    "path": "inputs/BTRC_taxonomy_V2_results.zip",
+    "bytes": 66880,
+    "sha256": "22ec514fa1ba4d81c43e32ac15c04376f77fc43021a1ca3d914c70c842ad008f",
+    "parts": []
+  },
+  {
+    "path": "inputs/BTRC_unified_dataset.zip",
+    "bytes": 7871094,
+    "sha256": "a4f422261dab3314f59c4a5c4a2e586a5652f7b4f83bbbd6f89f499fc8cfc4e0",
+    "parts": []
+  },
+  {
+    "path": "inputs/beta_trcp_reference.zip",
+    "bytes": 123694,
+    "sha256": "021b80fbf82ce48728f5b31de709463474235a3436f6630c5c695e71cdf93772",
+    "parts": []
+  },
+  {
+    "path": "inputs/beta_trcp_reference_contacts.csv",
+    "bytes": 1268,
+    "sha256": "78a869cfcc263bfb8f7bcc2743991884b7e9265c4bcefbca860ee461522e7aaf",
+    "parts": []
+  },
+  {
+    "path": "validation/cif/1P22.cif",
+    "bytes": 475352,
+    "sha256": "d5fc20d51c69161ad9b05dd0e0156b34da3b2c084076fd4ad7711ba8618e8a8e",
+    "parts": []
+  },
+  {
+    "path": "validation/cif/3SMR.cif",
+    "bytes": 2084196,
+    "sha256": "a03881b64ad968753f18a5b9603f4d31bac853406d4f4d31aab9b4a9f1d2dd34",
+    "parts": []
+  },
+  {
+    "path": "validation/cif/5GSA.cif",
+    "bytes": 702796,
+    "sha256": "50d04675771cb8a460f3314d7aa06f90c766159649478e9e233eca74e4712daf",
+    "parts": []
+  },
+  {
+    "path": "validation/cif/6DY7.cif",
+    "bytes": 531335,
+    "sha256": "9ad545486d2786b5556cf03ee7ee6d2fe974043ff1f92304483a3d2eb58d451c",
+    "parts": []
+  },
+  {
+    "path": "validation/cif/6M90.cif",
+    "bytes": 892158,
+    "sha256": "645257e65e9a8ae99ef7aff1a565c1335c3a50bc91f31f9392027fcbacc7a35a",
+    "parts": []
+  },
+  {
+    "path": "validation/cif/6M91.cif",
+    "bytes": 877352,
+    "sha256": "ee49896286b1156227b4470cce1250e1df8c3a22bf373001dc486ba2d1c24d6e",
+    "parts": []
+  },
+  {
+    "path": "validation/cif/6M92.cif",
+    "bytes": 876837,
+    "sha256": "575da6e88082c12a1524b8c3882b23189694e87fa570acde1f5ec0ce896051b8",
+    "parts": []
+  },
+  {
+    "path": "validation/cif/6M93.cif",
+    "bytes": 861104,
+    "sha256": "8314144cfce66307b08a59b9b34bfe6b35774a7ac955bb5f6c0ab72de943d604",
+    "parts": []
+  },
+  {
+    "path": "validation/cif/6M94.cif",
+    "bytes": 858605,
+    "sha256": "d19832f6c0b88453dd129bbaed6f1d1625f4c1b0ec5895a8258fd2318ca0a145",
+    "parts": []
+  },
+  {
+    "path": "validation/cif/8G3C.cif",
+    "bytes": 322763,
+    "sha256": "2677f0615b2ba3e574c79532aa2c234f51e22123609f7f457ed81edef16849eb",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/000_722ef7bdf4.json",
+    "bytes": 158799,
+    "sha256": "bf77c1b2dc45f6467a9b0f38aa2ced86ae0a7dd3687d81125cfffbaefd92120c",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/001_2c5c777430.json",
+    "bytes": 152210,
+    "sha256": "a822412d37657fed3b16d7a0f0062020fafea7707b4485ff35de88f6aec9ce5d",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/002_9b29ff9a6c.json",
+    "bytes": 155105,
+    "sha256": "7ca28b5fc3891ec4083b93f0cdd90eeb46c746d0aab0b0e5b29a2e953dd089a7",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/003_cd64034ef0.json",
+    "bytes": 165342,
+    "sha256": "1cbeb70904a737526ea62c74196946039c30794d91d0f8356c6d18012e81b656",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/004_93412a54be.json",
+    "bytes": 167105,
+    "sha256": "e660519facdd5f801e27946fb4bf6c078a6c15688dd7ca86bce442e470044019",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/005_daf45dccb2.json",
+    "bytes": 176701,
+    "sha256": "146088a324e16a302a673067942f6220bc8ff0f6a605f59506214a3c87d8d0f7",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/006_f7bd62ec72.json",
+    "bytes": 158710,
+    "sha256": "fda0169dd7b48ecb10da030ff1040c91831f367feb321420efa040a4f76c8e44",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/007_1e126adf0c.json",
+    "bytes": 174245,
+    "sha256": "e2cd4d842e99624e532c28442ad2f11d8717a843d73d59505c3a38bcbd1130a4",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/008_26dbff2483.json",
+    "bytes": 167779,
+    "sha256": "e67859df9ba0c2bc666a2426cd5014edaeb0745490143e0e88efe763bb99d76b",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/009_a0a24ed00f.json",
+    "bytes": 193502,
+    "sha256": "a192a3051626bdf72e7c3bf7eeb16ffc433f7dec0bce5bbf79e32cfaa3a9c2e2",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/010_ce8f8620bc.json",
+    "bytes": 181397,
+    "sha256": "f258dda08f08eedafc2756fb62ce7382c653ae2510146722008a4cd4a628636e",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/011_8d88b81dc3.json",
+    "bytes": 159435,
+    "sha256": "78ce9b2baa87c903d7da3d5b0da8fd34c01d660294e2c40a530891edab1937c8",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/012_1eeb765ba6.json",
+    "bytes": 145830,
+    "sha256": "9a18398722dc5723bb706d9e26e8fa6eaf30ee9fc461ce29d6fad274020d9470",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/013_1197295a1a.json",
+    "bytes": 158192,
+    "sha256": "009093d1ed1a361127b075e237f88266a7f40c669dc8b7ab798ae03560fc8993",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/014_0a84598788.json",
+    "bytes": 172589,
+    "sha256": "bc85de26bcb8f983970943bbd8e4be17fbaa61698278e24b802cdb7bcefb247e",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/015_c311a193d8.json",
+    "bytes": 176954,
+    "sha256": "0a4eef57cccbe22fa52deb71e8b4eeeaedbc34b129029fcab3ceb7500785d7df",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/016_d11a092047.json",
+    "bytes": 163840,
+    "sha256": "7827841478a012d491738e0e11599f659508e29aa8528f1ab1f11ba5c112abd5",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/017_8856e58e6e.json",
+    "bytes": 171397,
+    "sha256": "65688fd1639c6290d5d65a6fc20e0070f02fca9f212a22f557e9d5bde5df2dfc",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/018_1d67876f1a.json",
+    "bytes": 173938,
+    "sha256": "f27d7af731fb4983d6b1bf2330ee409d14bf82cd845ff7f5923531f59ff5a52e",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/019_b6e24c4170.json",
+    "bytes": 186623,
+    "sha256": "4fb791880e5b50100cc5f04d77907ec2d7b9d9223aa8677dc016cb8f5eff6550",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/020_3f89277054.json",
+    "bytes": 183048,
+    "sha256": "99a3d26118ddbf67919d7a9ab862a2d62c8dbd71a341fe1bea65d8ab697a24f4",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/021_1c72a259c1.json",
+    "bytes": 198712,
+    "sha256": "3e929d4ab96119f6fc7924ba95e8f57e6903a06075d031eeab8ca619b1058dbb",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/022_78c22ba8b9.json",
+    "bytes": 194151,
+    "sha256": "c431c0393baff2ce5b2db23598b42d6a479b16e40640dce93e955d7f962b1c7b",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/023_d5ca1d5854.json",
+    "bytes": 178099,
+    "sha256": "9adfda286033d6a6ca5cdcb15a752a8affb8fb58562502108e9bdf592f1c5eea",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/024_4d61cf3933.json",
+    "bytes": 160902,
+    "sha256": "3a95214a061d443d6b75b57563a5309dbe8240770dffe66719a1765f7532162c",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/025_20d5eaff84.json",
+    "bytes": 173726,
+    "sha256": "9f5a457235c11d9043603081e0c270b84da7f52e8f3208b3344fa8134845ae48",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/026_a75f50669a.json",
+    "bytes": 177379,
+    "sha256": "93d915dde4caa5159a44d5c1acfedf4891d5db723936559702d0fcd28d40f998",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/027_272dfd863f.json",
+    "bytes": 176723,
+    "sha256": "2540c27958d24bef9202aebeec6fab2318ae21db4e2b8537e700eb57133643ac",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/028_e8d01d5459.json",
+    "bytes": 177152,
+    "sha256": "421ec9c57ae40691fcd5f6b9cb2f42e161e3b258f58e2d700eb95a5af8a56ef6",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/029_d4e9111880.json",
+    "bytes": 171642,
+    "sha256": "24d0a5a2fd39de28658b08d96c1ed0d416c4d96b74a6910b258b72bf587e6d88",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/030_416823a74a.json",
+    "bytes": 221149,
+    "sha256": "d19aacbfe7e7ae1879dea38cd99c94d12a3cbacd7829d117566ae020960e325b",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/031_9cff4dea0b.json",
+    "bytes": 220148,
+    "sha256": "42271f904fccaeadd064f735d1b8353a0d3594d9af7cb7dedf982846dddbbdf2",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/032_17b847cc31.json",
+    "bytes": 186857,
+    "sha256": "664703a53296ebb2b0235850938fe95790facb05743d075e553b6ae3cf67ae6f",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/033_2483debd0c.json",
+    "bytes": 180769,
+    "sha256": "cc8ea66e3ccb913ac7ec1c75e6e7235756bc74425be6030c0bf2e1f5064b7ac0",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/034_b6101d7f3a.json",
+    "bytes": 170528,
+    "sha256": "bb90c395ad92e2c71a94427aa80ac024b6fa84e6ab02a9383391c4c4448a87ac",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/035_70d2e3418e.json",
+    "bytes": 163293,
+    "sha256": "5bbc911aeee764a7ce7b90e3d7309ca4462c9ce1e77c675bf840cadc2474b252",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/036_c0687098ed.json",
+    "bytes": 164672,
+    "sha256": "cb8540bfda2678e76f915970eecb989557962122a9cee221061cfeac04976a31",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/037_e1bb0792ba.json",
+    "bytes": 167350,
+    "sha256": "1f5a648bb07f587ff42a241d7103c22e70cf0b213a080b3563a670ac3774a376",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/038_bea4ee6cce.json",
+    "bytes": 162209,
+    "sha256": "e2c3e98f18dd406bc0cefe2d1fdf265fc668a4a7d52868870229075fff5a29c7",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/039_0f7a5ce7b7.json",
+    "bytes": 177355,
+    "sha256": "80b26e165606b9ab6244c3c3a91627f6c6938624b5134456f464e8cc180ee3b0",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/040_2d3b2bdf41.json",
+    "bytes": 178626,
+    "sha256": "40d0e0b2da755307cc38958ac0db41f08e6ee02732f5dcdbaa578e3930b39902",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/041_2e75360943.json",
+    "bytes": 154679,
+    "sha256": "614b0af631eee86e0655f7aa77a92b737501074f64d6c4d90764a957f5311ce8",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/042_5f87fce03e.json",
+    "bytes": 150726,
+    "sha256": "a88e3453c83c0189eb0c3bcfd11dfa5350d9589c2e76ddcac2c2272275d031f7",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/043_96d9f51d29.json",
+    "bytes": 165317,
+    "sha256": "b0478c321471ee54d41a785d807f0b034012e8e112e2b0012c53b2f6645f9495",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/044_38b5f902d8.json",
+    "bytes": 141185,
+    "sha256": "8865c75087bd0d8dc2aa83aba4279f55ee7b07a3ca5201583916c7bcc3607297",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/045_49e17a79f0.json",
+    "bytes": 191132,
+    "sha256": "31a2e66a3afa597db316517d647425dd68caad2bc188a5d733782834bf3fcbf1",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/046_48cf899662.json",
+    "bytes": 190395,
+    "sha256": "cd61f3532c7d1578646d374bff301adecb0a43374acd3521277c0870a08b2c99",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/047_bc9fb1e6e6.json",
+    "bytes": 191653,
+    "sha256": "94a668c800fc964d9f9cf7f0516c3dc24e2ffbbca1710bda2497a84677861a7f",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/048_8d850b22eb.json",
+    "bytes": 187248,
+    "sha256": "cf2d204aad750a04f04a87981115344be995c5c2a118a0ae3c6aec7cbdbb2849",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/049_e4c34e4f6d.json",
+    "bytes": 185616,
+    "sha256": "7f24f6498a84c5861dbe3da110a28c79d52903d9411c56f2851f0e33f3844930",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/050_5c29dd69c5.json",
+    "bytes": 215579,
+    "sha256": "5b387371e951d128124e8c8aa1dda2dccaa088c1d5f653931408ae8a73c219ee",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/051_5c0eaa1fe5.json",
+    "bytes": 187842,
+    "sha256": "8b42812e6c08aa0f1f4e1362dbed56f36f207d2377c5bdb33ba52261cc4e8676",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/052_1d13706d4a.json",
+    "bytes": 175995,
+    "sha256": "3712ae29da4c824c4eda381ee9e5f29cc2580fccd466e4b6f2fb874955560c87",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/053_35d8f7fe1b.json",
+    "bytes": 178551,
+    "sha256": "8c1ae2deae6e0015eb5537786a5037ecf92874123f6522bdeba84c3d88aa043d",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/054_bf7c974ee9.json",
+    "bytes": 181664,
+    "sha256": "9cba41bcce85dc7f9fefae57dc6c22b49b3ea80281f793bf20e7e099ac658284",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/055_43b0facf93.json",
+    "bytes": 177980,
+    "sha256": "dda6f0f5c03d139e1736b986edb99c8b4040f8cd20d129a441d056d43e3d72aa",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/056_c4c4bcf397.json",
+    "bytes": 186756,
+    "sha256": "c4610928d08f0b939ed83b569813ed111191121d0be49faa96fc1d167bb691fb",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/057_79a15f74b5.json",
+    "bytes": 180377,
+    "sha256": "de6569b2692c088aff188432061fc3cf753873459b9fe6c9fa831444b0ff8330",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/058_f5f8474799.json",
+    "bytes": 179964,
+    "sha256": "0284a1eb83f50d60701412db18ec9814e69fa01889aae0524e192034fbec455b",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/059_fd3b27f8a4.json",
+    "bytes": 228761,
+    "sha256": "5d6c0d6d6d7d73fc76354e9fe35e597be5ecc3f26c1da89b7df20b19dcc55801",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/060_bf8b31f409.json",
+    "bytes": 191455,
+    "sha256": "de31b4db5bb54de5fb23b9c4093e6fca33b4593adf97f441543d82a327bd76b2",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/061_5b778351bf.json",
+    "bytes": 163499,
+    "sha256": "b4875661cb7682f74a3f1a829c08c78cd56993870652f4ac7d502acc95df385c",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/062_cff3843cde.json",
+    "bytes": 182874,
+    "sha256": "b3d64bba0a25d2da323b79f230dedf4dad59bca00527b27b4bbb865d1706efe6",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/063_736db28d67.json",
+    "bytes": 196698,
+    "sha256": "2e28aba191934c767f39c5ddb8b2caf69aebfa86a0fbc4ded4167e05a4e708ca",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/064_2156c7bec1.json",
+    "bytes": 214962,
+    "sha256": "b661b9a3e0418e0383387837722a77c73257392c820b142255c2671b8812dea3",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/065_e847a5a5f0.json",
+    "bytes": 185874,
+    "sha256": "5dc097e7e7c998224b9d68f1e5a9a0765ddfde1f787b609dc67985e528657294",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/066_4d3d3d4618.json",
+    "bytes": 218778,
+    "sha256": "faf72e4e8a4d4cc7fed1d3f454c61095e10cf778ef993b8fd7c1e42047640eb7",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/067_e04c7ad0d0.json",
+    "bytes": 214298,
+    "sha256": "db964e01d955680dfbec108ce854a828d141d32a1dcc78c7823ee5d4e84f4998",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/068_b6325b3213.json",
+    "bytes": 199875,
+    "sha256": "ad1423a731f92433fd280ec6b6f3278991b04287df6ea2e4c460789254365268",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/069_d6dca6cd88.json",
+    "bytes": 149182,
+    "sha256": "b5e8b663c2a5cbf729ab805514a27a45d0b7f95c3207502b9c66e4de07772f4d",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/070_b04d024056.json",
+    "bytes": 166126,
+    "sha256": "77d1118b3ec0a925a2fea26ef9b730693bda474c053e0c721555c436d3257d76",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/071_0a1c087761.json",
+    "bytes": 170634,
+    "sha256": "5f61b00c6461f8b6c27a3580a9fdb5b964ae514c11285226b7ffa268d8054753",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/072_eae562e465.json",
+    "bytes": 170299,
+    "sha256": "fe17de6411e2eb7c8f2b585c9aa2f14d098ac356e1cde0c4b9e7b438e9d1e18b",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/073_db8640470d.json",
+    "bytes": 169279,
+    "sha256": "e832b1e9a923d24e43812e75a9891ec7267737dd67601ca7e3adeba6f3d95fdd",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/074_46c6fca18f.json",
+    "bytes": 177937,
+    "sha256": "11e06e608b362c01e399e16a8e940ad36ead1ea718667e89c0d36cbc41e86a76",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/075_f309b71b7a.json",
+    "bytes": 173372,
+    "sha256": "2580a156b6e99083f3c6c988775dfc924d054362aecfc05eff6957286a01abc3",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/076_6646670edf.json",
+    "bytes": 186273,
+    "sha256": "ac76b69e251415b5102612ea18ce23ebf5e4d49b59105104857ba70fd6e5b5d8",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/077_59819ca6c9.json",
+    "bytes": 183252,
+    "sha256": "0c9b59209d08f2caca8dd212adbb21941257c13f5d3dca21230907cefe2bcae9",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/078_a29f4d0073.json",
+    "bytes": 207009,
+    "sha256": "90e64d9885db99e09e419c37985dd313c64b375bef574e3897f63845511f6a22",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/079_8d105387b0.json",
+    "bytes": 184017,
+    "sha256": "459862594c07144661cb03f1066ce7a49f9d223598d68db0f2738b0860ea2c03",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/080_104cc710df.json",
+    "bytes": 176593,
+    "sha256": "4dff7aea0b971f1605e60af4801ffac1e8a238fc508967f8ecf0e936d36ebdda",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/081_666e56a74e.json",
+    "bytes": 169591,
+    "sha256": "c421433ee7f636a27721bddec454e299b5f987e2bc572a489318693bf8f1de4e",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/082_040d8ef16b.json",
+    "bytes": 181898,
+    "sha256": "cdd2bd8e1edee2059e7c66ec198bb9e349484ef53a538964406aad1034af9497",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/083_3216a4f3bd.json",
+    "bytes": 193421,
+    "sha256": "8f49b8ae6203d5ba7e5c9775d53f761f2c84737c2164bacc9ab663fd1fc39704",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/084_254afbdf9f.json",
+    "bytes": 168536,
+    "sha256": "48944c35ca0c663f53ecce05f750d3842ac9d2f5407fb75132345e59920462d4",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/085_9152b283be.json",
+    "bytes": 172169,
+    "sha256": "30333ad69d2635d1a9ea80ddadcd45e7b5bd0ee7fd21a44154e94fc7dae78a7f",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/086_7e693e11af.json",
+    "bytes": 180264,
+    "sha256": "c896e330822a14383c6b0be0950b5f4b69b107bd34893d031b0ae8532b8120c4",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/087_6d43483e19.json",
+    "bytes": 163226,
+    "sha256": "685e431ad6f503d0166dea0b8751ca9d22fdf28c02e0390385bf0d743242b106",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/088_7f3d1d2200.json",
+    "bytes": 162333,
+    "sha256": "1650e00fb3d7db1bd01134eb5e63e8885981bd3554e88ac51271174507fb20c7",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/089_49651d09d9.json",
+    "bytes": 167051,
+    "sha256": "f7adf2c8ac73eb4dfc69888345e9f029bee6cc605121514ea4ec279e92bf6ce7",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/090_8041289c8f.json",
+    "bytes": 170479,
+    "sha256": "53a39e36e65db94ef4d318bd334515defaaa8aa60c88db7560c3610225d38e9b",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/091_a0a372aa5f.json",
+    "bytes": 176108,
+    "sha256": "88c027f907f6c84cd6aaa8c7079e0d3846fc68d4e0551b804483eb29f8000049",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/cache/092_2cc270dc2e.json",
+    "bytes": 166812,
+    "sha256": "0a272331a8682992caac8c519bbea58aeb1a7d5d88855c13a5f8626574abb895",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/gene_cache/ensembl_29f7fd75d6e1a3.json",
+    "bytes": 59516,
+    "sha256": "780ca0ee0ab571f8341536ce2917c592a800488563d58112f297b245685164d4",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/gene_cache/ensembl_8df7ced34c704b.json",
+    "bytes": 56493,
+    "sha256": "69851d632457dc5fc57b211d80a614ee888bfef57d9d32842d29114e8b09ef6d",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/gene_cache/ensembl_cd86580409d158.json",
+    "bytes": 58827,
+    "sha256": "12adf8d1da1ac82a59e16f4682fa574bfdb07e2ad00b19a5a64083e8306c0905",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/gene_cache/ncbi_09516e0ccaf024.json",
+    "bytes": 140861,
+    "sha256": "1575f2657d7b7fa0e7c87ff4ca4401adc659622191137c67f61416e9f58874e8",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/gene_cache/ncbi_09c37995218d48.json",
+    "bytes": 97828,
+    "sha256": "8cabea53024fa3e216a2504caa345fcc8d165f08632f898eb8d690a85bd5b095",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/gene_cache/ncbi_0b69d917565435.json",
+    "bytes": 117432,
+    "sha256": "692e0993c1d234e42f465cf3daf5eed3bf981b553478a6ee5c0e161b6cfc21de",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/gene_cache/ncbi_0bbd8451aff590.json",
+    "bytes": 130572,
+    "sha256": "483246e855762714aef42493285a41c02064986bf1f988f45780913b8bae6d43",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/gene_cache/ncbi_729cff55b4d07b.json",
+    "bytes": 125616,
+    "sha256": "c559c0b89a6834707691e9c4cd9ef6da680de7df67d7d5c1e4934c01bb850b05",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/gene_cache/ncbi_a0591932558c0f.json",
+    "bytes": 133166,
+    "sha256": "b6648995287e950e417ea410959c1a5bec8c1d4fd4167b7242fe4d5f415104ee",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/gene_cache/ncbi_cdc2fd23d91ab2.json",
+    "bytes": 137048,
+    "sha256": "32619c12cb3980a1aef2ab475ab0dd0debb4ba93a66c7345c3886572e4e43829",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/gene_cache/ncbi_faef8e11ca734b.json",
+    "bytes": 67973,
+    "sha256": "85a19fc5963648f05b914f0e43c56d3d7cf35457f1821fed3ef343c3a6d24bdd",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/gene_cache/ncbi_fc4b0756c80a2e.json",
+    "bytes": 120812,
+    "sha256": "3d901e6a27f86514a52f05e6df2b0701042ffb2e5ebc1cbbd0504fc63b976c08",
+    "parts": []
+  },
+  {
+    "path": "all_locus_mapping/gene_cache/ncbi_ff6a232cd1d32c.json",
+    "bytes": 121858,
+    "sha256": "981a8d81e13b166667ed1ba1cb07da45b1bf8f843c29e64b964845a1aea97a18",
+    "parts": []
+  },
+  {
+    "path": "targeted_locus_followup/cache/ensembl_metazoa_species.json",
+    "bytes": 128312,
+    "sha256": "e9a15ad7f2c67b0e13c06f4946a79cc0509fa10840f29a2836b6a23820b07d1e",
+    "parts": []
+  },
+  {
+    "path": "targeted_locus_followup/cache/ensembl_parent_gene_lookup.json",
+    "bytes": 20814,
+    "sha256": "64e948d39afe511bbf55b0faf721d308843c8cf9a5e3f1eff55696a72c3e1ea3",
+    "parts": []
+  },
+  {
+    "path": "targeted_locus_followup/cache/ensembl_protein_lookup.json",
+    "bytes": 7733,
+    "sha256": "6037f19e7b9f50c93e2cfb1b94ce2d358cdd13d5becb8f245a96468f6dc5088c",
+    "parts": []
+  },
+  {
+    "path": "targeted_locus_followup/cache/ensembl_protein_sequences.json",
+    "bytes": 26440,
+    "sha256": "65cfdec5f4252d1e023a776f35dac0103cecc68b173be1d158f260ba9e7de322",
+    "parts": []
+  },
+  {
+    "path": "targeted_locus_followup/cache/ensembl_species.json",
+    "bytes": 116351,
+    "sha256": "893332560a2d0e3fa67ad70202c1ebbcb0f9c39935c3c20ba7b06080d7070296",
+    "parts": []
+  },
+  {
+    "path": "targeted_locus_followup/cache/ensembl_transcript_lookup.json",
+    "bytes": 16242,
+    "sha256": "b8773170033eb376d63e25064948320a129c935bf96f0a0002de226b9ecfd660",
+    "parts": []
+  },
+  {
+    "path": "targeted_locus_followup/cache/genpept_00.xml",
+    "bytes": 1365177,
+    "sha256": "4c60ecada53f48bfc091816eac2e1fd7f041bfe80cdce5a53958e8c31b37d072",
+    "parts": []
+  },
+  {
+    "path": "targeted_locus_followup/cache/genpept_01.xml",
+    "bytes": 1484714,
+    "sha256": "542a1af331de826b6fe41ca952dcfccf6373dbfc34bb96104aae10b50aa0a543",
+    "parts": []
+  },
+  {
+    "path": "targeted_locus_followup/cache/genpept_02.xml",
+    "bytes": 1383322,
+    "sha256": "b2caf08076fd656f376f3cb1135f1d897fba70baa2b3d2a146934d485e331e17",
+    "parts": []
+  },
+  {
+    "path": "targeted_locus_followup/cache/genpept_03.xml",
+    "bytes": 1627757,
+    "sha256": "50be950604c8d0dd395a8b164f424e5bffcd65c6902828370350f1759c9a493b",
+    "parts": []
+  },
+  {
+    "path": "targeted_locus_followup/cache/genpept_04.xml",
+    "bytes": 642296,
+    "sha256": "ab798e2e7fbc053079b14f0a951a263969fa3854cff0534d844e342e7532ef96",
+    "parts": []
+  },
+  {
+    "path": "targeted_locus_followup/cache/genpept_05.xml",
+    "bytes": 453470,
+    "sha256": "feb2768b60ab240f50c94ab91c8199013bc00dcd8aaa7c5be514f860ccf81d10",
+    "parts": []
+  },
+  {
+    "path": "targeted_locus_followup/cache/genpept_06.xml",
+    "bytes": 438554,
+    "sha256": "57f94cb4f3b806bf5bf2f3348e572151624300d4289432a0522a551203ae3150",
+    "parts": []
+  },
+  {
+    "path": "targeted_locus_followup/cache/genpept_07.xml",
+    "bytes": 450702,
+    "sha256": "f153a74e88cb86eecbdbaa097fed295440a7c787b03e5b38f466590e58e13bf4",
+    "parts": []
+  },
+  {
+    "path": "targeted_locus_followup/cache/genpept_08.xml",
+    "bytes": 457020,
+    "sha256": "99eb29d205d5f566a8d0a7813dfa1e6e3ad3f66e82be75e5c44c525ba7d83cf5",
+    "parts": []
+  },
+  {
+    "path": "targeted_locus_followup/cache/genpept_09.xml",
+    "bytes": 457600,
+    "sha256": "3d73b5a86ddd2d1952abb92c64da6f97328f1334d72fdf5add7f7ce539cdb684",
+    "parts": []
+  },
+  {
+    "path": "targeted_locus_followup/cache/genpept_10.xml",
+    "bytes": 450101,
+    "sha256": "8d096731eac9ee077aaa70caef2e713972e3fbc2402067c02fb2c8c9074ea856",
+    "parts": []
+  },
+  {
+    "path": "targeted_locus_followup/cache/genpept_11.xml",
+    "bytes": 777319,
+    "sha256": "74441183ceb4a2d38c2e3bd6e48e15c7c071ff111e081cbe5a57d2ad9b00546d",
+    "parts": []
+  },
+  {
+    "path": "targeted_locus_followup/cache/genpept_12.xml",
+    "bytes": 532393,
+    "sha256": "0bf42d26e019edba5c371c72de5b61d815150153c77d0b3787e30b5b351f09bd",
+    "parts": []
+  },
+  {
+    "path": "targeted_locus_followup/cache/ncbi_gene_rescue.json",
+    "bytes": 10728,
+    "sha256": "f22b41bbad6fe0334d4fc76cc15d584cabb4951899fc488b321adaa9e5fde2c7",
+    "parts": []
+  },
+  {
+    "path": "targeted_locus_followup/cache/uniprot_0.json",
+    "bytes": 184236,
+    "sha256": "5bdd5c76e142d35bfd9429a5328481ace7127635b3b41ee8e3f6028b024603c8",
+    "parts": []
+  },
+  {
+    "path": "targeted_locus_followup/cache/uniprot_1.json",
+    "bytes": 188903,
+    "sha256": "0e06345b149866d7b6ce1cfbdce84fd88a4cc70bfd84bae92c7900040fad595c",
+    "parts": []
+  },
+  {
+    "path": "targeted_locus_followup/cache/uniprot_2.json",
+    "bytes": 188844,
+    "sha256": "ad9f243cdc209a8b2d54e8fd6f473c420196b09d924d225a8ec7019260f2e8ba",
+    "parts": []
+  },
+  {
+    "path": "targeted_locus_followup/cache/uniprot_3.json",
+    "bytes": 188971,
+    "sha256": "4f86641ada7e9d3fcc8879667694b87ea7f2e7c24d406f38ba017059fa0ad126",
+    "parts": []
+  },
+  {
+    "path": "targeted_locus_followup/cache/uniprot_4.json",
+    "bytes": 182027,
+    "sha256": "b446995f5c6b40ee0a159239b7a9b55b4cf1b5783e8d01f3a4f319ab1e8fea31",
+    "parts": []
+  },
+  {
+    "path": "targeted_locus_followup/cache/uniprot_5.json",
+    "bytes": 185644,
+    "sha256": "6b320809fc9d654d23142b282afdded2841907bfde583f4d2ccef5305090602b",
+    "parts": []
+  },
+  {
+    "path": "targeted_locus_followup/cache/uniprot_6.json",
+    "bytes": 185327,
+    "sha256": "70ad71fd6f4861c239188c5ab804c06faec4498900fa2efc33716472f3a3d1b0",
+    "parts": []
+  },
+  {
+    "path": "targeted_locus_followup/cache/uniprot_7.json",
+    "bytes": 147030,
+    "sha256": "bbcdb60e17df86b154d7ee34802c06ec6f1489843756019be25cc383d6eda6fb",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/10020.json",
+    "bytes": 277,
+    "sha256": "af38517ba77386289ea58ee51ef8bbffe9264712dc413d4606a35f644ce3b0be",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/10029.json",
+    "bytes": 319,
+    "sha256": "84a0a6fa9715cabf56e15e33cb1d6d31627fb717acdd6f867bd265865f12e74f",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/10036.json",
+    "bytes": 323,
+    "sha256": "dbdaefc218b20c71c5f45e5b7e7c83c3a56c69d77130eccd396efe9688b30a42",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/100452.json",
+    "bytes": 364,
+    "sha256": "d2a624507fbeb14cabc5320477a1845e461d849442639734cfcfcb54343c2493",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/100819.json",
+    "bytes": 321,
+    "sha256": "9d7c57501be3621ec060e52ea942c5247302b713bd6fcc163517df2a9f9e653f",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/10089.json",
+    "bytes": 301,
+    "sha256": "5aba3f286df4a779ca15ecf316a8bef638270fa965bf53dc866ecb9a68222a3e",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/10090.json",
+    "bytes": 530,
+    "sha256": "279011075c964626a0fdbd50aac54ed216d2d35cb8b2f38135a0789faf94f882",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/10093.json",
+    "bytes": 359,
+    "sha256": "d6ec927d2948bf2e62e80a77bbb0ed18ad4db0346a7bfe5c7dd10c635cce4837",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/10103.json",
+    "bytes": 305,
+    "sha256": "f8fdaf3b48f005ac5687309e952418d20f861620a196dbf68c931f48a5cfcf85",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/10116.json",
+    "bytes": 1010,
+    "sha256": "907e275f288c543b0a42a375dc6ae6bb6c5d86f539387533ad98b7accc184ec1",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/10141.json",
+    "bytes": 334,
+    "sha256": "e1eb32415f49487d89a0f7581e4ce5eb52331e618401b92becbd1f41177e1ddf",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/10160.json",
+    "bytes": 273,
+    "sha256": "fac306f70ac106fa316af344f016b67892d82a0fa83ba2a4c809ca638eb8c49f",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/10181.json",
+    "bytes": 481,
+    "sha256": "6a39d7876323c357dd88b732135033c68b7d03acf09f3263ee5aea85b008d424",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/10195.json",
+    "bytes": 378,
+    "sha256": "52ea74a6eedcdd7b0b2eac86ab677e1009f1a2cd35a514f3953a17117a150cee",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/10224.json",
+    "bytes": 366,
+    "sha256": "e09414fb0003dc23d26391f7335bfd9cf28f62ff42b690ddc78c3ff75571665b",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/1026970.json",
+    "bytes": 362,
+    "sha256": "0f0af898cdcdc1718296ee28ef02b12627fb48f521d100708119d6d9eeaf952d",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/103695.json",
+    "bytes": 304,
+    "sha256": "d119ada1f0d6fbe5caf0fd13e224597d6b16b9c463b54c7feda13780041bd788",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/103933.json",
+    "bytes": 309,
+    "sha256": "eaf34502e642b408184bcfd266ba3e701fd286e7347b549d059a7d478a3c96cf",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/104777.json",
+    "bytes": 457,
+    "sha256": "bf5f7e1295344a444f5b45ca1ac96b5299fbd5519731ae260698f707b657f388",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/105023.json",
+    "bytes": 292,
+    "sha256": "97d0171954b3fbd885ff1bdadc4bac0f95280ae478592297fabe9de72c542f81",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/106734.json",
+    "bytes": 705,
+    "sha256": "6d83011f8f2c82eeb2d684ca342c1de997486eeb8419c83312bb326f2fd61edd",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/109678.json",
+    "bytes": 334,
+    "sha256": "5379e1b21b1c7132abcdb6a6b11fdcca98321de4448a0072a6b0d7df1a6bab23",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/110193.json",
+    "bytes": 731,
+    "sha256": "a5d68da087bcbae86c7899c49e0f5e2b2a8fd699bb8c50fc4288dec8880358c2",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/113540.json",
+    "bytes": 441,
+    "sha256": "e016d74013f9e885b5bb21d2e7ac9264178ae56870844f6b4bebec7f3b17a0f2",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/113544.json",
+    "bytes": 402,
+    "sha256": "fa92dc13b135f1bcfa40f9dc76cb93d020a1032b46186334831926e588fc1d2b",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/118797.json",
+    "bytes": 298,
+    "sha256": "badbf09f2a681e84874862d79ace40a46fb14d7e9a3cc7e6d092381fc9fe9632",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/1196302.json",
+    "bytes": 303,
+    "sha256": "83016be1933d6ac424d4ec3a2d303e812f6e4e40016eb9681b30c84e8b93405e",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/1220523.json",
+    "bytes": 289,
+    "sha256": "7e60445e89cdc65abe7af918719529261d36cc6bc9f1d14a876a6e73f78ba085",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/1230840.json",
+    "bytes": 275,
+    "sha256": "68dd1353f238f992ac241445d597aefc44363004110412ca747a1dc9cba8ccb9",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/1234261.json",
+    "bytes": 295,
+    "sha256": "5ffd08c0ec37b98c34d41c5e6cc5cd607b5686b6eca1e071bec6550d9980c8cc",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/127582.json",
+    "bytes": 292,
+    "sha256": "d3b0e2333041c3c6df788fd6c80483a1bee2e19a23192d897d9b859b980538ca",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/132113.json",
+    "bytes": 282,
+    "sha256": "54a14c87dc0f9f7de449f753687b2ab0c218cf69bf33c3c1abf9fc124d04e9c2",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/132585.json",
+    "bytes": 357,
+    "sha256": "c0de8125534a8a919133dce0d7bde6fec4c74aad2ad7b59eaebde5679f525e39",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/13268.json",
+    "bytes": 305,
+    "sha256": "3403b192ea2d5f0b7d894324fcfb8b6adab3d4f7607a3146de2fd3ec8ee25f47",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/1328070.json",
+    "bytes": 317,
+    "sha256": "3b7b55b36964a4b5812d642003a183faa1c9c6f61abd5d49aa5575b7998dd92c",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/132908.json",
+    "bytes": 282,
+    "sha256": "0a275f0a77b172ec4d3f589465975f626d71bd0ea07c3b922a5000e9b5197c6c",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/133434.json",
+    "bytes": 727,
+    "sha256": "4fd77e7e17680340f4b51a88d1e729219530cd55dba3134baf1354c1ec1aea41",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/13616.json",
+    "bytes": 310,
+    "sha256": "d2d07e05c12766b3819a8fc871a2325020ed30997dde9cedf749b088b8b985a6",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/13735.json",
+    "bytes": 1108,
+    "sha256": "22fd51d5958a3ff27e45a20165cd9da3ff49898bcdeee8ad5cea0ce11b006f91",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/1415580.json",
+    "bytes": 336,
+    "sha256": "2001c5fea3a09b74617700bd36c932d7bca5047cc2c10582e0c97608cdbf93dd",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/143950.json",
+    "bytes": 309,
+    "sha256": "93678b9ddeaf7c0de2fe3fc23d16eb53505b8ea6a67ce982f89d89b71ef154b3",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/144034.json",
+    "bytes": 327,
+    "sha256": "cb364205bb93ac85c98bdd1500dcf2c6fbccce5fcd98c8b42deaacef6df8e7a4",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/146911.json",
+    "bytes": 416,
+    "sha256": "e5567757f7e91705e57d6325b8c5f8fa94e4b57a1dcb05b515f50bfe945236ed",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/1538125.json",
+    "bytes": 268,
+    "sha256": "68dcd714b2be0dded9148a6885ea162e96a7234b4a23a83f8453d905f0774b61",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/156304.json",
+    "bytes": 327,
+    "sha256": "92e7c8e148c7c8716b8c0da9d0504aaa9bac7a8e3e4c78cc6b6d0c58a4f5c8b9",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/156563.json",
+    "bytes": 398,
+    "sha256": "a9ce9ac78815ed0081ef07371088426c994636d24352cb71104539b91b64cbc1",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/159417.json",
+    "bytes": 447,
+    "sha256": "dc2396ce72524b883db6872a0212694e5d4452b5dd160e95de9509bcee9e966a",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/1629725.json",
+    "bytes": 284,
+    "sha256": "665b7b3656d16d212a36cc1ec6a216d477909802e04919b3c6f4f8e97d38b239",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/1670756.json",
+    "bytes": 343,
+    "sha256": "6ba0b6cefb4209b031e532624b6ffc8c26679cab29b27acffe4f8a53961043ab",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/1676925.json",
+    "bytes": 552,
+    "sha256": "e7af30115831b9eb75bfc1f37bbb919c05b0380ffe21e0106cff392b9b1dc337",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/1706337.json",
+    "bytes": 320,
+    "sha256": "d8798a63454a4ed17924e3912c9935d91124420107ce830813506abad2e802cc",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/172846.json",
+    "bytes": 304,
+    "sha256": "452e2377919141989512aff525c88b8905a5d91b329a0e3d4690cca753583304",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/176946.json",
+    "bytes": 290,
+    "sha256": "a5277da4c3b6caa186a46ca7052cf413018cdfbdb7257fc96c91d99dfb6d348b",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/181631.json",
+    "bytes": 333,
+    "sha256": "fe10584545411140db9a4f504d034693480424a98978ed15db3770861613df71",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/1825980.json",
+    "bytes": 266,
+    "sha256": "abda3314f5edb33653c3904f0016ac0046edb97a3311038401ecca016bbf0a6d",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/182803.json",
+    "bytes": 302,
+    "sha256": "473021142a3cc6c0d2f5c33930c8fa2735fba982d08784d93aaea2d0d3f6d6d4",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/185453.json",
+    "bytes": 309,
+    "sha256": "ba1f21d6ce669edd4eea6d4e8f8f7642a160394b929f1a8d858203b0bbc45c12",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/1868482.json",
+    "bytes": 299,
+    "sha256": "72bd20da1436ab1f818c42e6d61db0dd60e34c862aa84df74131e26bf1e4077d",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/186990.json",
+    "bytes": 304,
+    "sha256": "9b9d7a0852ef5c25c9c33050a6908c91e9de0b825f09225bc54c2f9f325872c2",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/187382.json",
+    "bytes": 430,
+    "sha256": "c5b54616ae8cfa8caf0c797a2ade2fb2b2f0a45a5ba829d6f00477748a473ce9",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/188477.json",
+    "bytes": 298,
+    "sha256": "b726c820700336ceb5e27dd76ffd85f88d8ed8031ed312a69d385d41c684feb9",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/189291.json",
+    "bytes": 294,
+    "sha256": "0f0dfbbc894c558d239bf4ead0fe9f9ae16aa8ea18a9a2347c1835231af4eba2",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/194338.json",
+    "bytes": 481,
+    "sha256": "872e34225e4b3e39a7478977a3864c5828f11b9971038dd980068df8b00a4c1d",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/2053667.json",
+    "bytes": 244,
+    "sha256": "298e198b95d3ce9ded99017ce27c877b75a429837177ea987d4c7f43422a81b8",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/206669.json",
+    "bytes": 636,
+    "sha256": "c1a8b149dbd822374396c41b41db5fdf7241403bc11dea0ef6a223c864f5b50f",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/207650.json",
+    "bytes": 285,
+    "sha256": "495d78f686b535817737a076be126cdb0725df4b107c67401b914e200eea842f",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/208324.json",
+    "bytes": 278,
+    "sha256": "f95d5378537a4be2b036448cafb0d098b7039a6f92c968f8593251e50976cf25",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/208326.json",
+    "bytes": 299,
+    "sha256": "5df6ecb5541fe2be5b30363e069c6262bc07b08ad62ca2ecf193874aadb89dfe",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/208331.json",
+    "bytes": 288,
+    "sha256": "aaa77a809d67a7f3ba7cf68fb1eb810084a642a043fe39881711eacf181a934f",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/211228.json",
+    "bytes": 276,
+    "sha256": "3119b2a13df735a4bdebcf80fbd73587bbbd45a594abf78a0d9cac1a5b81ec68",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/211598.json",
+    "bytes": 307,
+    "sha256": "c8cd4d413a4c8bba3d74e3e591cd2383ae9961c5539a22f8f83d0d65eed0d55e",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/219594.json",
+    "bytes": 309,
+    "sha256": "a85bc8095897436b03f689a7810f4c7c825faa466fc21f1d4a389d264efdda43",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/223781.json",
+    "bytes": 288,
+    "sha256": "a58048ac239044a323922443649f41321eb074b2011fc69efc0a9bc65cf7ee94",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/224669.json",
+    "bytes": 298,
+    "sha256": "bde12155a26ca351fefe1d4f0c0adadfed11bbebd772e56e045888d10ca51da7",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/225164.json",
+    "bytes": 294,
+    "sha256": "37144a060bbf3b5a5f44381760874240eaddc747f306aef51b10ac2b87a92036",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/2302425.json",
+    "bytes": 395,
+    "sha256": "4efba6a9f7ac0ca9577875a82637697918e0a276d2ab9d1b85c6d3a0d270ac5f",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/230844.json",
+    "bytes": 292,
+    "sha256": "c1221a67bdf4050f28c29aaf650c4919a8b9eab6afdf96e6a3906aacf1dfa525",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/241587.json",
+    "bytes": 301,
+    "sha256": "5b16a49b2e8eb4e402caf24ab80ee6343f58e82c5f4b72a6a87eecaad7b99cc2",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/2489341.json",
+    "bytes": 119,
+    "sha256": "8d1e0dd9adf8f4d8cca95b9d4f8e744a67eeb720fa020749c85d8037a413236b",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/249248.json",
+    "bytes": 260,
+    "sha256": "af1cf42563ecd69e1dc24e52a9293f6d351afdb6a3bf6e124441d5b5fe222537",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/257818.json",
+    "bytes": 281,
+    "sha256": "2c1374884c1bb8aa3067b2aafc6d2ffde690ebdb93284eeced10d5581cac54cc",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/2587831.json",
+    "bytes": 342,
+    "sha256": "c8393abe7eb3b68247b74c2699e930f70d9e5a50872d527a69de0c9b4ac9852c",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/2593467.json",
+    "bytes": 119,
+    "sha256": "abe67137c3789ff674da07a38f2307eb42de4d62e53f57afbc646d76649a44b1",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/2607531.json",
+    "bytes": 1019,
+    "sha256": "1513b483689aa88e5bc0f5de38bb636434ba421d0236e0cb835374957ec341b6",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/260995.json",
+    "bytes": 335,
+    "sha256": "f334254304a79018a9ee34a94a0ed30f60cae73e2bac06dc8e685518f73cdc93",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/2664684.json",
+    "bytes": 119,
+    "sha256": "6645683129c25df2b19a591e413b44dfa26828afd278cad5c5d7a9155dbe6a94",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/2696672.json",
+    "bytes": 119,
+    "sha256": "0fb9165a35d3c5f2f56794f8b8ecb86193b4075f323c7425530bc4f75d5a2fc7",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/2715852.json",
+    "bytes": 119,
+    "sha256": "78c6f41e26e7ff50b7263b33497e4facc24e71b89514d8d065af3afc825fe5b9",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/2740835.json",
+    "bytes": 119,
+    "sha256": "5174d341020509d22d25dc497658306cdf33dd1095f8cc18138592f89eac6ea8",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/2747483.json",
+    "bytes": 119,
+    "sha256": "1331081e65466a0c442bc3b15a4f98f956ea660bb59bcfb205385730c363b0a4",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/27622.json",
+    "bytes": 281,
+    "sha256": "cb69c509cfcd7a806164b1118500392749623fd95e6d019a911da4ace942675f",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/27687.json",
+    "bytes": 533,
+    "sha256": "97f975cfc608d0c3639ab05fe5366b167d4d3e4479b64f9a158c1a49c07502da",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/27915.json",
+    "bytes": 334,
+    "sha256": "f9837bc63ccf6aa153a0e85ba648e5399f45cf0555ddb3afb719a35f8972fc3f",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/283338.json",
+    "bytes": 456,
+    "sha256": "3f2ea5806b9ee4766599d11f305486502a7c9b31cc3e6dea7ee652b24e138ecc",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/28377.json",
+    "bytes": 468,
+    "sha256": "b95da8066bbf8d2a2d12e3c9fa285133d7bd11ba12d7e69416a282e3b7d3639e",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/283909.json",
+    "bytes": 479,
+    "sha256": "faf83e85b36fca52c4593a2e895b29eabcabc9244054c9025db6c73b9a730107",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/28584.json",
+    "bytes": 358,
+    "sha256": "915b774002e9dcc754f849909c4eb56bdad4b727259963e8d5129d5316a44321",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/286419.json",
+    "bytes": 290,
+    "sha256": "63ffd1bba8d9faf1f08d0fff3c166c1944ceaf76e6a06c82d7f028dc8db66067",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/28760.json",
+    "bytes": 478,
+    "sha256": "b23356136e477710937c68eec3f609f51aa14f061a91fda711c825304cbaab0f",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/29058.json",
+    "bytes": 692,
+    "sha256": "a324d4d13201ebfb960b630bc2e22984bbdc56e6f231e80ab4f3b72f4ce316a4",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/29073.json",
+    "bytes": 409,
+    "sha256": "20a8bb29a3080e2e51e4538dd14eafc47789ec36c974bd068121ac75f23c6ecb",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/29088.json",
+    "bytes": 360,
+    "sha256": "4a7ba99469feb86d6899721c9de8faf55228b4aeb8c349c5ab391a1ddffa141d",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/29139.json",
+    "bytes": 344,
+    "sha256": "38948db034839e2b438e21baaffba711a0d9cdf8837d6f0c024a657291e91ccd",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/294128.json",
+    "bytes": 418,
+    "sha256": "4e73314a1ec2b441bf0eb4226bea11145876f266aa39d6da53b5bc6da2bf9f3e",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/299321.json",
+    "bytes": 314,
+    "sha256": "29dd6371bc129fb00da1227aefea3ffe680006868d94e194fb2102b12bd57c10",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/299642.json",
+    "bytes": 626,
+    "sha256": "275b971ffc1ca03acbe7271ca226544fabd6491b0dd48b905c31cdbff05b1e84",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/300111.json",
+    "bytes": 342,
+    "sha256": "35c3d136cf4d9559f7c23ca8a18975b68d20f6d76f7ffe1525f389b19cd8006f",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/30033.json",
+    "bytes": 361,
+    "sha256": "6afba74b2fe206e673c31eaf4ee99e84258117d29958c2d8d6ace50ee51cd419",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/30195.json",
+    "bytes": 328,
+    "sha256": "dc60f06a5c26172633579a4dc50dcf48da16a87bb2be3593e8441ab818410b6b",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/30214.json",
+    "bytes": 264,
+    "sha256": "c8e200fdc388afa4654dfc4eab846c0236f4f1dd7bc3abfa2f0d44f29df356fe",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/30461.json",
+    "bytes": 367,
+    "sha256": "133556dd69e03c36f92e014472266a866510d76fed8afb4eca2c1850fbdeb8aa",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/30464.json",
+    "bytes": 291,
+    "sha256": "9a3ca40e9a09579f142bcef9f529d5e073fa4a13fadfb392ae48dd6e647ce906",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/30521.json",
+    "bytes": 333,
+    "sha256": "dce9b58063e3849296950d1328e1ab2c6afad2a39a5ad363d3d03e0c584f7338",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/30522.json",
+    "bytes": 361,
+    "sha256": "861427a58af499b872236a3115da4b321d2378391e6d9ced2bf4d2aee37ed02a",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/30538.json",
+    "bytes": 353,
+    "sha256": "7fc1643e474666a35bd0439647044916ee98971c02881997755041aaf5fd8b47",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/30608.json",
+    "bytes": 477,
+    "sha256": "d60945c600a3013bc03c1c51f561411d97f53258c52ed886e1754f94db0f9b05",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/30611.json",
+    "bytes": 320,
+    "sha256": "9f2b2623f96af921f71a727c59aabd75416de4e73d727679152ce9c9b3b8ed77",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/307492.json",
+    "bytes": 322,
+    "sha256": "8bd3ea52fe58d60aeb1dfd8e46fe9f2822d03cf3b6233553f8555aafee96436d",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/307972.json",
+    "bytes": 401,
+    "sha256": "bee2e4075a54eb693cd8fae6e9b37ab0d552352a1928cbbcfdbaff3655cf1853",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/311401.json",
+    "bytes": 314,
+    "sha256": "3ab2c7cb7bcca18a5b556bb3f898c784d6861cffffd6e54ef668f2b6f0c0d1d1",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/321398.json",
+    "bytes": 303,
+    "sha256": "05333454da7c1575a8430cb7ace69472fec778f787a76f57967fbfd24a08e1de",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/32536.json",
+    "bytes": 331,
+    "sha256": "cac64b95eadb1f5c44ff1129a556477a0b7066d7948100c26ad71c9b687f0199",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/326594.json",
+    "bytes": 286,
+    "sha256": "5bc593001f1d6f7afbc35b26994a8c1ba42859291295046b7ecee3fc74d4df89",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/33524.json",
+    "bytes": 303,
+    "sha256": "441a3e99f5c1ffdd871f4086dd236a8f3d6d7dc7bbe201cc482f45ba51e12676",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/34621.json",
+    "bytes": 522,
+    "sha256": "6dd525f23e2d3a56cafd50f0d2b54aab98af11cd0e62a36a313f358c19bb41ce",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/34839.json",
+    "bytes": 430,
+    "sha256": "c80adef560cfb1903ccdadbb5ddc801f621cacc6ce23a84597b6acd83f54d71b",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/34884.json",
+    "bytes": 362,
+    "sha256": "ce6d067ce00fee06de1266855e799e99f57d3fcda3d8bf6871eadc54cf7f42bc",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/35019.json",
+    "bytes": 574,
+    "sha256": "6a495d23fabdf9ec8ad768bb47fe2b9e6068309219ed599a3206694a1a5072cd",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/35670.json",
+    "bytes": 704,
+    "sha256": "ca9a0595c734975789c9eb81fcee2b7d525de799a1a9282f00fd8bf638812f48",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/36087.json",
+    "bytes": 304,
+    "sha256": "6e41ef7ee78db706a26cbbac5d082810c8b3bb4cafb3a50cbb36c5b64a7316f7",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/367368.json",
+    "bytes": 607,
+    "sha256": "4045f8a2f82b604a721a88035451eac1afb2be9b3df9ecdbdce5ae2b36e77aa9",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/37032.json",
+    "bytes": 301,
+    "sha256": "8bd2ac3b6052a53c8d62e3f4e93869cdde84d4c668ed119af12e8dafe3565209",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/372326.json",
+    "bytes": 289,
+    "sha256": "5edc39a907d9d87c574ae4d93a1ee9614369f929a4487cd583e46573ea6ee180",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/37293.json",
+    "bytes": 293,
+    "sha256": "7224e5ca1084db132915d7a905ea2fe9ec6392a03c0dda4669c0c5aac473c82b",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/37347.json",
+    "bytes": 302,
+    "sha256": "d3f9403b86f73b13611087854b07b39581ea7c3fd60a5e17b4b5b5bd16ef203a",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/379532.json",
+    "bytes": 328,
+    "sha256": "91fb3263f42c4810c5b6d3bbeaa6af7ba2daca94acade9463d1058d5545c0155",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/38626.json",
+    "bytes": 309,
+    "sha256": "14dc677f8a235df6cbce056c31338f34e9331c96406e4bb3971b7fe629b312f5",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/38654.json",
+    "bytes": 302,
+    "sha256": "ac7ec490f90bb2a6d218c262e65961af09fb174de3d95d63e505c9e722954df9",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/387005.json",
+    "bytes": 330,
+    "sha256": "f9b46904ea052351a066b402bead186746765becffefdbdaf79b39caf862b1f6",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/392030.json",
+    "bytes": 327,
+    "sha256": "f4bdcdcfe0b8e570d396246345121513ea76a254b11679e90af5589b2e743aef",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/392032.json",
+    "bytes": 281,
+    "sha256": "60526973f3afd7f418abf4f369726e8ad04d6b7db926f2cc8327f985f67de2cb",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/392033.json",
+    "bytes": 296,
+    "sha256": "f52c990fa75b8d85d94c1a1358b699a5cc453e71f6968c6f734ec1855469e685",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/39432.json",
+    "bytes": 293,
+    "sha256": "992bbac17aee39e6d5df8d4da4d0dbce8e758dcf8b3431a04eaa841df3403c46",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/400727.json",
+    "bytes": 414,
+    "sha256": "e8949553cac1bd4a50212cc820c330efe9ca98e580ff9f8abc8fdc7d5bdbac7a",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/40147.json",
+    "bytes": 328,
+    "sha256": "d2c99428b1b00877b6f71ac6a445bfa90e8faa3f2ec0fb91e458403bcb692493",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/40151.json",
+    "bytes": 505,
+    "sha256": "124070252e2768e8a28870f8da66901737153b7d61c225b89b48ed2e28961766",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/40157.json",
+    "bytes": 295,
+    "sha256": "175e44230cd5f98dd993937db2ff1dc17eb0c13f9039deef4784744311e9511f",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/40217.json",
+    "bytes": 295,
+    "sha256": "de49860fcb1b241e1595e8b708a6fb42b3d08f729ec2eeb571f0abfad2417625",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/419612.json",
+    "bytes": 266,
+    "sha256": "1992faeea77132bde44a445030cde8edbba0c517bbb672b3936cd81e3f4ae6b9",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/42100.json",
+    "bytes": 292,
+    "sha256": "9e85c9dc6a2be2fc7d22eb90c4086407cd2498350ba1312fb5822f6ace5e0541",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/42156.json",
+    "bytes": 295,
+    "sha256": "cc097aa9f12d161d1c5f71e6f93cecf1daa9196769200a863c3f3055c732fbcd",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/42254.json",
+    "bytes": 1016,
+    "sha256": "42ec6f2d6fddf5c671a9e607afd7451ed121f517ef31dc3134ce9fdd8a837a4f",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/42514.json",
+    "bytes": 480,
+    "sha256": "1c06cfe79cb599bc52c88e5a631668130f8f19e8b9fe5d58454041aa62652618",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/425635.json",
+    "bytes": 464,
+    "sha256": "b567009d9a3db19782511513b90000e507fe15351944e3dd09fef32f53e63232",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/43179.json",
+    "bytes": 409,
+    "sha256": "d6c01c6b495340122f1c49aa7cdb8dd4f71ca57c95d40f92fb041c8f0b12f8eb",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/43346.json",
+    "bytes": 283,
+    "sha256": "9379c67ae4149e15cf82acf8e19f884cc3709af4aec9f237765fa0c98db2d26f",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/433720.json",
+    "bytes": 296,
+    "sha256": "506de1d5570efc26fcd80619767661e208597785b3559a40511c4cdae811bfeb",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/441894.json",
+    "bytes": 285,
+    "sha256": "d6af4ea620681866193f8c9123c572a2d7e8c9394224a6e85f1cc44129df0b7d",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/441921.json",
+    "bytes": 305,
+    "sha256": "66f7cd713a1ed55df8f6d1fc0b0b27bb12f7d32188d68001bef9e16c09d73dbf",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/44394.json",
+    "bytes": 313,
+    "sha256": "634d9c1db0cd23241b2b9f67aa558c109327a08116787bd6d4e1a2964aa7a251",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/445787.json",
+    "bytes": 326,
+    "sha256": "1fd2d2be1e215c0ffc4133d35de55a9c28df5951b84cfd9e9f99be5b1ef931ca",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/452646.json",
+    "bytes": 327,
+    "sha256": "19ca199363f721681e887f0f4dc5316b3e19437b65aef63c09cb7d5c8f8e4a0b",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/46514.json",
+    "bytes": 499,
+    "sha256": "49e36b654f351b9b5faf72adfaeb363fd80a97278c3f640ee6ffccd589b95465",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/481883.json",
+    "bytes": 422,
+    "sha256": "cac551aceb765129f274ef89f6623cadc7360d33ca1c0fb40c7d4cc21719c9ba",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/482537.json",
+    "bytes": 361,
+    "sha256": "a1b31c9eb1c5b2d55dd98d37c2ec12718ee27df76d28d57507cb191ada1e77b4",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/48277.json",
+    "bytes": 287,
+    "sha256": "72ea9c91a1af1ce1e863f94947828944249f3195264aa03e3bead1c86e1ec220",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/48883.json",
+    "bytes": 277,
+    "sha256": "9e549b92b057025f41f2ffa82549ac610b7372cf440537ec89af3f9f7089633f",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/506608.json",
+    "bytes": 313,
+    "sha256": "3f9c949246f155c1643d2ef7ca1fb6a27b9393b1cac235c6d91c711ebe6cf4cf",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/51154.json",
+    "bytes": 281,
+    "sha256": "b0785895eebb52b23e9591a93f2cafae26941c021dd68d7a2a0fa70e3c7bcfa7",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/51298.json",
+    "bytes": 384,
+    "sha256": "6d7f6f82d867bae3894753e18e93ec6b73fffabc76a180aaad3a5448894f4468",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/51337.json",
+    "bytes": 922,
+    "sha256": "e553012afc3d5adf2c3a8f604ee17353d636b47b3bad2adc7b90cee0973bbcf2",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/51338.json",
+    "bytes": 1048,
+    "sha256": "88f49149235020cb1f775ecf04b635fedfcf206b23ac882f6b42650e88eb252b",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/51511.json",
+    "bytes": 305,
+    "sha256": "df1e5fff597a9d2dab3df1bac54fffc4f5a0701bad1ff55167a7530c90a1d7b2",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/51631.json",
+    "bytes": 1094,
+    "sha256": "f7cd9d90322c628069231ca1afa4f3c86e8423e191c6b8b357abe40d7127bc32",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/52283.json",
+    "bytes": 829,
+    "sha256": "baba9784a3dfd0bfe52b931f5fdfd8a590e67449bccea847764a4b5be8fabfc4",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/53326.json",
+    "bytes": 274,
+    "sha256": "1860e0d794c803dce89930d58669f6779c2f219865220b69d76e0ae769a7522c",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/53620.json",
+    "bytes": 327,
+    "sha256": "d1cc2b48e81efd4f9533cde315362e377e7d5087a721e02049420e6702a208fb",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/55149.json",
+    "bytes": 530,
+    "sha256": "70e76992c553546dd16f209eb5e251010865b77fc80adb04f0437dff9e154479",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/591936.json",
+    "bytes": 379,
+    "sha256": "4e01c84b31abf2e9dc257239a40572517892782e4c2f4a25230cc3ac8a78c087",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/59463.json",
+    "bytes": 279,
+    "sha256": "caf151e7a082b7108d2c9b51dbeb830815a661f75a8263833f6a264ad67a7f7a",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/59472.json",
+    "bytes": 492,
+    "sha256": "afbe800785a94c00104fbac3922e225a709f467ba5aaeda0ce9af0a7c4bae0c9",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/59479.json",
+    "bytes": 333,
+    "sha256": "13add6ad25f1cc75d54db88b9e2b50c636eaa203fad994c562348dd9428c97e3",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/59729.json",
+    "bytes": 341,
+    "sha256": "b18b1a0ca9993df376b14fecc4230f021709c2b306903bd11753ac30eadd78e3",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/59894.json",
+    "bytes": 323,
+    "sha256": "b666bca04cd78be04f0b7d40c6f5c1281da03773d590f838f6675c7e0d2659cd",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/60711.json",
+    "bytes": 515,
+    "sha256": "7a39fa0f20b660f1fc0375dbd98241808d2d322a300f0bfa950936dbbc691cdf",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/609295.json",
+    "bytes": 291,
+    "sha256": "261185b0ee4be7115bc214e17631a72668f4d17ad3c1a67dbd5d195289ac8477",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/61221.json",
+    "bytes": 302,
+    "sha256": "f8b4ed8beb46ac4413d8a9bb441d9c1d12c15ccb34108d5a76b2f239687f71d3",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/61383.json",
+    "bytes": 320,
+    "sha256": "e9c0ce9b3c0732eb78b5539bad161055ef978b0b046de036987e878a5d315505",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/61621.json",
+    "bytes": 301,
+    "sha256": "8185cdc9ed4d151868756dedad1b3b95ad203b835b4c0522f318a6409c02e5ca",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/61622.json",
+    "bytes": 313,
+    "sha256": "5dc13a0cc6ca6f430a89cb7c5986c027c711d10f1372138426d7bfb2be7efeb8",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/61853.json",
+    "bytes": 467,
+    "sha256": "6557e31aa5a58329da9162fca786c5b614257dd5fc4ff58d2f72c8eb12e6be1c",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/6265.json",
+    "bytes": 387,
+    "sha256": "855e82f72eecb4bb9c4b3bd050ad92315bc3d527ada1cfdfe33459fae3756ed2",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/6277.json",
+    "bytes": 315,
+    "sha256": "d74e9a705724a2eeeecb9ddfb6ec7e0379e9770d4ee472fe0e548d4e6f8ca793",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/6347.json",
+    "bytes": 628,
+    "sha256": "1e163300cd9b70a2d1a8212b548c9327d28ed65d65c57f825c8ffe629f81c6a6",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/6412.json",
+    "bytes": 282,
+    "sha256": "4369de21f24390e0ec1442af0cd63a32ca9a3dc92aa6755359b83e5d461f5955",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/64176.json",
+    "bytes": 550,
+    "sha256": "ceedfc0b202a421cc132195fb89296b32548adcd55fff769f359a58ed5370a73",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/64838.json",
+    "bytes": 365,
+    "sha256": "f364373b526d4776691cb9d9b86b1bbd4255dcd6416fce7f6f7146a2becde02a",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/649802.json",
+    "bytes": 278,
+    "sha256": "4bfd50dca6de3becc760007a14d01522068a6a58b2a65810f7658d41e889bfba",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/6500.json",
+    "bytes": 316,
+    "sha256": "b58ea3a51d47f9b78a93946d171f6252803efdfdd2f9a42f8c8e613ade1dda45",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/6523.json",
+    "bytes": 796,
+    "sha256": "5ff48dcd0e81c43d6c7198a1ba5ef2701458b9477868cb5a8a1cc24a949f6ac0",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/6565.json",
+    "bytes": 686,
+    "sha256": "4b24f0ec7d47b1910d385ca988fa112ad268c85b016f32fe94fb8e1bc3f47c14",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/6573.json",
+    "bytes": 442,
+    "sha256": "89a5e037b03e0d6ed19282e51d9b182b10e93ca4ff896b52d3fcc218afc37a28",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/6706.json",
+    "bytes": 281,
+    "sha256": "3ff54567f9a4fd7cef53c1aea306aaff854c91aef67ce811b5a7107da9de3864",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/68415.json",
+    "bytes": 285,
+    "sha256": "9411a312d187097f1834b4cc4bfdd4cfbc37a136f654afda3d1e08b404269c37",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/6850.json",
+    "bytes": 438,
+    "sha256": "5d2388588b47564be9f65ebaad98b611999c0878164935cc040744e41b106c1f",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/7092.json",
+    "bytes": 338,
+    "sha256": "13349e68e58f5e87f808782f08cb149c33bcb5a28686638335ab1c59b19389b3",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/7111.json",
+    "bytes": 645,
+    "sha256": "56e1494878f97bbe78fb0e2b52fec396cbf8587a8f3e075ed6799a6b202f8a19",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/7137.json",
+    "bytes": 626,
+    "sha256": "a73fd4cccd8e0b71f23f79494ec5e66f2da5c78b08309cd072ef44aab54558f3",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/72004.json",
+    "bytes": 271,
+    "sha256": "151aac038fe5f43439c32cf4269fab88d8b82a6992d7ecebaf873f167e135ee2",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/7224.json",
+    "bytes": 383,
+    "sha256": "ce9c94429dfa442b98a3eb48e51b8f7745fc0764a7f5e39c8a4d7b5c065c1c27",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/7225.json",
+    "bytes": 406,
+    "sha256": "4fb07d8402723550beabc498158d7aa2f0d67af8e456a437e9919bef77535f7c",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/7226.json",
+    "bytes": 288,
+    "sha256": "322554988df5dc07762a6e876041e677b2f3d72518a20cadb5c65b7d829029ae",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/7227.json",
+    "bytes": 867,
+    "sha256": "d524cb3c54d52c747aa1f260f3013293a294cb3082b0a8011a8422d3968c1b7f",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/7263.json",
+    "bytes": 304,
+    "sha256": "e3412765e748951000f383cf16598d0908111721710ba8c0023fb286baf13c9b",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/7291.json",
+    "bytes": 421,
+    "sha256": "1cec1a7f2c79c9cb1a63af51c2be51e6ae971d73386c3d63a89b0faa150bdaff",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/743375.json",
+    "bytes": 335,
+    "sha256": "a322fc402885f2c640dc5621ac16197388d0c6bac81e1e033e7491e7a56deb62",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/7453.json",
+    "bytes": 267,
+    "sha256": "c37c60a36ea7d314b64e468fb9d0f2b3bce4f5819540ae39e1496ac142c6080d",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/74533.json",
+    "bytes": 276,
+    "sha256": "2f6fb525d1d5254f225b501cf05e274f0be674fd8935fa2e0d2cef844aff7dac",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/7460.json",
+    "bytes": 357,
+    "sha256": "9dd1223782753536b36429232c4e55efab79499da64237ec97a239fd7172d985",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/74940.json",
+    "bytes": 565,
+    "sha256": "4aae330cb879eae0ceb7e9874091ee4580a6ebc4a3e1ccfe9775fc69890d9235",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/7668.json",
+    "bytes": 391,
+    "sha256": "e137b3cf7ef89499499150328fd30cb295eff32db72b6c34ac29949852f46b09",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/7719.json",
+    "bytes": 928,
+    "sha256": "b8c387411333a3e619083d916bdf8a7fde317c57e33447e6f329b58eb5d7c401",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/7739.json",
+    "bytes": 326,
+    "sha256": "e266546883fe0439fe8d07c92fef54112460fed623a7d7ebe154ad22b78874d8",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/7740.json",
+    "bytes": 464,
+    "sha256": "5b7dc927e63ea74eb02096d611e862ae372420734239f61f59bcbdb77d89bfd3",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/7741.json",
+    "bytes": 477,
+    "sha256": "37bbb7df5ce0885704aa0f9954bc06f693e33816f3dc1dec1be77714b6ac280d",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/7757.json",
+    "bytes": 651,
+    "sha256": "40c8bb638a381384b41e62587b9d1d0726cc52ddf912aa773702075f3934c12f",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/7764.json",
+    "bytes": 384,
+    "sha256": "511bbcea76435c2cf99f3c1ba8bdfb323d4ea97df4c3fb46ab881beefdc2ed83",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/7897.json",
+    "bytes": 342,
+    "sha256": "3fc49e354d1269e64ab919341431339697bbfa5c1d5e1034145a206ee900ccfa",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/7918.json",
+    "bytes": 483,
+    "sha256": "3593e9bf90770741277c75b246e11a0b077dd2e8c187af99113dc9e8f30e7324",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/79684.json",
+    "bytes": 608,
+    "sha256": "0fd64bae88f8bb45ef2e961ec273ba42354ac907a68497ce2951bd9b3971d31d",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/7998.json",
+    "bytes": 319,
+    "sha256": "e5cec62858059a8e0706da399bca16df6301fd0e78937e09c823f68162d1e7da",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/8005.json",
+    "bytes": 386,
+    "sha256": "f46ae76d1ca7e113148a6cc9202f2d7d273acb70ce9cbb253c59d297adc052f4",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/8010.json",
+    "bytes": 524,
+    "sha256": "a517adcce9bab006f350da0e21ed17cf3b9f59aa518545901dfadc5ff2849277",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/8019.json",
+    "bytes": 511,
+    "sha256": "793650375cc8480e4a360b77e526074547744f02aff5a4fbe66bad6c7ebf90da",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/8032.json",
+    "bytes": 1598,
+    "sha256": "62548384d19df4ae064d914ada557e4dd52478cafeb35034ed9c0e891ff041f3",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/8187.json",
+    "bytes": 406,
+    "sha256": "238cca185647700043b8e024d4a57f27374ed6f5e631cd9576cb3629df563aab",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/8355.json",
+    "bytes": 271,
+    "sha256": "e24fe5865028506e80b2953eb9aecb60b3a37c95ffd25c9cd6ad5d27570b5ee3",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/8364.json",
+    "bytes": 365,
+    "sha256": "0f2c93bf2482b912d48a5ce87e14e32fa2bdd5fef65aee7ff1fa9099b70aeff0",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/84702.json",
+    "bytes": 311,
+    "sha256": "034eb92d121c0cdbd9054fe6f511b3148ae2b15af71f53a0e9cc191dbfc0ce8b",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/8475.json",
+    "bytes": 719,
+    "sha256": "d1d25ce2bf55053a79d7cb2054d23072b81fb86ceb1121e34fea5105a7f0cfaa",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/8478.json",
+    "bytes": 305,
+    "sha256": "21157f5f35190fe4fbc3ae9d4ae127a7c221eda11cd235fe25a8ab2762d87197",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/8496.json",
+    "bytes": 436,
+    "sha256": "bd6a3e9ac7ff3376fc3b2d4904f29e4ba44b553fcf9ff5fd5c726df6a7beadac",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/8502.json",
+    "bytes": 546,
+    "sha256": "e611a8934fa82915b3c8c58c9cb666ea8ed0f4daec544fa2f9f0658c193ea53c",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/8508.json",
+    "bytes": 347,
+    "sha256": "efbdaa3c2cacfad5363f0954225c9b854b475190322740e681798dafb0c5aaf1",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/8630.json",
+    "bytes": 498,
+    "sha256": "9de8f8674bdd5dfa00ec7aebc676dfbdf6896dc0c8a3d39d9e5dc29613dfe111",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/8663.json",
+    "bytes": 544,
+    "sha256": "80b5ecf89df288a1d544b16e6b2c4338e3a6347d4f77cb690d9a7cfe3646d333",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/8665.json",
+    "bytes": 734,
+    "sha256": "d2f422c514d231a316fe400f36fdb4c53605083cd942022112de17c7ff92670c",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/8673.json",
+    "bytes": 893,
+    "sha256": "bea6c4b42c5099c60bf9184e9998bab1d0f7bcd1fcc95dd796528d829f4dba9d",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/87175.json",
+    "bytes": 307,
+    "sha256": "4dde7d07df02f08ff3030b1cc9c50526359d999dc3856386856b658e47f182f2",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/8790.json",
+    "bytes": 452,
+    "sha256": "dcd7100e9a5595243437cca924116454840256297c690b26fc2856da9ef2ef53",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/8824.json",
+    "bytes": 289,
+    "sha256": "76f20e69dfb636dcf27ad443e4926821acc112bc68a66c7b1f53ba9bbd91a790",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/8840.json",
+    "bytes": 294,
+    "sha256": "ef2bc01f11b7957ab95a8b4de4e35fd486e3a0833d5038b32ba9d100d65592b6",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/8845.json",
+    "bytes": 287,
+    "sha256": "c1e432c6c5e86e124bff9dd28ce2bda76198fd965dcfdfb2e7f13a7e98aac8b6",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/8855.json",
+    "bytes": 309,
+    "sha256": "64ccedbbdbd3c4e4af8bcddb45547aa4537cd608c04ce788d9e2f61f3ca57f10",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/8932.json",
+    "bytes": 318,
+    "sha256": "cf7de9a32165fbf13ae8a74de95a1352a7c26b3731379260ea65cbe5329a4992",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/89673.json",
+    "bytes": 289,
+    "sha256": "17aa9b466da5f5807f4ee4b4378420eb0b501ed092ee8a3f94c4179ed8072468",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/89951.json",
+    "bytes": 381,
+    "sha256": "86ca4d3fae504fea09293bad7f59c25d9aac0f5b882f865357a65901c75c874c",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/9031.json",
+    "bytes": 383,
+    "sha256": "35df00a79f294fd31d4f4a44951d542ab703b04875a876ade1556222ce1c0956",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/9049.json",
+    "bytes": 274,
+    "sha256": "b11e2c06192876c08793ea749ff21cb3e478d5bcfbb70cc5e647c9445c8d8196",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/9054.json",
+    "bytes": 306,
+    "sha256": "129b47f2f7cb58aa31b7dd9d84bb485edabf41e76d761fd3bb845ff90015661b",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/9089.json",
+    "bytes": 268,
+    "sha256": "fcd6f3c59ed0f500080cbe83006967e38fcbf2f5a865d5542a73079732cab20a",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/9103.json",
+    "bytes": 301,
+    "sha256": "35ae0f6a21721a8b6ca6e6b8edaf0b34e1c5e82c9973330a0ac240e0e175c20f",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/9135.json",
+    "bytes": 383,
+    "sha256": "9a425701aef1de9978781d98642c4f48069ef02aee2344fefc6493900c878e50",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/9157.json",
+    "bytes": 284,
+    "sha256": "a939f3db4dcd13b951a94f0d76211909866189981686aa3b14bc7b6a2e0d9792",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/91951.json",
+    "bytes": 348,
+    "sha256": "6900286be7f55146a949f0ab38b93af9b4dd470897a7f3836d4c6046fcc23ab8",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/9240.json",
+    "bytes": 302,
+    "sha256": "e2b22f1a75104b7878910bdf51538632e06b9a37b92df095fb7d61405727a0c5",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/9258.json",
+    "bytes": 539,
+    "sha256": "be7f1c40c27e46da0d91f8acb3c37a17d224f1276339b59080829388fb465c39",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/9305.json",
+    "bytes": 439,
+    "sha256": "ea760207e7592bfb25d60cca8bc18280d914206cdccc6984aed1224f78b9474d",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/9315.json",
+    "bytes": 324,
+    "sha256": "9127a017cbd3eba0df4ef4c01ba8d8633dbbd452c52f5bf47b3c9d47975de5ca",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/9361.json",
+    "bytes": 307,
+    "sha256": "94dadef8aab556bce8e5d02d9301d8ebe6d36f69aa8e43ff2f53f44d5c073655",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/9365.json",
+    "bytes": 473,
+    "sha256": "2817024ef57085c1594fa65464d85f67da6558e0f986717665bd610f6efcbe58",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/9371.json",
+    "bytes": 300,
+    "sha256": "1f91b6702ce7b6ca411d7fe3866d36d1c70c065d60b61eba296be35b1ed5e838",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/93934.json",
+    "bytes": 400,
+    "sha256": "d97d8b7ce2d2e43b85d5ab5fa5043573d758fb572c59d6c29619a15965c7b699",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/9407.json",
+    "bytes": 334,
+    "sha256": "9981d38c0a1747639df20e95d61bcc3e54d87e50d67385d71ea2ef7780b57287",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/9430.json",
+    "bytes": 302,
+    "sha256": "e4d7f7b9e43ad0598e4969710b4a550ac4e545909c9298511fb0e03094522b13",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/9483.json",
+    "bytes": 479,
+    "sha256": "cc4d17cbc220b18a9a772be6fce9944b132e1da4d4c7b8d1f57ec854f309c413",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/94885.json",
+    "bytes": 809,
+    "sha256": "53a9cf863b791fad80a79659f9ac1cb9350ea5790a2241a4be38b0c80d02aff9",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/9515.json",
+    "bytes": 709,
+    "sha256": "dbf91327cf29cb584bc8e81c0bba4f5b13c02192df96066dc135a6cca9e255d5",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/9531.json",
+    "bytes": 441,
+    "sha256": "5f1c009b0d4a9d82197dafa0b3ce16748eb17aace541962365518df787fc1d1d",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/9541.json",
+    "bytes": 340,
+    "sha256": "8535f6f60691f3493b7401bb00a4b24e95e99b9e3fd61caaf441c5934e53ba36",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/9544.json",
+    "bytes": 604,
+    "sha256": "25747a60b202935e6b730e610ab9a7c17ac40ce590fc5c04c302d313266d22e2",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/9545.json",
+    "bytes": 506,
+    "sha256": "2d8214bb668c7d222a8580ae09b531315fc66bc48aff470cccce1c5265a44aad",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/9555.json",
+    "bytes": 800,
+    "sha256": "70b5cd14f6737175d2fcaa32c7912308996764f484924febe52a0f87f52e2d40",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/9565.json",
+    "bytes": 302,
+    "sha256": "201d826aab9e645cae9d2e11786cd8ae4b61b9491137c04941177a7e6402d9a0",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/9568.json",
+    "bytes": 371,
+    "sha256": "af20da093ff565d6d31db8e2a2b1f9abbb6f22366f693ec83403ba956115a972",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/9595.json",
+    "bytes": 276,
+    "sha256": "ebd6a90737153603c57809dcd359ad59ded6128c4e86fdad49253c0440cda118",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/9597.json",
+    "bytes": 292,
+    "sha256": "4b7ff3ca016455b27b44be94ef128e486b0c4f51aa17ae25f6524e2d3ae9c124",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/9598.json",
+    "bytes": 295,
+    "sha256": "2c615ba976ae610d248f10c27d271dc9cb4a5c89155fa17b1ede79a85d75140a",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/9601.json",
+    "bytes": 479,
+    "sha256": "46e94e248e0e0e29d2482343b1e4db2b068e4cedfba3e74177fd80e401ee0546",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/9606.json",
+    "bytes": 1033,
+    "sha256": "2e54299bdcf0fb40340be4b43bc95b20471ef5d1dbd6c4376c5132493efaa38c",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/9615.json",
+    "bytes": 356,
+    "sha256": "cac9d820dfb41793641ec5d7f332db1685c32f1e5e8136f89388c3d1dd9b5919",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/9627.json",
+    "bytes": 322,
+    "sha256": "40b22b9247bebf30b463ba4b5aab2bf38e3c61faadaff624e21edd6158076c00",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/9643.json",
+    "bytes": 496,
+    "sha256": "af3b575b1bc3ec1392ac7b10d20c07f78a6b516b8233b9a0cea1a0f7e9c97a2e",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/96440.json",
+    "bytes": 349,
+    "sha256": "d2de98da2e6cf5357cfc62f12b901c284dcf9b76e0d9b14a44613658a1198a76",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/9646.json",
+    "bytes": 362,
+    "sha256": "b0e088107580e0e851914eb7ed979d41adab56e381c2e54c167ae0d0e2d39158",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/9669.json",
+    "bytes": 320,
+    "sha256": "3afff3b60acd81103a45599076b40455d9e415e03119327371b6113282965a82",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/96803.json",
+    "bytes": 431,
+    "sha256": "a5bdda4a799173aee092d9807cbbe9c9534d5b33c2776d9dbebb595e91c36ed4",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/9685.json",
+    "bytes": 375,
+    "sha256": "d28eaac1e5a065042e237c94b59ec76380745db23cf7c6545d7ac1487e4992da",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/9689.json",
+    "bytes": 312,
+    "sha256": "f7dd9842bd7412e6f8ec2c373771a74b0d42b7923ee43401d5cf1c96bbbcc86e",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/9691.json",
+    "bytes": 330,
+    "sha256": "2974244327f285e490c01ec7673f640e65997dfeb4c3779004ccad22ef4d1a23",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/9696.json",
+    "bytes": 462,
+    "sha256": "7238037d407308d80894f68d43399af0ca73c3db124e18dbc36301a887b9c84f",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/9704.json",
+    "bytes": 426,
+    "sha256": "e8d921e9f572478aa7a83d3269e44208bbe87b11080ab3d991ae7a38bdead768",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/9708.json",
+    "bytes": 284,
+    "sha256": "44c0cf72c77b06892bbd2fd26fd4039e586524ad0dcee340771027b93f5f0749",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/9713.json",
+    "bytes": 454,
+    "sha256": "d452b2072ecef6ec355e67ab59cbe615d9d11132d807b6a4766b2b228b27b387",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/9739.json",
+    "bytes": 1046,
+    "sha256": "e19975f0e697e05abcfb286927e77cd263a10cd7e25fde7f86485854034782b6",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/9749.json",
+    "bytes": 1135,
+    "sha256": "a45b49ced57c7608cc07f83a79138a79c7750069e2cf30fa033a7cc0b6cc74ac",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/9755.json",
+    "bytes": 913,
+    "sha256": "0a2571e865737089f273664ed24129e6cb3d0f3de8b0e5c9c1878f3e7b65d373",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/9767.json",
+    "bytes": 999,
+    "sha256": "30381a830febb9e3333782ef8bd03dd91544b69f22e69b4a03b92e3dbf920d69",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/9771.json",
+    "bytes": 991,
+    "sha256": "fc25bd102f840bb0ab834db7f30735bc3837bb7690f613f602ddf6ad8e54bb0e",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/9785.json",
+    "bytes": 446,
+    "sha256": "6518bcbae913d95efb0a9d316bbfc76c95ed2e1215a7ffa6c6d09f897cb82cef",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/9793.json",
+    "bytes": 414,
+    "sha256": "9498a486590d4efa8a1e43be11bdd57e1decaa3614837e48afefb31057d69bb5",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/9796.json",
+    "bytes": 658,
+    "sha256": "d85edec3f5cd3a1d29ce549ba0b5abfcb109d12d32580756a45b777996ae1f80",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/9798.json",
+    "bytes": 318,
+    "sha256": "074e83e4b6d4a322ada94588287eca9bc53e89b3c879ccf289c00d024cb616d4",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/9813.json",
+    "bytes": 314,
+    "sha256": "5008b17d4583788ce30be09d3e8e597e7f6faa03767b7bbf50eab2d5efb88c35",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/9823.json",
+    "bytes": 414,
+    "sha256": "6f07bb06823b64d5f8d8772c84fbb04092dbe01a70529de7f2246445428d7c97",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/9837.json",
+    "bytes": 282,
+    "sha256": "d6deab22b68378c2e392a5cdf886e68994071bdef0dba1380c6d30d8d214034b",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/9838.json",
+    "bytes": 319,
+    "sha256": "f595d3491b499d770957a4ecb1b1aba92af750d44c756a8108937bc0a0ebbc4a",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/9874.json",
+    "bytes": 413,
+    "sha256": "f7f0635b7e697eddfc79f7cb0d7010da36e0a847bf9867b426f8161620ccab0f",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/9913.json",
+    "bytes": 362,
+    "sha256": "dedaa03e6fabd622de4ab46a5e13d565bcdd28edab0297ade04b452977aa0741",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/9915.json",
+    "bytes": 281,
+    "sha256": "7369370ede930d1cdf63a86ee5675459e471e174504a7a42b5c739f7c5dc39f5",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/9925.json",
+    "bytes": 397,
+    "sha256": "0d9cd479255e65f0fc71e680b219d5c8ab5f56321078dc8cc72dea9b6771f658",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/9940.json",
+    "bytes": 431,
+    "sha256": "0d837098ea90726eb6d0983a9a098120c12c1a3f6ac3e1e0e7f59560af8e166a",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/9978.json",
+    "bytes": 296,
+    "sha256": "60c779210cf487fc9eae427ddd48d73c616f8bb16dc23e9b2f2cd75ad964d151",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/99837.json",
+    "bytes": 308,
+    "sha256": "ba88a12cb256d02964a0118cefb98cbb1b93d4f07b674a6a6af136e5d48d79ba",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/9986.json",
+    "bytes": 427,
+    "sha256": "9cb8c17f2b8ff115a1a8f5b01acdb293bb138f63a8a203abb42c71924bb4a7e0",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/9994.json",
+    "bytes": 276,
+    "sha256": "9ff884e175d05cd3cd97392ece163e4e559ec1cb239f737c9e519bf8bededc8d",
+    "parts": []
+  },
+  {
+    "path": "gene_species_reconciliation/opentree_cache/9999.json",
+    "bytes": 382,
+    "sha256": "61769bef371a783b53c66abba83c90bdb2c984ee5f2521079d762adbb2965e99",
+    "parts": []
+  },
+  {
+    "path": "BTRC_30_pocket_matched_physicochemical_results.zip",
+    "bytes": 3540869,
+    "sha256": "da5f1f5e8251e5aae3f8849d12888e15ca95e1110bb5e442b962f08fbf4d5bf5",
+    "parts": []
+  },
+  {
+    "path": "BTRC_TM_align_structural_validation_results.zip",
+    "bytes": 1199042,
+    "sha256": "34fdd2e32327ab8ec40fdced147567342a9a8f9690d2464f4f513b7bb1dc6642",
+    "parts": []
+  },
+  {
+    "path": "BTRC_all_records_locus_mapping_results.zip",
+    "bytes": 5478020,
+    "sha256": "6fe20c27264bc020afc1bdf009217c168fa26ea4d56abfc967114eee8bf63a4e",
+    "parts": []
+  },
+  {
+    "path": "BTRC_distant_species_audit_results.zip",
+    "bytes": 432443,
+    "sha256": "9b2bd926413c0d9f69933cd9a6ee1bcb583bc9998279399a36ee3ad6bcc242f7",
+    "parts": []
+  },
+  {
+    "path": "BTRC_evidence_stratified_conservation_results.zip",
+    "bytes": 2501132,
+    "sha256": "fbf2483606d9809475b92bfa61a555b09f0984306721aabd0574085ff1a92341",
+    "parts": []
+  },
+  {
+    "path": "BTRC_experimental_ligand_validation_results.zip",
+    "bytes": 3809493,
+    "sha256": "2f771efbaff3b28fcb9d9a8a1522cc5605d2a7dd6d487f21dc963c9af3ec4116",
+    "parts": []
+  },
+  {
+    "path": "BTRC_fragment_rescue_results.zip",
+    "bytes": 2285814,
+    "sha256": "57fb00d0845e85c46a15280b851211e46991109f3a9c27d6877d22217501a72a",
+    "parts": []
+  },
+  {
+    "path": "BTRC_gene_species_reconciliation_results.zip",
+    "bytes": 1805540,
+    "sha256": "0dfa8402dac7ceb09cb249c022699f1fe62021d707739160e2dfe3ea65cbe4aa",
+    "parts": []
+  },
+  {
+    "path": "BTRC_gene_tree_phase_results.zip",
+    "bytes": 401816,
+    "sha256": "cb00cb74196216be3d1c2a59465abdfa1148368211a38b5ebaedd0c74d719006",
+    "parts": []
+  },
+  {
+    "path": "BTRC_gene_tree_validation_results.zip",
+    "bytes": 1115260,
+    "sha256": "021ffb47996fb1946c7498559740ab1dda35d556573061be06922086f8b1ce7e",
+    "parts": []
+  },
+  {
+    "path": "BTRC_integrated_ConSurf_RMSD_results.zip",
+    "bytes": 1078025,
+    "sha256": "e1db78ddf560bd53f1542aa88c9dfd89981292025db27632d1b84784b878c6f4",
+    "parts": []
+  },
+  {
+    "path": "BTRC_matched_control_conservation_results.zip",
+    "bytes": 6002393,
+    "sha256": "bcaab787b104b7a1f183014509b522588c12768ca56a0537e92c59808c687116",
+    "parts": []
+  },
+  {
+    "path": "BTRC_orthology_locus_corrected_results.zip",
+    "bytes": 959499,
+    "sha256": "39ae3e512cfce0748ea5b8efbb83d03773a563a8100a71f7a7f5d78a3cfe88a0",
+    "parts": []
+  },
+  {
+    "path": "BTRC_physicochemical_conservation_results.zip",
+    "bytes": 685907,
+    "sha256": "f801aeed1d89615819a5de0cc03d773090a3ca21250b86bda8a77c03bde7e340",
+    "parts": []
+  },
+  {
+    "path": "BTRC_pocket_geometry_conservation_results.zip",
+    "bytes": 1803831,
+    "sha256": "000c4e5977ca44644ec5096c7b223bd8b5cc058f88d7bc693c6fc6d558673891",
+    "parts": []
+  },
+  {
+    "path": "BTRC_subpocket_conservation_results.zip",
+    "bytes": 2799218,
+    "sha256": "aa2670c718066e794dd9ca11f6597c16955bf4f5237ddbd96735bbe5c2ef98f8",
+    "parts": []
+  },
+  {
+    "path": "BTRC_targeted_818_locus_followup_results.zip",
+    "bytes": 2316595,
+    "sha256": "e9669c65ab7af82a8bf7708533ef3da1c36eb8f134c7e4ac3e5f0bff12eae226",
+    "parts": []
+  },
+  {
+    "path": "BTRC_user_defined_30_pocket_main_results.zip",
+    "bytes": 2162399,
+    "sha256": "9a6e771f470c742fbf025fa18203ace4a25abe6ccb9e7a35dd443c4f2cbef236",
+    "parts": []
+  }
+]

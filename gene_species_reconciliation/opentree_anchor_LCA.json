@@ -1,0 +1,15 @@
+{
+ "flags": [],
+ "is_suppressed": false,
+ "is_suppressed_from_synth": false,
+ "name": "Vertebrata",
+ "ott_id": 801601,
+ "rank": "subphylum",
+ "source": "ott3.7draft3",
+ "synonyms": [],
+ "tax_sources": [
+  "ncbi:7742",
+  "worms:146419"
+ ],
+ "unique_name": "Vertebrata (subphylum in Deuterostomia)"
+}

@@ -1,0 +1,18 @@
+{
+  "input_memberships": 497,
+  "unique_models": 153,
+  "exact_hash_region_matches": 497,
+  "strict_pass_memberships": 470,
+  "strict_pass_models": 126,
+  "existing_tip_memberships": 355,
+  "new_tips": 69,
+  "augmented_tips": 418,
+  "strict_tips": 394,
+  "trim95_columns": 248,
+  "flags": {
+    "DOMAIN_REVIEW": 23,
+    "WD40_HITS_NOT_7": 8,
+    "FBOX_ORDER_REVIEW": 23,
+    "WD40_SPAN_LT90": 3
+  }
+}

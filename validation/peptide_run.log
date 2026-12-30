@@ -1,0 +1,9 @@
+6M90 18
+6M91 14
+6M92 17
+6M93 14
+    ligand_key  detected  n_pockets  pocket_id  n_complex_contacts  n_peptide_contacts  contact_overlap  contact_recall  lining_Jaccard  center_near_fraction  min_center_ligand_A  ligand_atom_fraction_in_alpha_union  eligible    score  druggability  volume_A3  SASA_A2
+6M90_A_J91_601      True         18          3                  15                   5               14        0.933333        0.736842              0.901408             0.142247                                 1.00      True 0.664196         0.007    722.647  190.866
+6M91_A_J97_601      True         14          3                  17                   6               16        0.941176        0.888889              1.000000             0.175728                                 1.00      True 0.888889         0.019    700.771  182.751
+6M92_A_J8V_601      True         17          2                  16                   5               12        0.750000        0.600000              0.800000             0.187848                                 1.00      True 0.480000         0.004    623.779  165.396
+6M93_A_J8Y_601      True         14          3                  12                   4               12        1.000000        0.857143              1.000000             0.282826                                 0.96      True 0.857143         0.045    450.776  112.636

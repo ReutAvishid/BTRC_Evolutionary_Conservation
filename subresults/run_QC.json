@@ -1,0 +1,14 @@
+{
+  "n_models": 455,
+  "n_pass": 455,
+  "n_failed": 0,
+  "n_subpocket_tests": 1365,
+  "n_matches": 636,
+  "n_no_match": 729,
+  "fpocket_binary_sha256": "29ba698ecccc9987ea5f2f0d78e466a241a03a15a1e8421444c1478d91d98c25",
+  "inputs": {
+    "BTRC_TM_align_structural_validation_results.zip": "34fdd2e32327ab8ec40fdced147567342a9a8f9690d2464f4f513b7bb1dc6642",
+    "BTRC_downloaded_structures_V2_results(1).zip": "243349c6a7f7716ed9f02f5a5f260ffad4b72cd8b36d9c311987345b7831d535",
+    "beta_trcp_reference.zip": "021b80fbf82ce48728f5b31de709463474235a3436f6630c5c695e71cdf93772"
+  }
+}

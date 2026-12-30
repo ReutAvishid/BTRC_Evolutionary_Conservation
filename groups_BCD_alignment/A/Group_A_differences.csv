@@ -1,0 +1,19 @@
+candidate_id,accession,species,taxid,taxonomic_group,scan_id,BTRC_position,ref_aa,aligned_aa,difference_type
+BTRC_02434,V8NPT9,Ophiophagus hannah,8665.0,Vertebrata,S001381,307,Y,-,gap
+BTRC_00062,H0V5K9,Cavia porcellus,10141.0,Vertebrata,S000054,347,L,-,gap
+BTRC_00862,A0A8C4QN38,Eptatretus burgeri,7764.0,Vertebrata,S000678,467,R,-,gap
+BTRC_00862,A0A8C4QN38,Eptatretus burgeri,7764.0,Vertebrata,S000678,468,G,-,gap
+BTRC_00862,A0A8C4QN38,Eptatretus burgeri,7764.0,Vertebrata,S000678,470,A,-,gap
+BTRC_00862,A0A8C4QN38,Eptatretus burgeri,7764.0,Vertebrata,S000678,484,S,-,gap
+BTRC_00862,A0A8C4QN38,Eptatretus burgeri,7764.0,Vertebrata,S000678,508,L,I,same_class
+BTRC_02627,H3A8H2,Latimeria chalumnae,7897.0,Vertebrata,S001555,510,R,H,different_class
+BTRC_02627,H3A8H2,Latimeria chalumnae,7897.0,Vertebrata,S001555,524,Y,W,same_class
+BTRC_00862,A0A8C4QN38,Eptatretus burgeri,7764.0,Vertebrata,S000678,524,Y,S,different_class
+BTRC_00039,A0A1D5QQM3,Macaca mulatta,9544.0,Vertebrata,S000036,557,R,-,gap
+BTRC_00113,M3YZQ8,Mustela putorius furo,9669.0,Vertebrata,S000091,557,R,-,gap
+BTRC_00055,A0A5F9DUZ1,Oryctolagus cuniculus,9986.0,Vertebrata,S000050,557,R,-,gap
+BTRC_00379,A0A5G2QI74,Sus scrofa,9823.0,Vertebrata,S000306,557,R,-,gap
+BTRC_00039,A0A1D5QQM3,Macaca mulatta,9544.0,Vertebrata,S000036,559,F,L,different_class
+BTRC_00113,M3YZQ8,Mustela putorius furo,9669.0,Vertebrata,S000091,559,F,L,different_class
+BTRC_00055,A0A5F9DUZ1,Oryctolagus cuniculus,9986.0,Vertebrata,S000050,559,F,L,different_class
+BTRC_00379,A0A5G2QI74,Sus scrofa,9823.0,Vertebrata,S000306,559,F,L,different_class

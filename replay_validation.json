@@ -1,0 +1,126 @@
+{
+  "validation": "Original final analysis executed from archived checkpoints in a separate directory; no network access was required. All regenerated CSVs compared with archived originals using rtol=1e-10, atol=1e-12. QC metadata matched exactly.",
+  "tables": [
+    {
+      "file": "BTRC_loci_study_population.csv",
+      "rows": 106,
+      "columns": 45,
+      "status": "MATCH"
+    },
+    {
+      "file": "FBXW11_native_reference_pairs.csv",
+      "rows": 1476,
+      "columns": 6,
+      "status": "MATCH"
+    },
+    {
+      "file": "distance_exact_tip_descriptive.csv",
+      "rows": 32,
+      "columns": 5,
+      "status": "MATCH"
+    },
+    {
+      "file": "distant_84_family_loci.csv",
+      "rows": 84,
+      "columns": 58,
+      "status": "MATCH"
+    },
+    {
+      "file": "final_123_models.csv",
+      "rows": 123,
+      "columns": 220,
+      "status": "MATCH"
+    },
+    {
+      "file": "group_descriptive_statistics.csv",
+      "rows": 96,
+      "columns": 9,
+      "status": "MATCH"
+    },
+    {
+      "file": "historical_ConSurf_not_reclassified.csv",
+      "rows": 20,
+      "columns": 9,
+      "status": "MATCH"
+    },
+    {
+      "file": "locus_654_audit.csv",
+      "rows": 654,
+      "columns": 45,
+      "status": "MATCH"
+    },
+    {
+      "file": "master_455_models.csv",
+      "rows": 455,
+      "columns": 220,
+      "status": "MATCH"
+    },
+    {
+      "file": "matched_pairs_all_models.csv",
+      "rows": 8266,
+      "columns": 7,
+      "status": "MATCH"
+    },
+    {
+      "file": "membership_897_audit.csv",
+      "rows": 897,
+      "columns": 56,
+      "status": "MATCH"
+    },
+    {
+      "file": "paired_control_and_contact_statistics.csv",
+      "rows": 165,
+      "columns": 18,
+      "status": "MATCH"
+    },
+    {
+      "file": "per_residue_conservation.csv",
+      "rows": 240,
+      "columns": 5,
+      "status": "MATCH"
+    },
+    {
+      "file": "reference_contact_definition.csv",
+      "rows": 30,
+      "columns": 8,
+      "status": "MATCH"
+    },
+    {
+      "file": "reference_regions_and_controls.csv",
+      "rows": 4,
+      "columns": 8,
+      "status": "MATCH"
+    },
+    {
+      "file": "substitutions_123.csv",
+      "rows": 2,
+      "columns": 6,
+      "status": "MATCH"
+    },
+    {
+      "file": "taxonomy_block_medians.csv",
+      "rows": 2418,
+      "columns": 5,
+      "status": "MATCH"
+    }
+  ],
+  "qc": {
+    "models": 455,
+    "memberships": 897,
+    "selected": 123,
+    "selected_identity_100": 122,
+    "selected_structure_QC70": 122,
+    "group_counts": {
+      "TOPOLOGY_ONLY_FAMILY": 48,
+      "CORE_BTRC": 39,
+      "EXTENDED_BTRC": 32,
+      "EXTERNAL_FAMILY": 4
+    },
+    "block_coverage": {
+      "CORE_BTRC": 38,
+      "EXTENDED_BTRC": 32,
+      "EXTERNAL_FAMILY": 4,
+      "TOPOLOGY_ONLY_FAMILY": 48
+    }
+  }
+}

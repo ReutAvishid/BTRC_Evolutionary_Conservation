@@ -1,0 +1,37 @@
+
+ *********************************************************************
+ * TM-align (Version 20220412): protein structure alignment          *
+ * References: Y Zhang, J Skolnick. Nucl Acids Res 33, 2302-9 (2005) *
+ * Please email comments and suggestions to zhanglab@zhanggroup.org   *
+ *********************************************************************
+
+Name of Chain_1: /tmp/tmpf2kmz1ci/target.pdb (to be superimposed onto Chain_2)
+Name of Chain_2: /workspace/scratch/5bcaa242da7d/tmresults/reference_1P22_WD40_CA.pdb
+Length of Chain_1: 365 residues
+Length of Chain_2: 319 residues
+
+Aligned length= 302, RMSD=   3.72, Seq_ID=n_identical/n_aligned= 0.305
+TM-score= 0.68716 (if normalized by length of Chain_1, i.e., LN=365, d0=6.94)
+TM-score= 0.77389 (if normalized by length of Chain_2, i.e., LN=319, d0=6.54)
+(You should use TM-score normalized by length of the reference structure)
+
+(":" denotes residue pairs of d <  5.0 Angstrom, "." denotes other aligned residues)
+RIGITTLKKMPRSFPRCASPWKAAYMRQYLIENN-WL---HKPVASPIIMRGHD-DHVITCLQFYGNRILSGSDDTTLKVWSAVTGKCLRTLVGHSGGVWSSQMVNNLVISGSTDRTLRVWNAKTGQCLKVLAGHTSTVRCMHLHQDRVVSGSRDATLRVWSI-P--DGRCLRVLIGHLAAVRCVQYDGKLVVSGAYDYFVKVWNPETGDCLHTLAGHTNRVYSLQFDGIHVVSGSLDTSIRVWDVESGQLKHTLTGHQSLTSGMELHSNILVSGNAD-STV-KVW-DITTG-H-C-LHTLSGPNKHQSAVTCLQSSNRFVITSSDDGTVKLWDVHTGEFIRNLVELGSGGSGGVVWRIRASATKLICAVGSRNGTEET---
+              ....:............... .:   .... .:...:::. .::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: :  :::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::.::::::::::::.:::::::. ..: ::: ::::: : : ::::.   .                :::: :                         ....::::.....:::..:.   ...   
+--------------PPNSFYRALYPKIIQDIETIESNWRCGRHS-LQRIHCRSETSKGVYCLQYDDQKIVSGLRDNTIKIWDKNTLECKRILTGHTGSVLCLQYDERVIITGSSDSTVRVWDVNTGEMLNTLIHHCEAVLHLRFNNGMMVTCSKDRSIAVWDMASPTDITLRRVLVGHRAAVNVVDFDDKYIVSASGDRTIKVWNTSTCEFVRTLNGHKRGIACLQYRDRLVVSGSSDNTIRLWDIECGACLRVLEGHEELVRCIRFDNKRIVSGAYDGKIKVWDLVAALDPRAPAGTLCLR---T----------------LVEH-S-------------------------GRVFRLQFDEFQIVSSSHDD---TILIWD
+
+Total CPU time is  0.27 seconds
+
+------ The rotation matrix to rotate Chain_1 to Chain_2 ------
+m               t[m]        u[m][0]        u[m][1]        u[m][2]
+0       3.7380617819  -0.5671307825   0.5003675763  -0.6542132406
+1      24.0870371614  -0.5243819130   0.3931563668   0.7552825171
+2      -0.4701677390   0.6351269833   0.7714015555   0.0394126289
+
+Code for rotating Structure A from (x,y,z) to (X,Y,Z):
+for(i=0; i<L; i++)
+{
+   X[i] = t[0] + u[0][0]*x[i] + u[0][1]*y[i] + u[0][2]*z[i];
+   Y[i] = t[1] + u[1][0]*x[i] + u[1][1]*y[i] + u[1][2]*z[i];
+   Z[i] = t[2] + u[2][0]*x[i] + u[2][1]*y[i] + u[2][2]*z[i];
+}

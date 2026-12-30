@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+inputs/BTRC_downloaded_structures_V2_results(1).zip

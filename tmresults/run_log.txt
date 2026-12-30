@@ -1,0 +1,31 @@
+Reference CA 319 / 348 sequence positions, 455 structures
+25/455 completed; 25 successful
+50/455 completed; 50 successful
+75/455 completed; 75 successful
+100/455 completed; 100 successful
+125/455 completed; 125 successful
+150/455 completed; 150 successful
+175/455 completed; 175 successful
+200/455 completed; 200 successful
+225/455 completed; 225 successful
+250/455 completed; 250 successful
+275/455 completed; 275 successful
+300/455 completed; 300 successful
+325/455 completed; 325 successful
+350/455 completed; 350 successful
+375/455 completed; 375 successful
+400/455 completed; 400 successful
+425/455 completed; 425 successful
+450/455 completed; 450 successful
+455/455 completed; 455 successful
+group  n_expected  n_pass  n_all23_agree  TM_reference_median  domain_RMSD_A_median  pocket_agreement_all23_median
+    A          81      81             76             0.991360                  0.62                            1.0
+    B         152     152            149             0.991350                  0.62                            1.0
+    C         104     104             80             0.990525                  0.65                            1.0
+    D         126     126            124             0.991360                  0.62                            1.0
+   AB         225     225            217             0.991350                  0.62                            1.0
+  ABC         329     329            297             0.991270                  0.63                            1.0
+  ALL         455     455            421             0.991310                  0.63                            1.0
+ prior_RMSD_outlier  n  TM_reference  TM_target  domain_RMSD_A  ref_alignment_coverage  target_alignment_coverage  pocket_agreement_all23  pocket_struct_identity  new_domainfit_pocket_RMSD_70_A  prior_domainfit_pocket_RMSD_70_A  new_common_domainfit_pocket_RMSD_70_A  prior_common_domainfit_pocket_RMSD_70_A  n_all23_agree
+              False 84      0.990750    0.89115          0.640                1.000000                   0.898895                1.000000                1.000000                        0.291233                          0.291233                               0.291233                                 0.291233             80
+               True 20      0.774315    0.68302          3.695                0.945141                   0.821284                0.826087                0.086957                        2.440144                          4.757102                               2.435894                                 2.465372              0

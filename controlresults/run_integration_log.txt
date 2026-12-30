@@ -1,0 +1,93 @@
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+{'n_expected': 455, 'n_control_pass': 455, 'n_control_failed': 0, 'n_reference_controls': 8, 'n_reference_targets': 3, 'n_model_pocket_rows': 5005, 'n_shared_candidate_rows': 0, 'input_sha256': {'BTRC_TM_align_structural_validation_results.zip': '34fdd2e32327ab8ec40fdced147567342a9a8f9690d2464f4f513b7bb1dc6642', 'BTRC_orthology_results.zip': '7efcb0983f85fac1d7ed2c4af7831cbc0dea84b467bd72e9cc3df56a35226a38', 'BTRC_integrated_ConSurf_RMSD_results.zip': 'e1db78ddf560bd53f1542aa88c9dfd89981292025db27632d1b84784b878c6f4'}}
+ target_pocket                metric   n  target_median  control_mean_median    median  species_median  clade_equal_median
+             1    fixed_free_Jaccard 421       0.753567             0.812072 -0.056077       -0.033362           -0.036663
+             1      volume_closeness 421      -0.072250            -0.043616 -0.026063        0.003676           -0.002694
+             1       lining_identity 421       1.000000             0.972222  0.027778        0.152778            0.125000
+             1 lining_chemical_class 421       1.000000             1.000000  0.000000        0.083333            0.069444
+             1              detected 421       1.000000             0.333333  0.666667        0.333333            0.333333
+             1    druggability_score   9       0.002000             0.130667 -0.129667       -0.131167           -0.132667
+             1         alpha_Jaccard   9       0.336335             0.435513 -0.116268       -0.123528           -0.130787
+             5    fixed_free_Jaccard 421       0.762491             0.719796  0.038875        0.067027            0.065908
+             5      volume_closeness 421      -0.093434            -0.122655  0.030809        0.022387            0.022387
+             5       lining_identity 421       1.000000             0.958333  0.035714        0.113636            0.113636
+             5 lining_chemical_class 421       1.000000             1.000000  0.000000        0.041667            0.030303
+             5              detected 421       0.000000             0.666667 -0.666667        0.000000            0.000000
+             5    druggability_score  81       0.000000             0.043000 -0.043000       -0.077000           -0.077000
+             5         alpha_Jaccard  81       0.424393             0.409595  0.012160        0.022367            0.022367
+            11    fixed_free_Jaccard 421       0.817136             0.792353  0.031582        0.076927            0.075677
+            11      volume_closeness 421      -0.038466            -0.068451  0.036368        0.061235            0.063742
+            11       lining_identity 417       1.000000             1.000000  0.000000        0.133333            0.200000
+            11 lining_chemical_class 417       1.000000             1.000000  0.000000        0.066667            0.120833
+            11              detected 421       0.000000             0.000000  0.000000        0.000000            0.000000
+            11    druggability_score   0            NaN                  NaN       NaN             NaN                 NaN
+            11         alpha_Jaccard   0            NaN                  NaN       NaN             NaN                 NaN
+dataset  target_pocket                    metric   target  control_mean     delta  target_n_reliable  control_n_reliable
+      A              1              median_grade 9.000000      8.666667  0.333333                 15                  19
+      A              1        fraction_grade_8_9 0.933333      0.872727  0.060606                 15                  19
+      A              1 median_alignment_identity 1.000000      1.000000  0.000000                 15                  19
+      A              5              median_grade 9.000000      8.666667  0.333333                  7                  20
+      A              5        fraction_grade_8_9 0.714286      0.919048 -0.204762                  7                  20
+      A              5 median_alignment_identity 1.000000      1.000000  0.000000                  7                  20
+      A             11              median_grade 9.000000      9.000000  0.000000                  5                  13
+      A             11        fraction_grade_8_9 0.800000      0.904762 -0.104762                  5                  13
+      A             11 median_alignment_identity 1.000000      1.000000  0.000000                  5                  13
+     AB              1              median_grade 9.000000      8.666667  0.333333                 16                  20
+     AB              1        fraction_grade_8_9 0.875000      0.662121  0.212879                 16                  20
+     AB              1 median_alignment_identity 1.000000      1.000000  0.000000                 16                  20
+     AB              5              median_grade 9.000000      9.000000  0.000000                  8                  23
+     AB              5        fraction_grade_8_9 0.625000      0.772727 -0.147727                  8                  23
+     AB              5 median_alignment_identity 1.000000      1.000000  0.000000                  8                  23
+     AB             11              median_grade 9.000000      7.500000  1.500000                  5                  13
+     AB             11        fraction_grade_8_9 0.800000      0.666667  0.133333                  5                  13
+     AB             11 median_alignment_identity 1.000000      0.993620  0.006380                  5                  13
+    ABC              1              median_grade 8.000000      5.833333  2.166667                 18                  27
+    ABC              1        fraction_grade_8_9 0.666667      0.083333  0.583333                 18                  27
+    ABC              1 median_alignment_identity 0.895928      0.891767  0.004160                 18                  27
+    ABC              5              median_grade 7.500000      6.500000  1.000000                  8                  26
+    ABC              5        fraction_grade_8_9 0.500000      0.257576  0.242424                  8                  26
+    ABC              5 median_alignment_identity 0.888904      0.907695 -0.018792                  8                  26
+    ABC             11              median_grade 8.000000      6.000000  2.000000                  7                  19
+    ABC             11        fraction_grade_8_9 0.714286      0.372222  0.342063                  7                  19
+    ABC             11 median_alignment_identity 0.894009      0.898775 -0.004766                  7                  19
+      D              1              median_grade 9.000000      9.000000  0.000000                 18                  25
+      D              1        fraction_grade_8_9 1.000000      0.972222  0.027778                 18                  25
+      D              1 median_alignment_identity 1.000000      1.000000  0.000000                 18                  25
+      D              5              median_grade 9.000000      9.000000  0.000000                  8                  24
+      D              5        fraction_grade_8_9 1.000000      0.928030  0.071970                  8                  24
+      D              5 median_alignment_identity 1.000000      1.000000  0.000000                  8                  24
+      D             11              median_grade 9.000000      8.166667  0.833333                  7                  17
+      D             11        fraction_grade_8_9 0.857143      0.833333  0.023810                  7                  17
+      D             11 median_alignment_identity 1.000000      0.994152  0.005848                  7                  17
+     DB              1              median_grade 9.000000      5.166667  3.833333                 18                  27
+     DB              1        fraction_grade_8_9 1.000000      0.125000  0.875000                 18                  27
+     DB              1 median_alignment_identity 0.908043      0.493534  0.414508                 18                  27
+     DB              5              median_grade 8.500000      6.333333  2.166667                  8                  26
+     DB              5        fraction_grade_8_9 0.625000      0.246212  0.378788                  8                  26
+     DB              5 median_alignment_identity 0.745589      0.634008  0.111581                  8                  26
+     DB             11              median_grade 9.000000      6.000000  3.000000                  7                  19
+     DB             11        fraction_grade_8_9 1.000000      0.333333  0.666667                  7                  19
+     DB             11 median_alignment_identity 0.901361      0.533024  0.368337                  7                  19

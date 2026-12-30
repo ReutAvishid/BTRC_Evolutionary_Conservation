@@ -1,0 +1,11 @@
+{
+  "total": 455,
+  "passed": 455,
+  "failed": 0,
+  "reference_CA": 319,
+  "reference_expected": 348,
+  "pocket_sites": 23,
+  "TM_align_sha256": "b938865af697b43f347477f993cb2864bda88dc930d510ee54d6ddd2664a5bd2",
+  "prior_QC_CA_verified": 10444,
+  "max_domain_RMSD_reconstruction_error_A": 0.004988568901820201
+}

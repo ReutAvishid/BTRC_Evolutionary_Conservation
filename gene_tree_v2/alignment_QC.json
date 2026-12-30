@@ -1,0 +1,19 @@
+{
+  "input_representatives": 654,
+  "exact_full_hash_and_region_matches": 654,
+  "species_taxa": 327,
+  "full_sequence_unique": 523,
+  "distinct_aligned_WD40": 348,
+  "outgroup_count": 1,
+  "total_tree_tips": 349,
+  "alignment_columns": 345,
+  "low_occupancy_records": 27,
+  "identical_alignment_multi_taxon_groups": 34,
+  "max_identical_group": 77,
+  "anchors": {
+    "BTRC_00002": "HUMAN_BTRC",
+    "BTRC_00004": "HUMAN_FBXW11",
+    "BTRC_00001": "MOUSE_BTRC",
+    "BTRC_00005": "MOUSE_FBXW11"
+  }
+}
